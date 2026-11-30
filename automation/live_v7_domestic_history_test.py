@@ -194,7 +194,7 @@ def main():
             v7.add_match(history, match)
         # Add domestic history only to UEFA team statistics.
         # Keep domestic matches out of UEFA league averages.
-               if league in UEFA_LEAGUES and home:
+        if league in UEFA_LEAGUES and home:
             for match in domestic_home_matches[home]:
                 if match["date"] < fixture_date:
                     team = history["teams"][home]
