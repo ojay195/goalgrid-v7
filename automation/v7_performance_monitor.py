@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """GoalGrid V7 live performance monitor.
 
-Records the first eligible V7 prediction for each fixture in the original
-8 competitions, then scores that saved prediction when the corresponding
+Records the first eligible V7 prediction for each fixture in the 13 tracked
+domestic competitions, then scores that saved prediction when the corresponding
 completed result appears in live_v7_combined_history.csv.
 
 This script does not import or modify the V7 engine and does not change any
@@ -25,7 +25,7 @@ HISTORY_FILE = ROOT / "live_v7_combined_history.csv"
 LEDGER_FILE = ROOT / "v7_performance_predictions.csv"
 SUMMARY_FILE = ROOT / "v7_performance_summary.csv"
 
-ORIGINAL_LEAGUES = [
+ORIGINAL_EIGHT = [
     "Premier League",
     "La Liga",
     "Bundesliga",
@@ -35,6 +35,16 @@ ORIGINAL_LEAGUES = [
     "Primeira Liga",
     "English Championship",
 ]
+
+ADDITIONAL_FIVE = [
+    "Belgian Pro League",
+    "Süper Lig",
+    "Scottish Premiership",
+    "2. Bundesliga",
+    "Ligue 2",
+]
+
+TRACKED_LEAGUES = ORIGINAL_EIGHT + ADDITIONAL_FIVE
 
 LEDGER_FIELDS = [
     "fixture_key",
@@ -135,7 +145,7 @@ def load_eligibility_lookup():
     lookup = {}
     for row in rows:
         league = str(row.get("league", "")).strip()
-        if league not in ORIGINAL_LEAGUES:
+        if league not in TRACKED_LEAGUES:
             continue
         key = fixture_key(league, row.get("date"), row.get("home"), row.get("away"))
         # Keep only explicit READY records with both canonical team identities.
@@ -154,7 +164,7 @@ def load_completed_results():
     conflicts = set()
     for row in rows:
         league = str(row.get("league", "")).strip()
-        if league not in ORIGINAL_LEAGUES:
+        if league not in TRACKED_LEAGUES:
             continue
         date = clean_date(row.get("date"))
         home = str(result_column(row, ("home_team", "home"))).strip()
@@ -212,7 +222,7 @@ def main():
     # Save each fixture's first eligible official V7 prediction only.
     for prediction in predictions:
         league = str(prediction.get("league", "")).strip()
-        if league not in ORIGINAL_LEAGUES:
+        if league not in TRACKED_LEAGUES:
             continue
         if str(prediction.get("status", "")).strip() != "PREDICTED":
             continue
@@ -360,19 +370,30 @@ def main():
                 "brier_score": f"{brier:.6f}" if count else "",
             })
 
-    for league in ORIGINAL_LEAGUES:
+    for league in TRACKED_LEAGUES:
         add_summary(league, grouped.get(league, []), total_pending_by_league.get(league, 0))
 
-    all_scored = [row for rows in grouped.values() for row in rows]
-    all_pending = sum(total_pending_by_league.values())
-    add_summary("ALL_ORIGINAL_EIGHT", all_scored, all_pending)
+    original_eight_scored = [
+        row for league in ORIGINAL_EIGHT for row in grouped.get(league, [])
+    ]
+    original_eight_pending = sum(total_pending_by_league.get(league, 0) for league in ORIGINAL_EIGHT)
+    additional_five_scored = [
+        row for league in ADDITIONAL_FIVE for row in grouped.get(league, [])
+    ]
+    additional_five_pending = sum(total_pending_by_league.get(league, 0) for league in ADDITIONAL_FIVE)
+
+    all_scored = original_eight_scored + additional_five_scored
+    all_pending = original_eight_pending + additional_five_pending
+    add_summary("ALL_ORIGINAL_EIGHT", original_eight_scored, original_eight_pending)
+    add_summary("ALL_ADDITIONAL_FIVE", additional_five_scored, additional_five_pending)
+    add_summary("ALL_THIRTEEN_DOMESTIC", all_scored, all_pending)
 
     write_csv(LEDGER_FILE, ledger, LEDGER_FIELDS)
     write_csv(SUMMARY_FILE, summary_rows, SUMMARY_FIELDS)
 
     print("=" * 60)
     print("GOALGRID V7 LIVE PERFORMANCE MONITOR")
-    print("Original eight competitions only; first prediction preserved")
+    print("13 domestic competitions; first prediction preserved")
     print("Predictions newly captured:", captured)
     print("Previously pending predictions newly scored:", scored_now)
     print("Total saved predictions:", len(ledger))
