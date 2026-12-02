@@ -1,5 +1,4 @@
 league,date,home,away
-Premier League,2026-12-01T20:00:00Z,Coventry,Ipswich
 Premier League,2026-12-02T19:30:00Z,Chelsea,Crystal Palace
 Premier League,2026-12-02T19:30:00Z,Hull,Nott'm Forest
 Premier League,2026-12-02T19:30:00Z,Liverpool,Sunderland
@@ -282,16 +281,16 @@ La Liga,2026-12-13T15:15:00Z,RC Deportivo,Athletic Club
 La Liga,2026-12-13T17:30:00Z,Real Sociedad,Getafe CF
 La Liga,2026-12-13T20:00:00Z,Real Madrid,CA Osasuna
 La Liga,2026-12-14T20:00:00Z,RCD Espanyol de Barcelona,Celta
-La Liga,2026-12-20T00:00:00Z,Athletic Club,Real Betis
-La Liga,2026-12-20T00:00:00Z,CA Osasuna,Villarreal CF
-La Liga,2026-12-20T00:00:00Z,Celta,Atlético de Madrid
-La Liga,2026-12-20T00:00:00Z,Deportivo Alavés,Elche CF
-La Liga,2026-12-20T00:00:00Z,FC Barcelona,Real Sociedad
+La Liga,2026-12-19T13:00:00Z,Sevilla FC,R. Racing Club
+La Liga,2026-12-19T15:15:00Z,Valencia CF,RCD Espanyol de Barcelona
+La Liga,2026-12-19T17:30:00Z,CA Osasuna,Villarreal CF
+La Liga,2026-12-19T20:00:00Z,FC Barcelona,Real Sociedad
 La Liga,2026-12-20T00:00:00Z,Getafe CF,Levante UD
-La Liga,2026-12-20T00:00:00Z,RC Deportivo,Real Madrid
-La Liga,2026-12-20T00:00:00Z,Rayo Vallecano,Málaga CF
-La Liga,2026-12-20T00:00:00Z,Sevilla FC,R. Racing Club
-La Liga,2026-12-20T00:00:00Z,Valencia CF,RCD Espanyol de Barcelona
+La Liga,2026-12-20T13:00:00Z,Rayo Vallecano,Málaga CF
+La Liga,2026-12-20T15:15:00Z,Celta,Atlético de Madrid
+La Liga,2026-12-20T17:30:00Z,Deportivo Alavés,Elche CF
+La Liga,2026-12-20T20:00:00Z,RC Deportivo,Real Madrid
+La Liga,2026-12-21T20:00:00Z,Athletic Club,Real Betis
 La Liga,2027-01-03T00:00:00Z,Celta,RC Deportivo
 La Liga,2027-01-03T00:00:00Z,Levante UD,Valencia CF
 La Liga,2027-01-03T00:00:00Z,Málaga CF,Elche CF
@@ -2694,8 +2693,8 @@ Ligue 2,2026-12-04T19:00:00Z,Clermont Foot 63,FC Metz
 Ligue 2,2026-12-04T19:00:00Z,Dijon FCO,FC Sochaux-Montbéliard
 Ligue 2,2026-12-04T19:00:00Z,FC Annecy,Stade Lavallois MFC
 Ligue 2,2026-12-04T19:00:00Z,Grenoble Foot 38,EN Avant Guingamp
+Ligue 2,2026-12-04T19:00:00Z,Montpellier Hérault SC,FC Nantes
 Ligue 2,2026-12-04T19:00:00Z,US Boulogne CO,Pau FC
-Ligue 2,2026-12-05T13:00:00Z,Montpellier Hérault SC,FC Nantes
 Ligue 2,2026-12-05T13:00:00Z,USL Dunkerque,Red Star FC
 Ligue 2,2026-12-05T19:45:00Z,AS Saint-Étienne,AS Nancy Lorraine
 Ligue 2,2026-12-07T19:45:00Z,Rodez Aveyron Football,Stade DE Reims
