@@ -1,12 +1,4 @@
 league,date,home,away
-Premier League,2026-12-02T19:30:00Z,Chelsea,Crystal Palace
-Premier League,2026-12-02T19:30:00Z,Hull,Nott'm Forest
-Premier League,2026-12-02T19:30:00Z,Liverpool,Sunderland
-Premier League,2026-12-02T19:30:00Z,Man City,Leeds
-Premier League,2026-12-02T20:15:00Z,Aston Villa,Everton
-Premier League,2026-12-02T20:15:00Z,Bournemouth,Brighton
-Premier League,2026-12-02T20:15:00Z,Brentford,Arsenal
-Premier League,2026-12-02T20:15:00Z,Newcastle,Man Utd
 Premier League,2026-12-03T20:00:00Z,Spurs,Fulham
 Premier League,2026-12-05T12:30:00Z,Chelsea,Liverpool
 Premier League,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace
@@ -258,8 +250,6 @@ Premier League,2027-05-30T15:00:00Z,Ipswich,Everton
 Premier League,2027-05-30T15:00:00Z,Liverpool,Bournemouth
 Premier League,2027-05-30T15:00:00Z,Man Utd,Fulham
 Premier League,2027-05-30T15:00:00Z,Sunderland,Man City
-La Liga,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid
-La Liga,2026-12-02T20:30:00Z,FC Barcelona,Atlético de Madrid
 La Liga,2026-12-04T20:00:00Z,Deportivo Alavés,RCD Espanyol de Barcelona
 La Liga,2026-12-05T13:00:00Z,R. Racing Club,RC Deportivo
 La Liga,2026-12-05T15:15:00Z,Rayo Vallecano,Levante UD
@@ -2391,12 +2381,6 @@ Süper Lig,2027-05-22T21:00:00Z,Kasimpasa,Kocaelispor
 Süper Lig,2027-05-22T21:00:00Z,Konyaspor,Çorum
 Süper Lig,2027-05-22T21:00:00Z,Samsunspor,Eyüpspor
 Süper Lig,2027-05-22T21:00:00Z,Trabzonspor,Erzurumspor
-Scottish Premiership,2026-12-02T19:45:00Z,Dundee,Celtic
-Scottish Premiership,2026-12-02T19:45:00Z,Falkirk,Motherwell
-Scottish Premiership,2026-12-02T19:45:00Z,Heart of Midlothian,Aberdeen
-Scottish Premiership,2026-12-02T19:45:00Z,Kilmarnock,Hibernian
-Scottish Premiership,2026-12-02T19:45:00Z,Rangers,Dundee United
-Scottish Premiership,2026-12-02T19:45:00Z,St. Johnstone,St. Mirren
 Scottish Premiership,2026-12-05T15:00:00Z,Aberdeen,Dundee United
 Scottish Premiership,2026-12-05T15:00:00Z,Celtic,St. Johnstone
 Scottish Premiership,2026-12-05T15:00:00Z,Dundee,Falkirk
@@ -2898,15 +2882,15 @@ Ekstraklasa,2026-12-13T16:30:00Z,GKS Katowice,Wisla
 Ekstraklasa,2026-12-14T18:00:00Z,Piast Gliwice,Zaglebie
 Ekstraklasa,2026-12-16T19:00:00Z,Jagiellonia,Pogon Szczecin
 Ekstraklasa,2026-12-17T19:00:00Z,Wisla Plock,Lech Poznan
-Ekstraklasa,2027-01-30T17:00:00Z,Gornik Zabrze,Korona Kielce
-Ekstraklasa,2027-01-30T17:00:00Z,Jagiellonia,Motor Lublin
-Ekstraklasa,2027-01-30T17:00:00Z,Lech Poznan,Wieczysta Krakow
-Ekstraklasa,2027-01-30T17:00:00Z,Pogon Szczecin,Cracovia
-Ekstraklasa,2027-01-30T17:00:00Z,Radomiak Radom,GKS Katowice
-Ekstraklasa,2027-01-30T17:00:00Z,Rakow,Slask Wroclaw
-Ekstraklasa,2027-01-30T17:00:00Z,Widzew Lodz,Wisla Plock
-Ekstraklasa,2027-01-30T17:00:00Z,Wisla,Piast Gliwice
-Ekstraklasa,2027-01-30T17:00:00Z,Zaglebie,Legia
+Ekstraklasa,2027-01-29T17:00:00Z,Radomiak Radom,GKS Katowice
+Ekstraklasa,2027-01-29T19:30:00Z,Wisla,Piast Gliwice
+Ekstraklasa,2027-01-30T13:45:00Z,Gornik Zabrze,Korona Kielce
+Ekstraklasa,2027-01-30T16:30:00Z,Pogon Szczecin,Cracovia
+Ekstraklasa,2027-01-30T19:15:00Z,Zaglebie,Legia
+Ekstraklasa,2027-01-31T11:15:00Z,Rakow,Slask Wroclaw
+Ekstraklasa,2027-01-31T13:45:00Z,Widzew Lodz,Wisla Plock
+Ekstraklasa,2027-01-31T16:30:00Z,Lech Poznan,Wieczysta Krakow
+Ekstraklasa,2027-02-01T18:00:00Z,Jagiellonia,Motor Lublin
 Ekstraklasa,2027-02-06T17:00:00Z,Cracovia,Slask Wroclaw
 Ekstraklasa,2027-02-06T17:00:00Z,Gornik Zabrze,Radomiak Radom
 Ekstraklasa,2027-02-06T17:00:00Z,Legia,Korona Kielce
@@ -2988,7 +2972,6 @@ Ekstraklasa,2027-04-10T16:00:00Z,Radomiak Radom,Wisla Plock
 Ekstraklasa,2027-04-10T16:00:00Z,Rakow,Wieczysta Krakow
 Ekstraklasa,2027-04-10T16:00:00Z,Slask Wroclaw,Motor Lublin
 Ekstraklasa,2027-04-10T16:00:00Z,Wisla,Widzew Lodz
-Chance Liga,2026-12-02T17:00:00Z,Liberec,Ostrava
 Chance Liga,2026-12-04T16:00:00Z,FK Pardubice,Slavia Prague
 Chance Liga,2026-12-05T14:00:00Z,Liberec,Brno
 Chance Liga,2026-12-05T14:00:00Z,Sigma Olomouc,Artis Brno
@@ -3117,14 +3100,14 @@ Liga I,2026-12-13T15:45:00Z,FC Voluntari,Dinamo Bucuresti
 Liga I,2026-12-13T18:30:00Z,FC Rapid Bucuresti,UTA Arad
 Liga I,2026-12-14T15:00:00Z,Otelul,Petrolul
 Liga I,2026-12-14T18:00:00Z,FC Arges,Univ. Craiova
-Liga I,2026-12-19T18:00:00Z,CFR Cluj,Corvinul
-Liga I,2026-12-19T18:00:00Z,Dinamo Bucuresti,FC Rapid Bucuresti
-Liga I,2026-12-19T18:00:00Z,FC Botosani,FCSB
-Liga I,2026-12-19T18:00:00Z,Farul Constanta,FC Arges
-Liga I,2026-12-19T18:00:00Z,Petrolul,FC Voluntari
-Liga I,2026-12-19T18:00:00Z,Sepsi Sf. Gheorghe,Csikszereda M. Ciuc
-Liga I,2026-12-19T18:00:00Z,UTA Arad,U. Cluj
-Liga I,2026-12-19T18:00:00Z,Univ. Craiova,Otelul
+Liga I,2026-12-18T15:00:00Z,Sepsi Sf. Gheorghe,Csikszereda M. Ciuc
+Liga I,2026-12-18T18:00:00Z,CFR Cluj,Corvinul
+Liga I,2026-12-19T11:30:00Z,Petrolul,FC Voluntari
+Liga I,2026-12-19T14:00:00Z,Farul Constanta,FC Arges
+Liga I,2026-12-19T17:00:00Z,FC Botosani,FCSB
+Liga I,2026-12-20T15:00:00Z,UTA Arad,U. Cluj
+Liga I,2026-12-20T18:00:00Z,Dinamo Bucuresti,FC Rapid Bucuresti
+Liga I,2026-12-21T18:00:00Z,Univ. Craiova,Otelul
 Liga I,2027-01-16T14:00:00Z,FCSB,CFR Cluj
 Liga I,2027-01-16T18:00:00Z,Corvinul,UTA Arad
 Liga I,2027-01-16T18:00:00Z,Csikszereda M. Ciuc,FC Botosani
