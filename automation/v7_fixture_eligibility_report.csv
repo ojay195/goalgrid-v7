@@ -1,65 +1,64 @@
 league,date,home,away,canonical_home_team,canonical_away_team,home_matches_before_fixture,away_matches_before_fixture,status,same_date_results_excluded
-Premier League,2026-12-03T20:00:00Z,Spurs,Fulham,Tottenham Hotspur FC,Fulham FC,25,25,READY,YES
-Premier League,2026-12-05T12:30:00Z,Chelsea,Liverpool,Chelsea FC,Liverpool FC,25,25,READY,YES
-Premier League,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,Aston Villa FC,Crystal Palace FC,25,25,READY,YES
-Premier League,2026-12-05T15:00:00Z,Bournemouth,Hull,AFC Bournemouth,Hull,25,6,READY,YES
+Premier League,2026-12-05T12:30:00Z,Chelsea,Liverpool,Chelsea FC,Liverpool FC,26,25,READY,YES
+Premier League,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,Aston Villa FC,Crystal Palace FC,26,26,READY,YES
+Premier League,2026-12-05T15:00:00Z,Bournemouth,Hull,AFC Bournemouth,Hull,26,6,READY,YES
 Premier League,2026-12-05T15:00:00Z,Leeds,Ipswich,Leeds United FC,Ipswich,25,7,READY,YES
 Premier League,2026-12-05T15:00:00Z,Man Utd,Coventry,Manchester United FC,Coventry,25,6,READY,YES
-Premier League,2026-12-05T17:30:00Z,Nott'm Forest,Brighton,Nottingham Forest FC,Brighton & Hove Albion FC,25,25,READY,YES
-Premier League,2026-12-05T20:00:00Z,Brentford,Man City,Brentford FC,Manchester City FC,25,25,READY,YES
-Premier League,2026-12-06T14:00:00Z,Everton,Fulham,Everton FC,Fulham FC,25,25,READY,YES
-Premier League,2026-12-06T14:00:00Z,Newcastle,Sunderland,Newcastle United FC,Sunderland AFC,25,25,READY,YES
-Premier League,2026-12-06T16:30:00Z,Spurs,Arsenal,Tottenham Hotspur FC,Arsenal FC,25,25,READY,YES
+Premier League,2026-12-05T17:30:00Z,Nott'm Forest,Brighton,Nottingham Forest FC,Brighton & Hove Albion FC,25,26,READY,YES
+Premier League,2026-12-05T20:00:00Z,Brentford,Man City,Brentford FC,Manchester City FC,26,25,READY,YES
+Premier League,2026-12-06T14:00:00Z,Everton,Fulham,Everton FC,Fulham FC,25,26,READY,YES
+Premier League,2026-12-06T14:00:00Z,Newcastle,Sunderland,Newcastle United FC,Sunderland AFC,26,26,READY,YES
+Premier League,2026-12-06T16:30:00Z,Spurs,Arsenal,Tottenham Hotspur FC,Arsenal FC,26,26,READY,YES
 Premier League,2026-12-12T15:00:00Z,Fulham,Brentford,Fulham FC,Brentford FC,25,25,READY,YES
 Premier League,2026-12-12T15:00:00Z,Ipswich,Newcastle,Ipswich,Newcastle United FC,6,25,READY,YES
-Premier League,2026-12-12T15:00:00Z,Liverpool,Leeds,Liverpool FC,Leeds United FC,25,25,READY,YES
-Premier League,2026-12-12T17:30:00Z,Man City,Chelsea,Manchester City FC,Chelsea FC,25,25,READY,YES
+Premier League,2026-12-12T15:00:00Z,Liverpool,Leeds,Liverpool FC,Leeds United FC,26,26,READY,YES
+Premier League,2026-12-12T17:30:00Z,Man City,Chelsea,Manchester City FC,Chelsea FC,26,25,READY,YES
 Premier League,2026-12-13T14:00:00Z,Arsenal,Bournemouth,Arsenal FC,AFC Bournemouth,25,25,READY,YES
-Premier League,2026-12-13T14:00:00Z,Brighton,Everton,Brighton & Hove Albion FC,Everton FC,25,25,READY,YES
-Premier League,2026-12-13T14:00:00Z,Sunderland,Nott'm Forest,Sunderland AFC,Nottingham Forest FC,25,25,READY,YES
+Premier League,2026-12-13T14:00:00Z,Brighton,Everton,Brighton & Hove Albion FC,Everton FC,25,26,READY,YES
+Premier League,2026-12-13T14:00:00Z,Sunderland,Nott'm Forest,Sunderland AFC,Nottingham Forest FC,25,26,READY,YES
 Premier League,2026-12-13T16:30:00Z,Coventry,Aston Villa,Coventry,Aston Villa FC,7,25,READY,YES
-Premier League,2026-12-13T19:00:00Z,Crystal Palace,Man Utd,Crystal Palace FC,Manchester United FC,25,25,READY,YES
-Premier League,2026-12-14T20:00:00Z,Hull,Spurs,Hull,Tottenham Hotspur FC,6,25,READY,YES
-Premier League,2026-12-19T12:30:00Z,Brentford,Newcastle,Brentford FC,Newcastle United FC,25,25,READY,YES
-Premier League,2026-12-19T15:00:00Z,Bournemouth,Coventry,AFC Bournemouth,Coventry,25,6,READY,YES
-Premier League,2026-12-19T15:00:00Z,Leeds,Fulham,Leeds United FC,Fulham FC,25,25,READY,YES
-Premier League,2026-12-19T15:00:00Z,Man City,Hull,Manchester City FC,Hull,25,6,READY,YES
-Premier League,2026-12-19T17:30:00Z,Liverpool,Spurs,Liverpool FC,Tottenham Hotspur FC,25,25,READY,YES
+Premier League,2026-12-13T19:00:00Z,Crystal Palace,Man Utd,Crystal Palace FC,Manchester United FC,25,26,READY,YES
+Premier League,2026-12-14T20:00:00Z,Hull,Spurs,Hull,Tottenham Hotspur FC,7,25,READY,YES
+Premier League,2026-12-19T12:30:00Z,Brentford,Newcastle,Brentford FC,Newcastle United FC,26,25,READY,YES
+Premier League,2026-12-19T15:00:00Z,Bournemouth,Coventry,AFC Bournemouth,Coventry,26,6,READY,YES
+Premier League,2026-12-19T15:00:00Z,Leeds,Fulham,Leeds United FC,Fulham FC,25,26,READY,YES
+Premier League,2026-12-19T15:00:00Z,Man City,Hull,Manchester City FC,Hull,26,6,READY,YES
+Premier League,2026-12-19T17:30:00Z,Liverpool,Spurs,Liverpool FC,Tottenham Hotspur FC,26,25,READY,YES
 Premier League,2026-12-20T14:00:00Z,Brighton,Ipswich,Brighton & Hove Albion FC,Ipswich,25,7,READY,YES
-Premier League,2026-12-20T14:00:00Z,Nott'm Forest,Everton,Nottingham Forest FC,Everton FC,25,25,READY,YES
-Premier League,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,Sunderland AFC,Crystal Palace FC,25,25,READY,YES
-Premier League,2026-12-20T16:30:00Z,Arsenal,Man Utd,Arsenal FC,Manchester United FC,25,25,READY,YES
-Premier League,2026-12-21T20:00:00Z,Chelsea,Aston Villa,Chelsea FC,Aston Villa FC,25,25,READY,YES
-Premier League,2026-12-26T12:30:00Z,Aston Villa,Leeds,Aston Villa FC,Leeds United FC,25,25,READY,YES
-Premier League,2026-12-26T15:00:00Z,Everton,Sunderland,Everton FC,Sunderland AFC,25,25,READY,YES
-Premier League,2026-12-26T15:00:00Z,Fulham,Brighton,Fulham FC,Brighton & Hove Albion FC,25,25,READY,YES
+Premier League,2026-12-20T14:00:00Z,Nott'm Forest,Everton,Nottingham Forest FC,Everton FC,25,26,READY,YES
+Premier League,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,Sunderland AFC,Crystal Palace FC,25,26,READY,YES
+Premier League,2026-12-20T16:30:00Z,Arsenal,Man Utd,Arsenal FC,Manchester United FC,25,26,READY,YES
+Premier League,2026-12-21T20:00:00Z,Chelsea,Aston Villa,Chelsea FC,Aston Villa FC,26,25,READY,YES
+Premier League,2026-12-26T12:30:00Z,Aston Villa,Leeds,Aston Villa FC,Leeds United FC,26,26,READY,YES
+Premier League,2026-12-26T15:00:00Z,Everton,Sunderland,Everton FC,Sunderland AFC,25,26,READY,YES
+Premier League,2026-12-26T15:00:00Z,Fulham,Brighton,Fulham FC,Brighton & Hove Albion FC,25,26,READY,YES
 Premier League,2026-12-26T15:00:00Z,Ipswich,Brentford,Ipswich,Brentford FC,6,25,READY,YES
-Premier League,2026-12-26T15:00:00Z,Spurs,Bournemouth,Tottenham Hotspur FC,AFC Bournemouth,25,25,READY,YES
-Premier League,2026-12-26T17:30:00Z,Hull,Liverpool,Hull,Liverpool FC,6,25,READY,YES
-Premier League,2026-12-26T20:00:00Z,Newcastle,Man City,Newcastle United FC,Manchester City FC,25,25,READY,YES
+Premier League,2026-12-26T15:00:00Z,Spurs,Bournemouth,Tottenham Hotspur FC,AFC Bournemouth,26,25,READY,YES
+Premier League,2026-12-26T17:30:00Z,Hull,Liverpool,Hull,Liverpool FC,7,25,READY,YES
+Premier League,2026-12-26T20:00:00Z,Newcastle,Man City,Newcastle United FC,Manchester City FC,26,25,READY,YES
 Premier League,2026-12-27T14:00:00Z,Coventry,Chelsea,Coventry,Chelsea FC,7,25,READY,YES
-Premier League,2026-12-27T16:30:00Z,Man Utd,Nott'm Forest,Manchester United FC,Nottingham Forest FC,25,25,READY,YES
-Premier League,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,Crystal Palace FC,Arsenal FC,25,25,READY,YES
-Premier League,2026-12-29T19:30:00Z,Hull,Leeds,Hull,Leeds United FC,6,25,READY,YES
-Premier League,2026-12-29T19:30:00Z,Spurs,Brighton,Tottenham Hotspur FC,Brighton & Hove Albion FC,25,25,READY,YES
+Premier League,2026-12-27T16:30:00Z,Man Utd,Nott'm Forest,Manchester United FC,Nottingham Forest FC,25,26,READY,YES
+Premier League,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,Crystal Palace FC,Arsenal FC,25,26,READY,YES
+Premier League,2026-12-29T19:30:00Z,Hull,Leeds,Hull,Leeds United FC,7,26,READY,YES
+Premier League,2026-12-29T19:30:00Z,Spurs,Brighton,Tottenham Hotspur FC,Brighton & Hove Albion FC,26,26,READY,YES
 Premier League,2026-12-29T20:15:00Z,Everton,Man City,Everton FC,Manchester City FC,25,25,READY,YES
 Premier League,2026-12-30T19:30:00Z,Coventry,Brentford,Coventry,Brentford FC,7,25,READY,YES
 Premier League,2026-12-30T19:30:00Z,Crystal Palace,Bournemouth,Crystal Palace FC,AFC Bournemouth,25,25,READY,YES
-Premier League,2026-12-30T19:30:00Z,Fulham,Arsenal,Fulham FC,Arsenal FC,25,25,READY,YES
-Premier League,2026-12-30T19:30:00Z,Man Utd,Sunderland,Manchester United FC,Sunderland AFC,25,25,READY,YES
-Premier League,2026-12-30T19:30:00Z,Newcastle,Nott'm Forest,Newcastle United FC,Nottingham Forest FC,25,25,READY,YES
-Premier League,2026-12-30T20:15:00Z,Aston Villa,Liverpool,Aston Villa FC,Liverpool FC,25,25,READY,YES
+Premier League,2026-12-30T19:30:00Z,Fulham,Arsenal,Fulham FC,Arsenal FC,25,26,READY,YES
+Premier League,2026-12-30T19:30:00Z,Man Utd,Sunderland,Manchester United FC,Sunderland AFC,25,26,READY,YES
+Premier League,2026-12-30T19:30:00Z,Newcastle,Nott'm Forest,Newcastle United FC,Nottingham Forest FC,26,26,READY,YES
+Premier League,2026-12-30T20:15:00Z,Aston Villa,Liverpool,Aston Villa FC,Liverpool FC,26,25,READY,YES
 Premier League,2026-12-30T20:15:00Z,Ipswich,Chelsea,Ipswich,Chelsea FC,6,25,READY,YES
-Premier League,2027-01-01T20:00:00Z,Leeds,Everton,Leeds United FC,Everton FC,25,25,READY,YES
-Premier League,2027-01-02T12:30:00Z,Brighton,Man Utd,Brighton & Hove Albion FC,Manchester United FC,25,25,READY,YES
+Premier League,2027-01-01T20:00:00Z,Leeds,Everton,Leeds United FC,Everton FC,25,26,READY,YES
+Premier League,2027-01-02T12:30:00Z,Brighton,Man Utd,Brighton & Hove Albion FC,Manchester United FC,25,26,READY,YES
 Premier League,2027-01-02T15:00:00Z,Arsenal,Ipswich,Arsenal FC,Ipswich,25,7,READY,YES
-Premier League,2027-01-02T15:00:00Z,Brentford,Crystal Palace,Brentford FC,Crystal Palace FC,25,25,READY,YES
-Premier League,2027-01-02T15:00:00Z,Liverpool,Coventry,Liverpool FC,Coventry,25,6,READY,YES
-Premier League,2027-01-02T15:00:00Z,Nott'm Forest,Fulham,Nottingham Forest FC,Fulham FC,25,25,READY,YES
+Premier League,2027-01-02T15:00:00Z,Brentford,Crystal Palace,Brentford FC,Crystal Palace FC,26,26,READY,YES
+Premier League,2027-01-02T15:00:00Z,Liverpool,Coventry,Liverpool FC,Coventry,26,6,READY,YES
+Premier League,2027-01-02T15:00:00Z,Nott'm Forest,Fulham,Nottingham Forest FC,Fulham FC,25,26,READY,YES
 Premier League,2027-01-02T15:00:00Z,Sunderland,Hull,Sunderland AFC,Hull,25,6,READY,YES
-Premier League,2027-01-02T17:30:00Z,Bournemouth,Aston Villa,AFC Bournemouth,Aston Villa FC,25,25,READY,YES
-Premier League,2027-01-03T14:00:00Z,Chelsea,Newcastle,Chelsea FC,Newcastle United FC,25,25,READY,YES
-Premier League,2027-01-03T16:30:00Z,Man City,Spurs,Manchester City FC,Tottenham Hotspur FC,25,25,READY,YES
+Premier League,2027-01-02T17:30:00Z,Bournemouth,Aston Villa,AFC Bournemouth,Aston Villa FC,26,25,READY,YES
+Premier League,2027-01-03T14:00:00Z,Chelsea,Newcastle,Chelsea FC,Newcastle United FC,26,25,READY,YES
+Premier League,2027-01-03T16:30:00Z,Man City,Spurs,Manchester City FC,Tottenham Hotspur FC,26,25,READY,YES
 Premier League,2027-01-05T19:30:00Z,Arsenal,Brentford,Arsenal FC,Brentford FC,25,25,READY,YES
 Premier League,2027-01-05T19:30:00Z,Brighton,Bournemouth,Brighton & Hove Albion FC,AFC Bournemouth,25,25,READY,YES
 Premier League,2027-01-05T19:30:00Z,Everton,Aston Villa,Everton FC,Aston Villa FC,25,25,READY,YES
@@ -70,16 +69,16 @@ Premier League,2027-01-06T19:30:00Z,Fulham,Spurs,Fulham FC,Tottenham Hotspur FC,
 Premier League,2027-01-06T19:30:00Z,Ipswich,Coventry,Ipswich,Coventry,6,6,READY,YES
 Premier League,2027-01-06T20:15:00Z,Leeds,Man City,Leeds United FC,Manchester City FC,25,25,READY,YES
 Premier League,2027-01-07T20:00:00Z,Man Utd,Newcastle,Manchester United FC,Newcastle United FC,25,25,READY,YES
-Premier League,2027-01-16T12:30:00Z,Coventry,Everton,Coventry,Everton FC,7,25,READY,YES
-Premier League,2027-01-16T15:00:00Z,Chelsea,Sunderland,Chelsea FC,Sunderland AFC,25,25,READY,YES
-Premier League,2027-01-16T15:00:00Z,Hull,Arsenal,Hull,Arsenal FC,6,25,READY,YES
-Premier League,2027-01-16T15:00:00Z,Liverpool,Crystal Palace,Liverpool FC,Crystal Palace FC,25,25,READY,YES
-Premier League,2027-01-16T15:00:00Z,Man City,Nott'm Forest,Manchester City FC,Nottingham Forest FC,25,25,READY,YES
-Premier League,2027-01-16T15:00:00Z,Newcastle,Fulham,Newcastle United FC,Fulham FC,25,25,READY,YES
-Premier League,2027-01-16T17:30:00Z,Aston Villa,Man Utd,Aston Villa FC,Manchester United FC,25,25,READY,YES
-Premier League,2027-01-17T14:00:00Z,Bournemouth,Ipswich,AFC Bournemouth,Ipswich,25,7,READY,YES
-Premier League,2027-01-17T16:30:00Z,Spurs,Leeds,Tottenham Hotspur FC,Leeds United FC,25,25,READY,YES
-Premier League,2027-01-18T20:00:00Z,Brentford,Brighton,Brentford FC,Brighton & Hove Albion FC,25,25,READY,YES
+Premier League,2027-01-16T12:30:00Z,Coventry,Everton,Coventry,Everton FC,7,26,READY,YES
+Premier League,2027-01-16T15:00:00Z,Chelsea,Sunderland,Chelsea FC,Sunderland AFC,26,26,READY,YES
+Premier League,2027-01-16T15:00:00Z,Hull,Arsenal,Hull,Arsenal FC,7,26,READY,YES
+Premier League,2027-01-16T15:00:00Z,Liverpool,Crystal Palace,Liverpool FC,Crystal Palace FC,26,26,READY,YES
+Premier League,2027-01-16T15:00:00Z,Man City,Nott'm Forest,Manchester City FC,Nottingham Forest FC,26,26,READY,YES
+Premier League,2027-01-16T15:00:00Z,Newcastle,Fulham,Newcastle United FC,Fulham FC,26,26,READY,YES
+Premier League,2027-01-16T17:30:00Z,Aston Villa,Man Utd,Aston Villa FC,Manchester United FC,26,26,READY,YES
+Premier League,2027-01-17T14:00:00Z,Bournemouth,Ipswich,AFC Bournemouth,Ipswich,26,7,READY,YES
+Premier League,2027-01-17T16:30:00Z,Spurs,Leeds,Tottenham Hotspur FC,Leeds United FC,26,26,READY,YES
+Premier League,2027-01-18T20:00:00Z,Brentford,Brighton,Brentford FC,Brighton & Hove Albion FC,26,26,READY,YES
 Premier League,2027-01-23T15:00:00Z,Fulham,Aston Villa,Fulham FC,Aston Villa FC,25,25,READY,YES
 Premier League,2027-01-23T15:00:00Z,Ipswich,Hull,Ipswich,Hull,6,6,READY,YES
 Premier League,2027-01-23T17:30:00Z,Arsenal,Newcastle,Arsenal FC,Newcastle United FC,25,25,READY,YES
@@ -90,16 +89,16 @@ Premier League,2027-01-24T14:00:00Z,Nott'm Forest,Bournemouth,Nottingham Forest 
 Premier League,2027-01-24T14:00:00Z,Sunderland,Coventry,Sunderland AFC,Coventry,25,6,READY,YES
 Premier League,2027-01-24T16:30:00Z,Man Utd,Liverpool,Manchester United FC,Liverpool FC,25,25,READY,YES
 Premier League,2027-01-25T20:00:00Z,Leeds,Chelsea,Leeds United FC,Chelsea FC,25,25,READY,YES
-Premier League,2027-01-30T12:30:00Z,Liverpool,Everton,Liverpool FC,Everton FC,25,25,READY,YES
-Premier League,2027-01-30T15:00:00Z,Aston Villa,Ipswich,Aston Villa FC,Ipswich,25,7,READY,YES
-Premier League,2027-01-30T15:00:00Z,Newcastle,Brighton,Newcastle United FC,Brighton & Hove Albion FC,25,25,READY,YES
-Premier League,2027-01-30T17:30:00Z,Chelsea,Nott'm Forest,Chelsea FC,Nottingham Forest FC,25,25,READY,YES
-Premier League,2027-01-31T14:00:00Z,Bournemouth,Fulham,AFC Bournemouth,Fulham FC,25,25,READY,YES
-Premier League,2027-01-31T14:00:00Z,Coventry,Leeds,Coventry,Leeds United FC,7,25,READY,YES
-Premier League,2027-01-31T14:00:00Z,Hull,Crystal Palace,Hull,Crystal Palace FC,6,25,READY,YES
-Premier League,2027-01-31T14:00:00Z,Spurs,Sunderland,Tottenham Hotspur FC,Sunderland AFC,25,25,READY,YES
-Premier League,2027-01-31T16:30:00Z,Man City,Arsenal,Manchester City FC,Arsenal FC,25,25,READY,YES
-Premier League,2027-02-01T20:00:00Z,Brentford,Man Utd,Brentford FC,Manchester United FC,25,25,READY,YES
+Premier League,2027-01-30T12:30:00Z,Liverpool,Everton,Liverpool FC,Everton FC,26,26,READY,YES
+Premier League,2027-01-30T15:00:00Z,Aston Villa,Ipswich,Aston Villa FC,Ipswich,26,7,READY,YES
+Premier League,2027-01-30T15:00:00Z,Newcastle,Brighton,Newcastle United FC,Brighton & Hove Albion FC,26,26,READY,YES
+Premier League,2027-01-30T17:30:00Z,Chelsea,Nott'm Forest,Chelsea FC,Nottingham Forest FC,26,26,READY,YES
+Premier League,2027-01-31T14:00:00Z,Bournemouth,Fulham,AFC Bournemouth,Fulham FC,26,26,READY,YES
+Premier League,2027-01-31T14:00:00Z,Coventry,Leeds,Coventry,Leeds United FC,7,26,READY,YES
+Premier League,2027-01-31T14:00:00Z,Hull,Crystal Palace,Hull,Crystal Palace FC,7,26,READY,YES
+Premier League,2027-01-31T14:00:00Z,Spurs,Sunderland,Tottenham Hotspur FC,Sunderland AFC,26,26,READY,YES
+Premier League,2027-01-31T16:30:00Z,Man City,Arsenal,Manchester City FC,Arsenal FC,26,26,READY,YES
+Premier League,2027-02-01T20:00:00Z,Brentford,Man Utd,Brentford FC,Manchester United FC,26,26,READY,YES
 Premier League,2027-02-06T15:00:00Z,Arsenal,Liverpool,Arsenal FC,Liverpool FC,25,25,READY,YES
 Premier League,2027-02-06T15:00:00Z,Brighton,Hull,Brighton & Hove Albion FC,Hull,25,6,READY,YES
 Premier League,2027-02-06T15:00:00Z,Crystal Palace,Coventry,Crystal Palace FC,Coventry,25,6,READY,YES
@@ -110,151 +109,151 @@ Premier League,2027-02-06T15:00:00Z,Leeds,Bournemouth,Leeds United FC,AFC Bourne
 Premier League,2027-02-06T15:00:00Z,Man Utd,Chelsea,Manchester United FC,Chelsea FC,25,25,READY,YES
 Premier League,2027-02-06T15:00:00Z,Nott'm Forest,Brentford,Nottingham Forest FC,Brentford FC,25,25,READY,YES
 Premier League,2027-02-06T15:00:00Z,Sunderland,Aston Villa,Sunderland AFC,Aston Villa FC,25,25,READY,YES
-Premier League,2027-02-10T20:00:00Z,Aston Villa,Bournemouth,Aston Villa FC,AFC Bournemouth,25,25,READY,YES
+Premier League,2027-02-10T20:00:00Z,Aston Villa,Bournemouth,Aston Villa FC,AFC Bournemouth,26,25,READY,YES
 Premier League,2027-02-10T20:00:00Z,Coventry,Liverpool,Coventry,Liverpool FC,7,25,READY,YES
 Premier League,2027-02-10T20:00:00Z,Crystal Palace,Brentford,Crystal Palace FC,Brentford FC,25,25,READY,YES
-Premier League,2027-02-10T20:00:00Z,Everton,Leeds,Everton FC,Leeds United FC,25,25,READY,YES
-Premier League,2027-02-10T20:00:00Z,Fulham,Nott'm Forest,Fulham FC,Nottingham Forest FC,25,25,READY,YES
-Premier League,2027-02-10T20:00:00Z,Hull,Sunderland,Hull,Sunderland AFC,6,25,READY,YES
-Premier League,2027-02-10T20:00:00Z,Ipswich,Arsenal,Ipswich,Arsenal FC,6,25,READY,YES
-Premier League,2027-02-10T20:00:00Z,Man Utd,Brighton,Manchester United FC,Brighton & Hove Albion FC,25,25,READY,YES
-Premier League,2027-02-10T20:00:00Z,Newcastle,Chelsea,Newcastle United FC,Chelsea FC,25,25,READY,YES
-Premier League,2027-02-10T20:00:00Z,Spurs,Man City,Tottenham Hotspur FC,Manchester City FC,25,25,READY,YES
-Premier League,2027-02-20T15:00:00Z,Arsenal,Fulham,Arsenal FC,Fulham FC,25,25,READY,YES
-Premier League,2027-02-20T15:00:00Z,Bournemouth,Crystal Palace,AFC Bournemouth,Crystal Palace FC,25,25,READY,YES
-Premier League,2027-02-20T15:00:00Z,Brentford,Coventry,Brentford FC,Coventry,25,6,READY,YES
+Premier League,2027-02-10T20:00:00Z,Everton,Leeds,Everton FC,Leeds United FC,25,26,READY,YES
+Premier League,2027-02-10T20:00:00Z,Fulham,Nott'm Forest,Fulham FC,Nottingham Forest FC,25,26,READY,YES
+Premier League,2027-02-10T20:00:00Z,Hull,Sunderland,Hull,Sunderland AFC,7,26,READY,YES
+Premier League,2027-02-10T20:00:00Z,Ipswich,Arsenal,Ipswich,Arsenal FC,6,26,READY,YES
+Premier League,2027-02-10T20:00:00Z,Man Utd,Brighton,Manchester United FC,Brighton & Hove Albion FC,25,26,READY,YES
+Premier League,2027-02-10T20:00:00Z,Newcastle,Chelsea,Newcastle United FC,Chelsea FC,26,25,READY,YES
+Premier League,2027-02-10T20:00:00Z,Spurs,Man City,Tottenham Hotspur FC,Manchester City FC,26,25,READY,YES
+Premier League,2027-02-20T15:00:00Z,Arsenal,Fulham,Arsenal FC,Fulham FC,25,26,READY,YES
+Premier League,2027-02-20T15:00:00Z,Bournemouth,Crystal Palace,AFC Bournemouth,Crystal Palace FC,26,26,READY,YES
+Premier League,2027-02-20T15:00:00Z,Brentford,Coventry,Brentford FC,Coventry,26,6,READY,YES
 Premier League,2027-02-20T15:00:00Z,Brighton,Spurs,Brighton & Hove Albion FC,Tottenham Hotspur FC,25,25,READY,YES
-Premier League,2027-02-20T15:00:00Z,Chelsea,Ipswich,Chelsea FC,Ipswich,25,7,READY,YES
+Premier League,2027-02-20T15:00:00Z,Chelsea,Ipswich,Chelsea FC,Ipswich,26,7,READY,YES
 Premier League,2027-02-20T15:00:00Z,Leeds,Aston Villa,Leeds United FC,Aston Villa FC,25,25,READY,YES
-Premier League,2027-02-20T15:00:00Z,Liverpool,Hull,Liverpool FC,Hull,25,6,READY,YES
-Premier League,2027-02-20T15:00:00Z,Man City,Newcastle,Manchester City FC,Newcastle United FC,25,25,READY,YES
-Premier League,2027-02-20T15:00:00Z,Nott'm Forest,Man Utd,Nottingham Forest FC,Manchester United FC,25,25,READY,YES
-Premier League,2027-02-20T15:00:00Z,Sunderland,Everton,Sunderland AFC,Everton FC,25,25,READY,YES
-Premier League,2027-02-27T15:00:00Z,Aston Villa,Chelsea,Aston Villa FC,Chelsea FC,25,25,READY,YES
+Premier League,2027-02-20T15:00:00Z,Liverpool,Hull,Liverpool FC,Hull,26,6,READY,YES
+Premier League,2027-02-20T15:00:00Z,Man City,Newcastle,Manchester City FC,Newcastle United FC,26,25,READY,YES
+Premier League,2027-02-20T15:00:00Z,Nott'm Forest,Man Utd,Nottingham Forest FC,Manchester United FC,25,26,READY,YES
+Premier League,2027-02-20T15:00:00Z,Sunderland,Everton,Sunderland AFC,Everton FC,25,26,READY,YES
+Premier League,2027-02-27T15:00:00Z,Aston Villa,Chelsea,Aston Villa FC,Chelsea FC,26,25,READY,YES
 Premier League,2027-02-27T15:00:00Z,Coventry,Bournemouth,Coventry,AFC Bournemouth,7,25,READY,YES
-Premier League,2027-02-27T15:00:00Z,Crystal Palace,Sunderland,Crystal Palace FC,Sunderland AFC,25,25,READY,YES
-Premier League,2027-02-27T15:00:00Z,Everton,Nott'm Forest,Everton FC,Nottingham Forest FC,25,25,READY,YES
-Premier League,2027-02-27T15:00:00Z,Fulham,Leeds,Fulham FC,Leeds United FC,25,25,READY,YES
-Premier League,2027-02-27T15:00:00Z,Hull,Man City,Hull,Manchester City FC,6,25,READY,YES
-Premier League,2027-02-27T15:00:00Z,Ipswich,Brighton,Ipswich,Brighton & Hove Albion FC,6,25,READY,YES
-Premier League,2027-02-27T15:00:00Z,Man Utd,Arsenal,Manchester United FC,Arsenal FC,25,25,READY,YES
-Premier League,2027-02-27T15:00:00Z,Newcastle,Brentford,Newcastle United FC,Brentford FC,25,25,READY,YES
-Premier League,2027-02-27T15:00:00Z,Spurs,Liverpool,Tottenham Hotspur FC,Liverpool FC,25,25,READY,YES
-Premier League,2027-03-03T20:00:00Z,Arsenal,Crystal Palace,Arsenal FC,Crystal Palace FC,25,25,READY,YES
-Premier League,2027-03-03T20:00:00Z,Bournemouth,Spurs,AFC Bournemouth,Tottenham Hotspur FC,25,25,READY,YES
-Premier League,2027-03-03T20:00:00Z,Brentford,Ipswich,Brentford FC,Ipswich,25,7,READY,YES
-Premier League,2027-03-03T20:00:00Z,Brighton,Fulham,Brighton & Hove Albion FC,Fulham FC,25,25,READY,YES
-Premier League,2027-03-03T20:00:00Z,Chelsea,Coventry,Chelsea FC,Coventry,25,6,READY,YES
+Premier League,2027-02-27T15:00:00Z,Crystal Palace,Sunderland,Crystal Palace FC,Sunderland AFC,25,26,READY,YES
+Premier League,2027-02-27T15:00:00Z,Everton,Nott'm Forest,Everton FC,Nottingham Forest FC,25,26,READY,YES
+Premier League,2027-02-27T15:00:00Z,Fulham,Leeds,Fulham FC,Leeds United FC,25,26,READY,YES
+Premier League,2027-02-27T15:00:00Z,Hull,Man City,Hull,Manchester City FC,7,25,READY,YES
+Premier League,2027-02-27T15:00:00Z,Ipswich,Brighton,Ipswich,Brighton & Hove Albion FC,6,26,READY,YES
+Premier League,2027-02-27T15:00:00Z,Man Utd,Arsenal,Manchester United FC,Arsenal FC,25,26,READY,YES
+Premier League,2027-02-27T15:00:00Z,Newcastle,Brentford,Newcastle United FC,Brentford FC,26,25,READY,YES
+Premier League,2027-02-27T15:00:00Z,Spurs,Liverpool,Tottenham Hotspur FC,Liverpool FC,26,25,READY,YES
+Premier League,2027-03-03T20:00:00Z,Arsenal,Crystal Palace,Arsenal FC,Crystal Palace FC,25,26,READY,YES
+Premier League,2027-03-03T20:00:00Z,Bournemouth,Spurs,AFC Bournemouth,Tottenham Hotspur FC,26,25,READY,YES
+Premier League,2027-03-03T20:00:00Z,Brentford,Ipswich,Brentford FC,Ipswich,26,7,READY,YES
+Premier League,2027-03-03T20:00:00Z,Brighton,Fulham,Brighton & Hove Albion FC,Fulham FC,25,26,READY,YES
+Premier League,2027-03-03T20:00:00Z,Chelsea,Coventry,Chelsea FC,Coventry,26,6,READY,YES
 Premier League,2027-03-03T20:00:00Z,Leeds,Hull,Leeds United FC,Hull,25,6,READY,YES
-Premier League,2027-03-03T20:00:00Z,Liverpool,Aston Villa,Liverpool FC,Aston Villa FC,25,25,READY,YES
-Premier League,2027-03-03T20:00:00Z,Man City,Everton,Manchester City FC,Everton FC,25,25,READY,YES
+Premier League,2027-03-03T20:00:00Z,Liverpool,Aston Villa,Liverpool FC,Aston Villa FC,26,25,READY,YES
+Premier League,2027-03-03T20:00:00Z,Man City,Everton,Manchester City FC,Everton FC,26,26,READY,YES
 Premier League,2027-03-03T20:00:00Z,Nott'm Forest,Newcastle,Nottingham Forest FC,Newcastle United FC,25,25,READY,YES
-Premier League,2027-03-03T20:00:00Z,Sunderland,Man Utd,Sunderland AFC,Manchester United FC,25,25,READY,YES
-Premier League,2027-03-13T15:00:00Z,Aston Villa,Hull,Aston Villa FC,Hull,25,6,READY,YES
-Premier League,2027-03-13T15:00:00Z,Bournemouth,Newcastle,AFC Bournemouth,Newcastle United FC,25,25,READY,YES
-Premier League,2027-03-13T15:00:00Z,Chelsea,Arsenal,Chelsea FC,Arsenal FC,25,25,READY,YES
+Premier League,2027-03-03T20:00:00Z,Sunderland,Man Utd,Sunderland AFC,Manchester United FC,25,26,READY,YES
+Premier League,2027-03-13T15:00:00Z,Aston Villa,Hull,Aston Villa FC,Hull,26,6,READY,YES
+Premier League,2027-03-13T15:00:00Z,Bournemouth,Newcastle,AFC Bournemouth,Newcastle United FC,26,25,READY,YES
+Premier League,2027-03-13T15:00:00Z,Chelsea,Arsenal,Chelsea FC,Arsenal FC,26,26,READY,YES
 Premier League,2027-03-13T15:00:00Z,Coventry,Man City,Coventry,Manchester City FC,7,25,READY,YES
-Premier League,2027-03-13T15:00:00Z,Crystal Palace,Fulham,Crystal Palace FC,Fulham FC,25,25,READY,YES
-Premier League,2027-03-13T15:00:00Z,Leeds,Brighton,Leeds United FC,Brighton & Hove Albion FC,25,25,READY,YES
-Premier League,2027-03-13T15:00:00Z,Liverpool,Ipswich,Liverpool FC,Ipswich,25,7,READY,YES
-Premier League,2027-03-13T15:00:00Z,Man Utd,Everton,Manchester United FC,Everton FC,25,25,READY,YES
-Premier League,2027-03-13T15:00:00Z,Spurs,Nott'm Forest,Tottenham Hotspur FC,Nottingham Forest FC,25,25,READY,YES
+Premier League,2027-03-13T15:00:00Z,Crystal Palace,Fulham,Crystal Palace FC,Fulham FC,25,26,READY,YES
+Premier League,2027-03-13T15:00:00Z,Leeds,Brighton,Leeds United FC,Brighton & Hove Albion FC,25,26,READY,YES
+Premier League,2027-03-13T15:00:00Z,Liverpool,Ipswich,Liverpool FC,Ipswich,26,7,READY,YES
+Premier League,2027-03-13T15:00:00Z,Man Utd,Everton,Manchester United FC,Everton FC,25,26,READY,YES
+Premier League,2027-03-13T15:00:00Z,Spurs,Nott'm Forest,Tottenham Hotspur FC,Nottingham Forest FC,26,26,READY,YES
 Premier League,2027-03-13T15:00:00Z,Sunderland,Brentford,Sunderland AFC,Brentford FC,25,25,READY,YES
-Premier League,2027-03-20T15:00:00Z,Arsenal,Sunderland,Arsenal FC,Sunderland AFC,25,25,READY,YES
-Premier League,2027-03-20T15:00:00Z,Brentford,Bournemouth,Brentford FC,AFC Bournemouth,25,25,READY,YES
+Premier League,2027-03-20T15:00:00Z,Arsenal,Sunderland,Arsenal FC,Sunderland AFC,25,26,READY,YES
+Premier League,2027-03-20T15:00:00Z,Brentford,Bournemouth,Brentford FC,AFC Bournemouth,26,25,READY,YES
 Premier League,2027-03-20T15:00:00Z,Brighton,Coventry,Brighton & Hove Albion FC,Coventry,25,6,READY,YES
 Premier League,2027-03-20T15:00:00Z,Everton,Spurs,Everton FC,Tottenham Hotspur FC,25,25,READY,YES
 Premier League,2027-03-20T15:00:00Z,Fulham,Liverpool,Fulham FC,Liverpool FC,25,25,READY,YES
-Premier League,2027-03-20T15:00:00Z,Hull,Chelsea,Hull,Chelsea FC,6,25,READY,YES
-Premier League,2027-03-20T15:00:00Z,Ipswich,Crystal Palace,Ipswich,Crystal Palace FC,6,25,READY,YES
-Premier League,2027-03-20T15:00:00Z,Man City,Man Utd,Manchester City FC,Manchester United FC,25,25,READY,YES
-Premier League,2027-03-20T15:00:00Z,Newcastle,Leeds,Newcastle United FC,Leeds United FC,25,25,READY,YES
+Premier League,2027-03-20T15:00:00Z,Hull,Chelsea,Hull,Chelsea FC,7,25,READY,YES
+Premier League,2027-03-20T15:00:00Z,Ipswich,Crystal Palace,Ipswich,Crystal Palace FC,6,26,READY,YES
+Premier League,2027-03-20T15:00:00Z,Man City,Man Utd,Manchester City FC,Manchester United FC,26,26,READY,YES
+Premier League,2027-03-20T15:00:00Z,Newcastle,Leeds,Newcastle United FC,Leeds United FC,26,26,READY,YES
 Premier League,2027-03-20T15:00:00Z,Nott'm Forest,Aston Villa,Nottingham Forest FC,Aston Villa FC,25,25,READY,YES
-Premier League,2027-04-10T14:00:00Z,Aston Villa,Brighton,Aston Villa FC,Brighton & Hove Albion FC,25,25,READY,YES
-Premier League,2027-04-10T14:00:00Z,Bournemouth,Man City,AFC Bournemouth,Manchester City FC,25,25,READY,YES
-Premier League,2027-04-10T14:00:00Z,Chelsea,Fulham,Chelsea FC,Fulham FC,25,25,READY,YES
-Premier League,2027-04-10T14:00:00Z,Coventry,Arsenal,Coventry,Arsenal FC,7,25,READY,YES
-Premier League,2027-04-10T14:00:00Z,Crystal Palace,Everton,Crystal Palace FC,Everton FC,25,25,READY,YES
-Premier League,2027-04-10T14:00:00Z,Leeds,Nott'm Forest,Leeds United FC,Nottingham Forest FC,25,25,READY,YES
-Premier League,2027-04-10T14:00:00Z,Liverpool,Newcastle,Liverpool FC,Newcastle United FC,25,25,READY,YES
+Premier League,2027-04-10T14:00:00Z,Aston Villa,Brighton,Aston Villa FC,Brighton & Hove Albion FC,26,26,READY,YES
+Premier League,2027-04-10T14:00:00Z,Bournemouth,Man City,AFC Bournemouth,Manchester City FC,26,25,READY,YES
+Premier League,2027-04-10T14:00:00Z,Chelsea,Fulham,Chelsea FC,Fulham FC,26,26,READY,YES
+Premier League,2027-04-10T14:00:00Z,Coventry,Arsenal,Coventry,Arsenal FC,7,26,READY,YES
+Premier League,2027-04-10T14:00:00Z,Crystal Palace,Everton,Crystal Palace FC,Everton FC,25,26,READY,YES
+Premier League,2027-04-10T14:00:00Z,Leeds,Nott'm Forest,Leeds United FC,Nottingham Forest FC,25,26,READY,YES
+Premier League,2027-04-10T14:00:00Z,Liverpool,Newcastle,Liverpool FC,Newcastle United FC,26,25,READY,YES
 Premier League,2027-04-10T14:00:00Z,Man Utd,Hull,Manchester United FC,Hull,25,6,READY,YES
-Premier League,2027-04-10T14:00:00Z,Spurs,Brentford,Tottenham Hotspur FC,Brentford FC,25,25,READY,YES
+Premier League,2027-04-10T14:00:00Z,Spurs,Brentford,Tottenham Hotspur FC,Brentford FC,26,25,READY,YES
 Premier League,2027-04-10T14:00:00Z,Sunderland,Ipswich,Sunderland AFC,Ipswich,25,7,READY,YES
 Premier League,2027-04-17T14:00:00Z,Arsenal,Aston Villa,Arsenal FC,Aston Villa FC,25,25,READY,YES
-Premier League,2027-04-17T14:00:00Z,Brentford,Leeds,Brentford FC,Leeds United FC,25,25,READY,YES
+Premier League,2027-04-17T14:00:00Z,Brentford,Leeds,Brentford FC,Leeds United FC,26,26,READY,YES
 Premier League,2027-04-17T14:00:00Z,Brighton,Chelsea,Brighton & Hove Albion FC,Chelsea FC,25,25,READY,YES
 Premier League,2027-04-17T14:00:00Z,Everton,Bournemouth,Everton FC,AFC Bournemouth,25,25,READY,YES
-Premier League,2027-04-17T14:00:00Z,Fulham,Sunderland,Fulham FC,Sunderland AFC,25,25,READY,YES
-Premier League,2027-04-17T14:00:00Z,Hull,Coventry,Hull,Coventry,6,6,READY,YES
-Premier League,2027-04-17T14:00:00Z,Ipswich,Man Utd,Ipswich,Manchester United FC,6,25,READY,YES
-Premier League,2027-04-17T14:00:00Z,Man City,Crystal Palace,Manchester City FC,Crystal Palace FC,25,25,READY,YES
-Premier League,2027-04-17T14:00:00Z,Newcastle,Spurs,Newcastle United FC,Tottenham Hotspur FC,25,25,READY,YES
+Premier League,2027-04-17T14:00:00Z,Fulham,Sunderland,Fulham FC,Sunderland AFC,25,26,READY,YES
+Premier League,2027-04-17T14:00:00Z,Hull,Coventry,Hull,Coventry,7,6,READY,YES
+Premier League,2027-04-17T14:00:00Z,Ipswich,Man Utd,Ipswich,Manchester United FC,6,26,READY,YES
+Premier League,2027-04-17T14:00:00Z,Man City,Crystal Palace,Manchester City FC,Crystal Palace FC,26,26,READY,YES
+Premier League,2027-04-17T14:00:00Z,Newcastle,Spurs,Newcastle United FC,Tottenham Hotspur FC,26,25,READY,YES
 Premier League,2027-04-17T14:00:00Z,Nott'm Forest,Liverpool,Nottingham Forest FC,Liverpool FC,25,25,READY,YES
-Premier League,2027-04-24T14:00:00Z,Aston Villa,Coventry,Aston Villa FC,Coventry,25,6,READY,YES
-Premier League,2027-04-24T14:00:00Z,Bournemouth,Arsenal,AFC Bournemouth,Arsenal FC,25,25,READY,YES
-Premier League,2027-04-24T14:00:00Z,Brentford,Fulham,Brentford FC,Fulham FC,25,25,READY,YES
-Premier League,2027-04-24T14:00:00Z,Chelsea,Man City,Chelsea FC,Manchester City FC,25,25,READY,YES
-Premier League,2027-04-24T14:00:00Z,Everton,Brighton,Everton FC,Brighton & Hove Albion FC,25,25,READY,YES
+Premier League,2027-04-24T14:00:00Z,Aston Villa,Coventry,Aston Villa FC,Coventry,26,6,READY,YES
+Premier League,2027-04-24T14:00:00Z,Bournemouth,Arsenal,AFC Bournemouth,Arsenal FC,26,26,READY,YES
+Premier League,2027-04-24T14:00:00Z,Brentford,Fulham,Brentford FC,Fulham FC,26,26,READY,YES
+Premier League,2027-04-24T14:00:00Z,Chelsea,Man City,Chelsea FC,Manchester City FC,26,25,READY,YES
+Premier League,2027-04-24T14:00:00Z,Everton,Brighton,Everton FC,Brighton & Hove Albion FC,25,26,READY,YES
 Premier League,2027-04-24T14:00:00Z,Leeds,Liverpool,Leeds United FC,Liverpool FC,25,25,READY,YES
-Premier League,2027-04-24T14:00:00Z,Man Utd,Crystal Palace,Manchester United FC,Crystal Palace FC,25,25,READY,YES
-Premier League,2027-04-24T14:00:00Z,Newcastle,Ipswich,Newcastle United FC,Ipswich,25,7,READY,YES
-Premier League,2027-04-24T14:00:00Z,Nott'm Forest,Sunderland,Nottingham Forest FC,Sunderland AFC,25,25,READY,YES
-Premier League,2027-04-24T14:00:00Z,Spurs,Hull,Tottenham Hotspur FC,Hull,25,6,READY,YES
+Premier League,2027-04-24T14:00:00Z,Man Utd,Crystal Palace,Manchester United FC,Crystal Palace FC,25,26,READY,YES
+Premier League,2027-04-24T14:00:00Z,Newcastle,Ipswich,Newcastle United FC,Ipswich,26,7,READY,YES
+Premier League,2027-04-24T14:00:00Z,Nott'm Forest,Sunderland,Nottingham Forest FC,Sunderland AFC,25,26,READY,YES
+Premier League,2027-04-24T14:00:00Z,Spurs,Hull,Tottenham Hotspur FC,Hull,26,6,READY,YES
 Premier League,2027-05-01T14:00:00Z,Arsenal,Spurs,Arsenal FC,Tottenham Hotspur FC,25,25,READY,YES
-Premier League,2027-05-01T14:00:00Z,Brighton,Nott'm Forest,Brighton & Hove Albion FC,Nottingham Forest FC,25,25,READY,YES
-Premier League,2027-05-01T14:00:00Z,Coventry,Man Utd,Coventry,Manchester United FC,7,25,READY,YES
+Premier League,2027-05-01T14:00:00Z,Brighton,Nott'm Forest,Brighton & Hove Albion FC,Nottingham Forest FC,25,26,READY,YES
+Premier League,2027-05-01T14:00:00Z,Coventry,Man Utd,Coventry,Manchester United FC,7,26,READY,YES
 Premier League,2027-05-01T14:00:00Z,Crystal Palace,Aston Villa,Crystal Palace FC,Aston Villa FC,25,25,READY,YES
-Premier League,2027-05-01T14:00:00Z,Fulham,Everton,Fulham FC,Everton FC,25,25,READY,YES
-Premier League,2027-05-01T14:00:00Z,Hull,Bournemouth,Hull,AFC Bournemouth,6,25,READY,YES
-Premier League,2027-05-01T14:00:00Z,Ipswich,Leeds,Ipswich,Leeds United FC,6,25,READY,YES
-Premier League,2027-05-01T14:00:00Z,Liverpool,Chelsea,Liverpool FC,Chelsea FC,25,25,READY,YES
-Premier League,2027-05-01T14:00:00Z,Man City,Brentford,Manchester City FC,Brentford FC,25,25,READY,YES
+Premier League,2027-05-01T14:00:00Z,Fulham,Everton,Fulham FC,Everton FC,25,26,READY,YES
+Premier League,2027-05-01T14:00:00Z,Hull,Bournemouth,Hull,AFC Bournemouth,7,25,READY,YES
+Premier League,2027-05-01T14:00:00Z,Ipswich,Leeds,Ipswich,Leeds United FC,6,26,READY,YES
+Premier League,2027-05-01T14:00:00Z,Liverpool,Chelsea,Liverpool FC,Chelsea FC,26,25,READY,YES
+Premier League,2027-05-01T14:00:00Z,Man City,Brentford,Manchester City FC,Brentford FC,26,25,READY,YES
 Premier League,2027-05-01T14:00:00Z,Sunderland,Newcastle,Sunderland AFC,Newcastle United FC,25,25,READY,YES
-Premier League,2027-05-08T14:00:00Z,Bournemouth,Man Utd,AFC Bournemouth,Manchester United FC,25,25,READY,YES
-Premier League,2027-05-08T14:00:00Z,Brentford,Aston Villa,Brentford FC,Aston Villa FC,25,25,READY,YES
-Premier League,2027-05-08T14:00:00Z,Brighton,Sunderland,Brighton & Hove Albion FC,Sunderland AFC,25,25,READY,YES
+Premier League,2027-05-08T14:00:00Z,Bournemouth,Man Utd,AFC Bournemouth,Manchester United FC,26,26,READY,YES
+Premier League,2027-05-08T14:00:00Z,Brentford,Aston Villa,Brentford FC,Aston Villa FC,26,25,READY,YES
+Premier League,2027-05-08T14:00:00Z,Brighton,Sunderland,Brighton & Hove Albion FC,Sunderland AFC,25,26,READY,YES
 Premier League,2027-05-08T14:00:00Z,Everton,Hull,Everton FC,Hull,25,6,READY,YES
 Premier League,2027-05-08T14:00:00Z,Fulham,Ipswich,Fulham FC,Ipswich,25,7,READY,YES
-Premier League,2027-05-08T14:00:00Z,Leeds,Arsenal,Leeds United FC,Arsenal FC,25,25,READY,YES
-Premier League,2027-05-08T14:00:00Z,Man City,Liverpool,Manchester City FC,Liverpool FC,25,25,READY,YES
-Premier League,2027-05-08T14:00:00Z,Newcastle,Coventry,Newcastle United FC,Coventry,25,6,READY,YES
-Premier League,2027-05-08T14:00:00Z,Nott'm Forest,Crystal Palace,Nottingham Forest FC,Crystal Palace FC,25,25,READY,YES
-Premier League,2027-05-08T14:00:00Z,Spurs,Chelsea,Tottenham Hotspur FC,Chelsea FC,25,25,READY,YES
-Premier League,2027-05-15T14:00:00Z,Arsenal,Nott'm Forest,Arsenal FC,Nottingham Forest FC,25,25,READY,YES
-Premier League,2027-05-15T14:00:00Z,Aston Villa,Newcastle,Aston Villa FC,Newcastle United FC,25,25,READY,YES
-Premier League,2027-05-15T14:00:00Z,Chelsea,Everton,Chelsea FC,Everton FC,25,25,READY,YES
+Premier League,2027-05-08T14:00:00Z,Leeds,Arsenal,Leeds United FC,Arsenal FC,25,26,READY,YES
+Premier League,2027-05-08T14:00:00Z,Man City,Liverpool,Manchester City FC,Liverpool FC,26,25,READY,YES
+Premier League,2027-05-08T14:00:00Z,Newcastle,Coventry,Newcastle United FC,Coventry,26,6,READY,YES
+Premier League,2027-05-08T14:00:00Z,Nott'm Forest,Crystal Palace,Nottingham Forest FC,Crystal Palace FC,25,26,READY,YES
+Premier League,2027-05-08T14:00:00Z,Spurs,Chelsea,Tottenham Hotspur FC,Chelsea FC,26,25,READY,YES
+Premier League,2027-05-15T14:00:00Z,Arsenal,Nott'm Forest,Arsenal FC,Nottingham Forest FC,25,26,READY,YES
+Premier League,2027-05-15T14:00:00Z,Aston Villa,Newcastle,Aston Villa FC,Newcastle United FC,26,25,READY,YES
+Premier League,2027-05-15T14:00:00Z,Chelsea,Everton,Chelsea FC,Everton FC,26,26,READY,YES
 Premier League,2027-05-15T14:00:00Z,Coventry,Spurs,Coventry,Tottenham Hotspur FC,7,25,READY,YES
-Premier League,2027-05-15T14:00:00Z,Crystal Palace,Brighton,Crystal Palace FC,Brighton & Hove Albion FC,25,25,READY,YES
-Premier League,2027-05-15T14:00:00Z,Hull,Fulham,Hull,Fulham FC,6,25,READY,YES
+Premier League,2027-05-15T14:00:00Z,Crystal Palace,Brighton,Crystal Palace FC,Brighton & Hove Albion FC,25,26,READY,YES
+Premier League,2027-05-15T14:00:00Z,Hull,Fulham,Hull,Fulham FC,7,26,READY,YES
 Premier League,2027-05-15T14:00:00Z,Ipswich,Man City,Ipswich,Manchester City FC,6,25,READY,YES
-Premier League,2027-05-15T14:00:00Z,Liverpool,Brentford,Liverpool FC,Brentford FC,25,25,READY,YES
-Premier League,2027-05-15T14:00:00Z,Man Utd,Leeds,Manchester United FC,Leeds United FC,25,25,READY,YES
+Premier League,2027-05-15T14:00:00Z,Liverpool,Brentford,Liverpool FC,Brentford FC,26,25,READY,YES
+Premier League,2027-05-15T14:00:00Z,Man Utd,Leeds,Manchester United FC,Leeds United FC,25,26,READY,YES
 Premier League,2027-05-15T14:00:00Z,Sunderland,Bournemouth,Sunderland AFC,AFC Bournemouth,25,25,READY,YES
-Premier League,2027-05-23T14:00:00Z,Bournemouth,Chelsea,AFC Bournemouth,Chelsea FC,25,25,READY,YES
-Premier League,2027-05-23T14:00:00Z,Brentford,Hull,Brentford FC,Hull,25,6,READY,YES
+Premier League,2027-05-23T14:00:00Z,Bournemouth,Chelsea,AFC Bournemouth,Chelsea FC,26,25,READY,YES
+Premier League,2027-05-23T14:00:00Z,Brentford,Hull,Brentford FC,Hull,26,6,READY,YES
 Premier League,2027-05-23T14:00:00Z,Brighton,Liverpool,Brighton & Hove Albion FC,Liverpool FC,25,25,READY,YES
-Premier League,2027-05-23T14:00:00Z,Everton,Arsenal,Everton FC,Arsenal FC,25,25,READY,YES
+Premier League,2027-05-23T14:00:00Z,Everton,Arsenal,Everton FC,Arsenal FC,25,26,READY,YES
 Premier League,2027-05-23T14:00:00Z,Fulham,Coventry,Fulham FC,Coventry,25,6,READY,YES
-Premier League,2027-05-23T14:00:00Z,Leeds,Sunderland,Leeds United FC,Sunderland AFC,25,25,READY,YES
-Premier League,2027-05-23T14:00:00Z,Man City,Aston Villa,Manchester City FC,Aston Villa FC,25,25,READY,YES
-Premier League,2027-05-23T14:00:00Z,Newcastle,Crystal Palace,Newcastle United FC,Crystal Palace FC,25,25,READY,YES
+Premier League,2027-05-23T14:00:00Z,Leeds,Sunderland,Leeds United FC,Sunderland AFC,25,26,READY,YES
+Premier League,2027-05-23T14:00:00Z,Man City,Aston Villa,Manchester City FC,Aston Villa FC,26,25,READY,YES
+Premier League,2027-05-23T14:00:00Z,Newcastle,Crystal Palace,Newcastle United FC,Crystal Palace FC,26,26,READY,YES
 Premier League,2027-05-23T14:00:00Z,Nott'm Forest,Ipswich,Nottingham Forest FC,Ipswich,25,7,READY,YES
-Premier League,2027-05-23T14:00:00Z,Spurs,Man Utd,Tottenham Hotspur FC,Manchester United FC,25,25,READY,YES
-Premier League,2027-05-30T15:00:00Z,Arsenal,Brighton,Arsenal FC,Brighton & Hove Albion FC,25,25,READY,YES
-Premier League,2027-05-30T15:00:00Z,Aston Villa,Spurs,Aston Villa FC,Tottenham Hotspur FC,25,25,READY,YES
-Premier League,2027-05-30T15:00:00Z,Chelsea,Brentford,Chelsea FC,Brentford FC,25,25,READY,YES
-Premier League,2027-05-30T15:00:00Z,Coventry,Nott'm Forest,Coventry,Nottingham Forest FC,7,25,READY,YES
-Premier League,2027-05-30T15:00:00Z,Crystal Palace,Leeds,Crystal Palace FC,Leeds United FC,25,25,READY,YES
-Premier League,2027-05-30T15:00:00Z,Hull,Newcastle,Hull,Newcastle United FC,6,25,READY,YES
-Premier League,2027-05-30T15:00:00Z,Ipswich,Everton,Ipswich,Everton FC,6,25,READY,YES
-Premier League,2027-05-30T15:00:00Z,Liverpool,Bournemouth,Liverpool FC,AFC Bournemouth,25,25,READY,YES
-Premier League,2027-05-30T15:00:00Z,Man Utd,Fulham,Manchester United FC,Fulham FC,25,25,READY,YES
+Premier League,2027-05-23T14:00:00Z,Spurs,Man Utd,Tottenham Hotspur FC,Manchester United FC,26,26,READY,YES
+Premier League,2027-05-30T15:00:00Z,Arsenal,Brighton,Arsenal FC,Brighton & Hove Albion FC,25,26,READY,YES
+Premier League,2027-05-30T15:00:00Z,Aston Villa,Spurs,Aston Villa FC,Tottenham Hotspur FC,26,25,READY,YES
+Premier League,2027-05-30T15:00:00Z,Chelsea,Brentford,Chelsea FC,Brentford FC,26,25,READY,YES
+Premier League,2027-05-30T15:00:00Z,Coventry,Nott'm Forest,Coventry,Nottingham Forest FC,7,26,READY,YES
+Premier League,2027-05-30T15:00:00Z,Crystal Palace,Leeds,Crystal Palace FC,Leeds United FC,25,26,READY,YES
+Premier League,2027-05-30T15:00:00Z,Hull,Newcastle,Hull,Newcastle United FC,7,25,READY,YES
+Premier League,2027-05-30T15:00:00Z,Ipswich,Everton,Ipswich,Everton FC,6,26,READY,YES
+Premier League,2027-05-30T15:00:00Z,Liverpool,Bournemouth,Liverpool FC,AFC Bournemouth,26,25,READY,YES
+Premier League,2027-05-30T15:00:00Z,Man Utd,Fulham,Manchester United FC,Fulham FC,25,26,READY,YES
 Premier League,2027-05-30T15:00:00Z,Sunderland,Man City,Sunderland AFC,Manchester City FC,25,25,READY,YES
 La Liga,2026-12-04T20:00:00Z,Deportivo Alavés,RCD Espanyol de Barcelona,Deportivo Alavés,RCD Espanyol de Barcelona,26,26,READY,YES
 La Liga,2026-12-05T13:00:00Z,R. Racing Club,RC Deportivo,R. Racing Club,RC Deportivo,7,7,READY,YES
 La Liga,2026-12-05T15:15:00Z,Rayo Vallecano,Levante UD,Rayo Vallecano de Madrid,Levante UD,25,26,READY,YES
 La Liga,2026-12-05T17:30:00Z,Villarreal CF,Real Sociedad,Villarreal CF,Real Sociedad de Fútbol,25,26,READY,YES
-La Liga,2026-12-05T20:00:00Z,FC Barcelona,Celta,FC Barcelona,RC Celta de Vigo,26,25,READY,YES
+La Liga,2026-12-05T20:00:00Z,FC Barcelona,Celta,FC Barcelona,RC Celta de Vigo,27,25,READY,YES
 La Liga,2026-12-06T13:00:00Z,CA Osasuna,Elche CF,CA Osasuna,Elche CF,26,26,READY,YES
 La Liga,2026-12-06T15:15:00Z,Athletic Club,Real Madrid,Athletic Club,Real Madrid CF,26,27,READY,YES
 La Liga,2026-12-06T17:30:00Z,Getafe CF,Valencia CF,Getafe CF,Valencia CF,26,25,READY,YES
@@ -274,10 +273,10 @@ La Liga,2026-12-14T20:00:00Z,RCD Espanyol de Barcelona,Celta,RCD Espanyol de Bar
 La Liga,2026-12-19T13:00:00Z,Sevilla FC,R. Racing Club,Sevilla FC,R. Racing Club,26,7,READY,YES
 La Liga,2026-12-19T15:15:00Z,Valencia CF,RCD Espanyol de Barcelona,Valencia CF,RCD Espanyol de Barcelona,27,26,READY,YES
 La Liga,2026-12-19T17:30:00Z,CA Osasuna,Villarreal CF,CA Osasuna,Villarreal CF,26,27,READY,YES
-La Liga,2026-12-19T20:00:00Z,FC Barcelona,Real Sociedad,FC Barcelona,Real Sociedad de Fútbol,26,26,READY,YES
+La Liga,2026-12-19T20:00:00Z,FC Barcelona,Real Sociedad,FC Barcelona,Real Sociedad de Fútbol,27,26,READY,YES
 La Liga,2026-12-20T00:00:00Z,Getafe CF,Levante UD,Getafe CF,Levante UD,26,26,READY,YES
 La Liga,2026-12-20T13:00:00Z,Rayo Vallecano,Málaga CF,Rayo Vallecano de Madrid,Málaga CF,25,7,READY,YES
-La Liga,2026-12-20T15:15:00Z,Celta,Atlético de Madrid,RC Celta de Vigo,Club Atlético de Madrid,27,27,READY,YES
+La Liga,2026-12-20T15:15:00Z,Celta,Atlético de Madrid,RC Celta de Vigo,Club Atlético de Madrid,27,28,READY,YES
 La Liga,2026-12-20T17:30:00Z,Deportivo Alavés,Elche CF,Deportivo Alavés,Elche CF,26,26,READY,YES
 La Liga,2026-12-20T20:00:00Z,RC Deportivo,Real Madrid,RC Deportivo,Real Madrid CF,7,27,READY,YES
 La Liga,2026-12-21T20:00:00Z,Athletic Club,Real Betis,Athletic Club,Real Betis Balompié,26,26,READY,YES
@@ -286,7 +285,7 @@ La Liga,2027-01-03T00:00:00Z,Levante UD,Valencia CF,Levante UD,Valencia CF,26,25
 La Liga,2027-01-03T00:00:00Z,Málaga CF,Elche CF,Málaga CF,Elche CF,7,26,READY,YES
 La Liga,2027-01-03T00:00:00Z,R. Racing Club,Athletic Club,R. Racing Club,Athletic Club,7,25,READY,YES
 La Liga,2027-01-03T00:00:00Z,RCD Espanyol de Barcelona,FC Barcelona,RCD Espanyol de Barcelona,FC Barcelona,26,26,READY,YES
-La Liga,2027-01-03T00:00:00Z,Rayo Vallecano,Atlético de Madrid,Rayo Vallecano de Madrid,Club Atlético de Madrid,25,27,READY,YES
+La Liga,2027-01-03T00:00:00Z,Rayo Vallecano,Atlético de Madrid,Rayo Vallecano de Madrid,Club Atlético de Madrid,25,28,READY,YES
 La Liga,2027-01-03T00:00:00Z,Real Betis,Deportivo Alavés,Real Betis Balompié,Deportivo Alavés,26,26,READY,YES
 La Liga,2027-01-03T00:00:00Z,Real Madrid,Getafe CF,Real Madrid CF,Getafe CF,26,26,READY,YES
 La Liga,2027-01-03T00:00:00Z,Real Sociedad,CA Osasuna,Real Sociedad de Fútbol,CA Osasuna,27,26,READY,YES
@@ -303,7 +302,7 @@ La Liga,2027-01-10T00:00:00Z,Sevilla FC,Celta,Sevilla FC,RC Celta de Vigo,26,25,
 La Liga,2027-01-10T00:00:00Z,Valencia CF,Málaga CF,Valencia CF,Málaga CF,27,7,READY,YES
 La Liga,2027-01-17T00:00:00Z,Atlético de Madrid,Real Sociedad,Club Atlético de Madrid,Real Sociedad de Fútbol,25,26,READY,YES
 La Liga,2027-01-17T00:00:00Z,Celta,Valencia CF,RC Celta de Vigo,Valencia CF,27,25,READY,YES
-La Liga,2027-01-17T00:00:00Z,FC Barcelona,Elche CF,FC Barcelona,Elche CF,26,26,READY,YES
+La Liga,2027-01-17T00:00:00Z,FC Barcelona,Elche CF,FC Barcelona,Elche CF,27,26,READY,YES
 La Liga,2027-01-17T00:00:00Z,Getafe CF,Athletic Club,Getafe CF,Athletic Club,26,25,READY,YES
 La Liga,2027-01-17T00:00:00Z,Levante UD,RCD Espanyol de Barcelona,Levante UD,RCD Espanyol de Barcelona,26,26,READY,YES
 La Liga,2027-01-17T00:00:00Z,Málaga CF,Real Madrid,Málaga CF,Real Madrid CF,7,27,READY,YES
@@ -316,7 +315,7 @@ La Liga,2027-01-24T00:00:00Z,Deportivo Alavés,FC Barcelona,Deportivo Alavés,FC
 La Liga,2027-01-24T00:00:00Z,Elche CF,Rayo Vallecano,Elche CF,Rayo Vallecano de Madrid,26,26,READY,YES
 La Liga,2027-01-24T00:00:00Z,Getafe CF,CA Osasuna,Getafe CF,CA Osasuna,26,26,READY,YES
 La Liga,2027-01-24T00:00:00Z,R. Racing Club,Celta,R. Racing Club,RC Celta de Vigo,7,25,READY,YES
-La Liga,2027-01-24T00:00:00Z,RC Deportivo,Atlético de Madrid,RC Deportivo,Club Atlético de Madrid,7,27,READY,YES
+La Liga,2027-01-24T00:00:00Z,RC Deportivo,Atlético de Madrid,RC Deportivo,Club Atlético de Madrid,7,28,READY,YES
 La Liga,2027-01-24T00:00:00Z,RCD Espanyol de Barcelona,Villarreal CF,RCD Espanyol de Barcelona,Villarreal CF,26,27,READY,YES
 La Liga,2027-01-24T00:00:00Z,Real Madrid,Real Betis,Real Madrid CF,Real Betis Balompié,26,26,READY,YES
 La Liga,2027-01-24T00:00:00Z,Real Sociedad,Málaga CF,Real Sociedad de Fútbol,Málaga CF,27,7,READY,YES
@@ -324,7 +323,7 @@ La Liga,2027-01-24T00:00:00Z,Valencia CF,Sevilla FC,Valencia CF,Sevilla FC,27,26
 La Liga,2027-01-31T00:00:00Z,Atlético de Madrid,RCD Espanyol de Barcelona,Club Atlético de Madrid,RCD Espanyol de Barcelona,25,26,READY,YES
 La Liga,2027-01-31T00:00:00Z,CA Osasuna,RC Deportivo,CA Osasuna,RC Deportivo,26,7,READY,YES
 La Liga,2027-01-31T00:00:00Z,Celta,Getafe CF,RC Celta de Vigo,Getafe CF,27,26,READY,YES
-La Liga,2027-01-31T00:00:00Z,FC Barcelona,Valencia CF,FC Barcelona,Valencia CF,26,25,READY,YES
+La Liga,2027-01-31T00:00:00Z,FC Barcelona,Valencia CF,FC Barcelona,Valencia CF,27,25,READY,YES
 La Liga,2027-01-31T00:00:00Z,Levante UD,Real Sociedad,Levante UD,Real Sociedad de Fútbol,26,26,READY,YES
 La Liga,2027-01-31T00:00:00Z,Málaga CF,Deportivo Alavés,Málaga CF,Deportivo Alavés,7,26,READY,YES
 La Liga,2027-01-31T00:00:00Z,Rayo Vallecano,Real Madrid,Rayo Vallecano de Madrid,Real Madrid CF,25,27,READY,YES
@@ -339,7 +338,7 @@ La Liga,2027-02-07T00:00:00Z,RC Deportivo,Málaga CF,RC Deportivo,Málaga CF,7,7
 La Liga,2027-02-07T00:00:00Z,RCD Espanyol de Barcelona,Rayo Vallecano,RCD Espanyol de Barcelona,Rayo Vallecano de Madrid,26,26,READY,YES
 La Liga,2027-02-07T00:00:00Z,Real Betis,Sevilla FC,Real Betis Balompié,Sevilla FC,26,26,READY,YES
 La Liga,2027-02-07T00:00:00Z,Valencia CF,R. Racing Club,Valencia CF,R. Racing Club,27,7,READY,YES
-La Liga,2027-02-14T00:00:00Z,CA Osasuna,Atlético de Madrid,CA Osasuna,Club Atlético de Madrid,26,27,READY,YES
+La Liga,2027-02-14T00:00:00Z,CA Osasuna,Atlético de Madrid,CA Osasuna,Club Atlético de Madrid,26,28,READY,YES
 La Liga,2027-02-14T00:00:00Z,Celta,Rayo Vallecano,RC Celta de Vigo,Rayo Vallecano de Madrid,27,26,READY,YES
 La Liga,2027-02-14T00:00:00Z,Elche CF,RC Deportivo,Elche CF,RC Deportivo,26,7,READY,YES
 La Liga,2027-02-14T00:00:00Z,Levante UD,Málaga CF,Levante UD,Málaga CF,26,7,READY,YES
@@ -352,7 +351,7 @@ La Liga,2027-02-14T00:00:00Z,Villarreal CF,FC Barcelona,Villarreal CF,FC Barcelo
 La Liga,2027-02-21T00:00:00Z,Athletic Club,Celta,Athletic Club,RC Celta de Vigo,26,25,READY,YES
 La Liga,2027-02-21T00:00:00Z,Atlético de Madrid,Elche CF,Club Atlético de Madrid,Elche CF,25,26,READY,YES
 La Liga,2027-02-21T00:00:00Z,Deportivo Alavés,R. Racing Club,Deportivo Alavés,R. Racing Club,26,7,READY,YES
-La Liga,2027-02-21T00:00:00Z,FC Barcelona,Levante UD,FC Barcelona,Levante UD,26,26,READY,YES
+La Liga,2027-02-21T00:00:00Z,FC Barcelona,Levante UD,FC Barcelona,Levante UD,27,26,READY,YES
 La Liga,2027-02-21T00:00:00Z,Málaga CF,Real Betis,Málaga CF,Real Betis Balompié,7,26,READY,YES
 La Liga,2027-02-21T00:00:00Z,RC Deportivo,Real Sociedad,RC Deportivo,Real Sociedad de Fútbol,7,26,READY,YES
 La Liga,2027-02-21T00:00:00Z,RCD Espanyol de Barcelona,CA Osasuna,RCD Espanyol de Barcelona,CA Osasuna,26,26,READY,YES
@@ -364,7 +363,7 @@ La Liga,2027-02-28T00:00:00Z,CA Osasuna,Sevilla FC,CA Osasuna,Sevilla FC,26,26,R
 La Liga,2027-02-28T00:00:00Z,Celta,RCD Espanyol de Barcelona,RC Celta de Vigo,RCD Espanyol de Barcelona,27,26,READY,YES
 La Liga,2027-02-28T00:00:00Z,Getafe CF,Deportivo Alavés,Getafe CF,Deportivo Alavés,26,26,READY,YES
 La Liga,2027-02-28T00:00:00Z,Levante UD,RC Deportivo,Levante UD,RC Deportivo,26,7,READY,YES
-La Liga,2027-02-28T00:00:00Z,Málaga CF,Atlético de Madrid,Málaga CF,Club Atlético de Madrid,7,27,READY,YES
+La Liga,2027-02-28T00:00:00Z,Málaga CF,Atlético de Madrid,Málaga CF,Club Atlético de Madrid,7,28,READY,YES
 La Liga,2027-02-28T00:00:00Z,R. Racing Club,Rayo Vallecano,R. Racing Club,Rayo Vallecano de Madrid,7,26,READY,YES
 La Liga,2027-02-28T00:00:00Z,Real Betis,Villarreal CF,Real Betis Balompié,Villarreal CF,26,27,READY,YES
 La Liga,2027-02-28T00:00:00Z,Real Madrid,Valencia CF,Real Madrid CF,Valencia CF,26,25,READY,YES
@@ -372,7 +371,7 @@ La Liga,2027-02-28T00:00:00Z,Real Sociedad,Elche CF,Real Sociedad de Fútbol,Elc
 La Liga,2027-03-07T00:00:00Z,Atlético de Madrid,Celta,Club Atlético de Madrid,RC Celta de Vigo,25,25,READY,YES
 La Liga,2027-03-07T00:00:00Z,Deportivo Alavés,Athletic Club,Deportivo Alavés,Athletic Club,26,25,READY,YES
 La Liga,2027-03-07T00:00:00Z,Elche CF,Málaga CF,Elche CF,Málaga CF,26,7,READY,YES
-La Liga,2027-03-07T00:00:00Z,FC Barcelona,Real Betis,FC Barcelona,Real Betis Balompié,26,26,READY,YES
+La Liga,2027-03-07T00:00:00Z,FC Barcelona,Real Betis,FC Barcelona,Real Betis Balompié,27,26,READY,YES
 La Liga,2027-03-07T00:00:00Z,RC Deportivo,Getafe CF,RC Deportivo,Getafe CF,7,26,READY,YES
 La Liga,2027-03-07T00:00:00Z,RCD Espanyol de Barcelona,R. Racing Club,RCD Espanyol de Barcelona,R. Racing Club,26,7,READY,YES
 La Liga,2027-03-07T00:00:00Z,Rayo Vallecano,CA Osasuna,Rayo Vallecano de Madrid,CA Osasuna,25,26,READY,YES
@@ -383,10 +382,10 @@ La Liga,2027-03-14T00:00:00Z,Athletic Club,Valencia CF,Athletic Club,Valencia CF
 La Liga,2027-03-14T00:00:00Z,CA Osasuna,Celta,CA Osasuna,RC Celta de Vigo,26,25,READY,YES
 La Liga,2027-03-14T00:00:00Z,Deportivo Alavés,Sevilla FC,Deportivo Alavés,Sevilla FC,26,26,READY,YES
 La Liga,2027-03-14T00:00:00Z,Elche CF,Villarreal CF,Elche CF,Villarreal CF,26,27,READY,YES
-La Liga,2027-03-14T00:00:00Z,FC Barcelona,RC Deportivo,FC Barcelona,RC Deportivo,26,7,READY,YES
+La Liga,2027-03-14T00:00:00Z,FC Barcelona,RC Deportivo,FC Barcelona,RC Deportivo,27,7,READY,YES
 La Liga,2027-03-14T00:00:00Z,Getafe CF,Real Sociedad,Getafe CF,Real Sociedad de Fútbol,26,26,READY,YES
 La Liga,2027-03-14T00:00:00Z,Málaga CF,Rayo Vallecano,Málaga CF,Rayo Vallecano de Madrid,7,26,READY,YES
-La Liga,2027-03-14T00:00:00Z,R. Racing Club,Atlético de Madrid,R. Racing Club,Club Atlético de Madrid,7,27,READY,YES
+La Liga,2027-03-14T00:00:00Z,R. Racing Club,Atlético de Madrid,R. Racing Club,Club Atlético de Madrid,7,28,READY,YES
 La Liga,2027-03-14T00:00:00Z,Real Betis,Levante UD,Real Betis Balompié,Levante UD,26,26,READY,YES
 La Liga,2027-03-14T00:00:00Z,Real Madrid,RCD Espanyol de Barcelona,Real Madrid CF,RCD Espanyol de Barcelona,26,26,READY,YES
 La Liga,2027-03-21T00:00:00Z,Atlético de Madrid,Getafe CF,Club Atlético de Madrid,Getafe CF,25,26,READY,YES
@@ -401,13 +400,13 @@ La Liga,2027-03-21T00:00:00Z,Valencia CF,RC Deportivo,Valencia CF,RC Deportivo,2
 La Liga,2027-03-21T00:00:00Z,Villarreal CF,Málaga CF,Villarreal CF,Málaga CF,25,7,READY,YES
 La Liga,2027-04-04T00:00:00Z,Athletic Club,R. Racing Club,Athletic Club,R. Racing Club,26,7,READY,YES
 La Liga,2027-04-04T00:00:00Z,Elche CF,Deportivo Alavés,Elche CF,Deportivo Alavés,26,26,READY,YES
-La Liga,2027-04-04T00:00:00Z,FC Barcelona,Sevilla FC,FC Barcelona,Sevilla FC,26,26,READY,YES
+La Liga,2027-04-04T00:00:00Z,FC Barcelona,Sevilla FC,FC Barcelona,Sevilla FC,27,26,READY,YES
 La Liga,2027-04-04T00:00:00Z,Getafe CF,RCD Espanyol de Barcelona,Getafe CF,RCD Espanyol de Barcelona,26,26,READY,YES
 La Liga,2027-04-04T00:00:00Z,Levante UD,Rayo Vallecano,Levante UD,Rayo Vallecano de Madrid,26,26,READY,YES
 La Liga,2027-04-04T00:00:00Z,Málaga CF,CA Osasuna,Málaga CF,CA Osasuna,7,26,READY,YES
 La Liga,2027-04-04T00:00:00Z,RC Deportivo,Villarreal CF,RC Deportivo,Villarreal CF,7,27,READY,YES
 La Liga,2027-04-04T00:00:00Z,Real Betis,Celta,Real Betis Balompié,RC Celta de Vigo,26,25,READY,YES
-La Liga,2027-04-04T00:00:00Z,Real Madrid,Atlético de Madrid,Real Madrid CF,Club Atlético de Madrid,26,27,READY,YES
+La Liga,2027-04-04T00:00:00Z,Real Madrid,Atlético de Madrid,Real Madrid CF,Club Atlético de Madrid,26,28,READY,YES
 La Liga,2027-04-04T00:00:00Z,Real Sociedad,Valencia CF,Real Sociedad de Fútbol,Valencia CF,27,25,READY,YES
 La Liga,2027-04-11T00:00:00Z,Atlético de Madrid,Levante UD,Club Atlético de Madrid,Levante UD,25,26,READY,YES
 La Liga,2027-04-11T00:00:00Z,CA Osasuna,Real Madrid,CA Osasuna,Real Madrid CF,26,27,READY,YES
@@ -422,7 +421,7 @@ La Liga,2027-04-11T00:00:00Z,Villarreal CF,Athletic Club,Villarreal CF,Athletic 
 La Liga,2027-04-18T00:00:00Z,Atlético de Madrid,Sevilla FC,Club Atlético de Madrid,Sevilla FC,25,26,READY,YES
 La Liga,2027-04-18T00:00:00Z,Deportivo Alavés,Rayo Vallecano,Deportivo Alavés,Rayo Vallecano de Madrid,26,26,READY,YES
 La Liga,2027-04-18T00:00:00Z,Elche CF,CA Osasuna,Elche CF,CA Osasuna,26,26,READY,YES
-La Liga,2027-04-18T00:00:00Z,FC Barcelona,RCD Espanyol de Barcelona,FC Barcelona,RCD Espanyol de Barcelona,26,26,READY,YES
+La Liga,2027-04-18T00:00:00Z,FC Barcelona,RCD Espanyol de Barcelona,FC Barcelona,RCD Espanyol de Barcelona,27,26,READY,YES
 La Liga,2027-04-18T00:00:00Z,Getafe CF,Real Madrid,Getafe CF,Real Madrid CF,26,27,READY,YES
 La Liga,2027-04-18T00:00:00Z,Levante UD,Villarreal CF,Levante UD,Villarreal CF,26,27,READY,YES
 La Liga,2027-04-18T00:00:00Z,Málaga CF,Valencia CF,Málaga CF,Valencia CF,7,25,READY,YES
@@ -438,11 +437,11 @@ La Liga,2027-04-21T00:00:00Z,RCD Espanyol de Barcelona,Real Sociedad,RCD Espanyo
 La Liga,2027-04-21T00:00:00Z,Real Madrid,Elche CF,Real Madrid CF,Elche CF,26,26,READY,YES
 La Liga,2027-04-21T00:00:00Z,Sevilla FC,Levante UD,Sevilla FC,Levante UD,26,26,READY,YES
 La Liga,2027-04-21T00:00:00Z,Valencia CF,Rayo Vallecano,Valencia CF,Rayo Vallecano de Madrid,27,26,READY,YES
-La Liga,2027-04-21T00:00:00Z,Villarreal CF,Atlético de Madrid,Villarreal CF,Club Atlético de Madrid,25,27,READY,YES
+La Liga,2027-04-21T00:00:00Z,Villarreal CF,Atlético de Madrid,Villarreal CF,Club Atlético de Madrid,25,28,READY,YES
 La Liga,2027-05-02T00:00:00Z,Atlético de Madrid,Deportivo Alavés,Club Atlético de Madrid,Deportivo Alavés,25,26,READY,YES
 La Liga,2027-05-02T00:00:00Z,Celta,Sevilla FC,RC Celta de Vigo,Sevilla FC,27,26,READY,YES
 La Liga,2027-05-02T00:00:00Z,Elche CF,RCD Espanyol de Barcelona,Elche CF,RCD Espanyol de Barcelona,26,26,READY,YES
-La Liga,2027-05-02T00:00:00Z,FC Barcelona,CA Osasuna,FC Barcelona,CA Osasuna,26,26,READY,YES
+La Liga,2027-05-02T00:00:00Z,FC Barcelona,CA Osasuna,FC Barcelona,CA Osasuna,27,26,READY,YES
 La Liga,2027-05-02T00:00:00Z,Levante UD,Real Madrid,Levante UD,Real Madrid CF,26,27,READY,YES
 La Liga,2027-05-02T00:00:00Z,Málaga CF,Getafe CF,Málaga CF,Getafe CF,7,26,READY,YES
 La Liga,2027-05-02T00:00:00Z,RC Deportivo,R. Racing Club,RC Deportivo,R. Racing Club,7,7,READY,YES
@@ -457,7 +456,7 @@ La Liga,2027-05-09T00:00:00Z,R. Racing Club,Sevilla FC,R. Racing Club,Sevilla FC
 La Liga,2027-05-09T00:00:00Z,Rayo Vallecano,RC Deportivo,Rayo Vallecano de Madrid,RC Deportivo,25,7,READY,YES
 La Liga,2027-05-09T00:00:00Z,Real Betis,RCD Espanyol de Barcelona,Real Betis Balompié,RCD Espanyol de Barcelona,26,26,READY,YES
 La Liga,2027-05-09T00:00:00Z,Real Madrid,FC Barcelona,Real Madrid CF,FC Barcelona,26,26,READY,YES
-La Liga,2027-05-09T00:00:00Z,Valencia CF,Atlético de Madrid,Valencia CF,Club Atlético de Madrid,27,27,READY,YES
+La Liga,2027-05-09T00:00:00Z,Valencia CF,Atlético de Madrid,Valencia CF,Club Atlético de Madrid,27,28,READY,YES
 La Liga,2027-05-09T00:00:00Z,Villarreal CF,Celta,Villarreal CF,RC Celta de Vigo,25,25,READY,YES
 La Liga,2027-05-16T00:00:00Z,Atlético de Madrid,Rayo Vallecano,Club Atlético de Madrid,Rayo Vallecano de Madrid,25,26,READY,YES
 La Liga,2027-05-16T00:00:00Z,CA Osasuna,Real Betis,CA Osasuna,Real Betis Balompié,26,26,READY,YES
@@ -472,7 +471,7 @@ La Liga,2027-05-16T00:00:00Z,Sevilla FC,Villarreal CF,Sevilla FC,Villarreal CF,2
 La Liga,2027-05-23T00:00:00Z,Atlético de Madrid,Athletic Club,Club Atlético de Madrid,Athletic Club,25,25,READY,YES
 La Liga,2027-05-23T00:00:00Z,Celta,Real Sociedad,RC Celta de Vigo,Real Sociedad de Fútbol,27,26,READY,YES
 La Liga,2027-05-23T00:00:00Z,Deportivo Alavés,Real Madrid,Deportivo Alavés,Real Madrid CF,26,27,READY,YES
-La Liga,2027-05-23T00:00:00Z,FC Barcelona,Málaga CF,FC Barcelona,Málaga CF,26,7,READY,YES
+La Liga,2027-05-23T00:00:00Z,FC Barcelona,Málaga CF,FC Barcelona,Málaga CF,27,7,READY,YES
 La Liga,2027-05-23T00:00:00Z,R. Racing Club,Levante UD,R. Racing Club,Levante UD,7,26,READY,YES
 La Liga,2027-05-23T00:00:00Z,RC Deportivo,RCD Espanyol de Barcelona,RC Deportivo,RCD Espanyol de Barcelona,7,26,READY,YES
 La Liga,2027-05-23T00:00:00Z,Rayo Vallecano,Real Betis,Rayo Vallecano de Madrid,Real Betis Balompié,25,26,READY,YES
@@ -486,7 +485,7 @@ La Liga,2027-05-30T00:00:00Z,Getafe CF,FC Barcelona,Getafe CF,FC Barcelona,26,26
 La Liga,2027-05-30T00:00:00Z,Levante UD,Celta,Levante UD,RC Celta de Vigo,26,25,READY,YES
 La Liga,2027-05-30T00:00:00Z,Málaga CF,Sevilla FC,Málaga CF,Sevilla FC,7,26,READY,YES
 La Liga,2027-05-30T00:00:00Z,RCD Espanyol de Barcelona,Deportivo Alavés,RCD Espanyol de Barcelona,Deportivo Alavés,26,26,READY,YES
-La Liga,2027-05-30T00:00:00Z,Real Betis,Atlético de Madrid,Real Betis Balompié,Club Atlético de Madrid,26,27,READY,YES
+La Liga,2027-05-30T00:00:00Z,Real Betis,Atlético de Madrid,Real Betis Balompié,Club Atlético de Madrid,26,28,READY,YES
 La Liga,2027-05-30T00:00:00Z,Real Madrid,RC Deportivo,Real Madrid CF,RC Deportivo,26,7,READY,YES
 La Liga,2027-05-30T00:00:00Z,Real Sociedad,Villarreal CF,Real Sociedad de Fútbol,Villarreal CF,27,27,READY,YES
 Bundesliga,2026-12-04T19:30:00Z,FC Bayern München,SC Paderborn 07,FC Bayern München,SC Paderborn 07,22,5,READY,YES
@@ -2381,109 +2380,109 @@ Süper Lig,2027-05-22T21:00:00Z,Kasimpasa,Kocaelispor,Kasimpasa,Kocaelispor,6,7,
 Süper Lig,2027-05-22T21:00:00Z,Konyaspor,Çorum,Konyaspor,Çorum,7,7,READY,YES
 Süper Lig,2027-05-22T21:00:00Z,Samsunspor,Eyüpspor,Samsunspor,Eyüpspor,7,6,READY,YES
 Süper Lig,2027-05-22T21:00:00Z,Trabzonspor,Erzurumspor,Trabzonspor,Erzurumspor,6,7,READY,YES
-Scottish Premiership,2026-12-05T15:00:00Z,Aberdeen,Dundee United,Aberdeen,Dundee United,8,7,READY,YES
+Scottish Premiership,2026-12-05T15:00:00Z,Aberdeen,Dundee United,Aberdeen,Dundee United,8,8,READY,YES
 Scottish Premiership,2026-12-05T15:00:00Z,Celtic,St. Johnstone,Celtic,St. Johnstone,8,8,READY,YES
-Scottish Premiership,2026-12-05T15:00:00Z,Dundee,Falkirk,Dundee,Falkirk,7,8,READY,YES
+Scottish Premiership,2026-12-05T15:00:00Z,Dundee,Falkirk,Dundee,Falkirk,8,8,READY,YES
 Scottish Premiership,2026-12-05T15:00:00Z,Motherwell,Kilmarnock,Motherwell,Kilmarnock,8,8,READY,YES
 Scottish Premiership,2026-12-05T17:30:00Z,St. Mirren,Heart of Midlothian,St. Mirren,Heart of Midlothian,8,7,READY,YES
 Scottish Premiership,2026-12-07T20:00:00Z,Hibernian,Rangers,Hibernian,Rangers,8,8,READY,YES
-Scottish Premiership,2026-12-12T15:00:00Z,Dundee United,St. Mirren,Dundee United,St. Mirren,7,7,READY,YES
-Scottish Premiership,2026-12-12T15:00:00Z,Falkirk,Aberdeen,Falkirk,Aberdeen,7,7,READY,YES
-Scottish Premiership,2026-12-12T15:00:00Z,Kilmarnock,Dundee,Kilmarnock,Dundee,7,8,READY,YES
-Scottish Premiership,2026-12-13T15:00:00Z,Heart of Midlothian,Motherwell,Heart of Midlothian,Motherwell,7,7,READY,YES
+Scottish Premiership,2026-12-12T15:00:00Z,Dundee United,St. Mirren,Dundee United,St. Mirren,7,8,READY,YES
+Scottish Premiership,2026-12-12T15:00:00Z,Falkirk,Aberdeen,Falkirk,Aberdeen,8,8,READY,YES
+Scottish Premiership,2026-12-12T15:00:00Z,Kilmarnock,Dundee,Kilmarnock,Dundee,8,8,READY,YES
+Scottish Premiership,2026-12-13T15:00:00Z,Heart of Midlothian,Motherwell,Heart of Midlothian,Motherwell,8,8,READY,YES
 Scottish Premiership,2026-12-19T15:00:00Z,Dundee United,Kilmarnock,Dundee United,Kilmarnock,7,8,READY,YES
 Scottish Premiership,2026-12-19T15:00:00Z,Hibernian,St. Johnstone,Hibernian,St. Johnstone,8,8,READY,YES
 Scottish Premiership,2026-12-19T15:00:00Z,Motherwell,Dundee,Motherwell,Dundee,8,8,READY,YES
 Scottish Premiership,2026-12-19T15:00:00Z,St. Mirren,Falkirk,St. Mirren,Falkirk,8,8,READY,YES
-Scottish Premiership,2026-12-20T12:00:00Z,Aberdeen,Celtic,Aberdeen,Celtic,8,7,READY,YES
-Scottish Premiership,2026-12-20T14:30:00Z,Rangers,Heart of Midlothian,Rangers,Heart of Midlothian,7,7,READY,YES
-Scottish Premiership,2026-12-26T15:00:00Z,Celtic,Motherwell,Celtic,Motherwell,8,7,READY,YES
-Scottish Premiership,2026-12-26T15:00:00Z,Dundee,St. Mirren,Dundee,St. Mirren,7,7,READY,YES
-Scottish Premiership,2026-12-26T15:00:00Z,Falkirk,Dundee United,Falkirk,Dundee United,7,7,READY,YES
-Scottish Premiership,2026-12-26T15:00:00Z,St. Johnstone,Aberdeen,St. Johnstone,Aberdeen,7,7,READY,YES
-Scottish Premiership,2026-12-26T17:45:00Z,Kilmarnock,Rangers,Kilmarnock,Rangers,7,8,READY,YES
-Scottish Premiership,2026-12-27T12:00:00Z,Heart of Midlothian,Hibernian,Heart of Midlothian,Hibernian,7,7,READY,YES
-Scottish Premiership,2026-12-30T19:45:00Z,Aberdeen,Motherwell,Aberdeen,Motherwell,8,7,READY,YES
-Scottish Premiership,2026-12-30T19:45:00Z,Dundee United,Celtic,Dundee United,Celtic,7,7,READY,YES
-Scottish Premiership,2026-12-30T19:45:00Z,Hibernian,St. Mirren,Hibernian,St. Mirren,8,7,READY,YES
-Scottish Premiership,2026-12-30T19:45:00Z,Kilmarnock,Falkirk,Kilmarnock,Falkirk,7,8,READY,YES
-Scottish Premiership,2026-12-30T19:45:00Z,Rangers,Dundee,Rangers,Dundee,7,8,READY,YES
-Scottish Premiership,2026-12-30T19:45:00Z,St. Johnstone,Heart of Midlothian,St. Johnstone,Heart of Midlothian,7,7,READY,YES
-Scottish Premiership,2027-01-02T12:30:00Z,Dundee,Dundee United,Dundee,Dundee United,7,7,READY,YES
-Scottish Premiership,2027-01-02T15:00:00Z,Falkirk,Hibernian,Falkirk,Hibernian,7,7,READY,YES
-Scottish Premiership,2027-01-02T15:00:00Z,Heart of Midlothian,Kilmarnock,Heart of Midlothian,Kilmarnock,7,8,READY,YES
+Scottish Premiership,2026-12-20T12:00:00Z,Aberdeen,Celtic,Aberdeen,Celtic,8,8,READY,YES
+Scottish Premiership,2026-12-20T14:30:00Z,Rangers,Heart of Midlothian,Rangers,Heart of Midlothian,8,7,READY,YES
+Scottish Premiership,2026-12-26T15:00:00Z,Celtic,Motherwell,Celtic,Motherwell,8,8,READY,YES
+Scottish Premiership,2026-12-26T15:00:00Z,Dundee,St. Mirren,Dundee,St. Mirren,8,8,READY,YES
+Scottish Premiership,2026-12-26T15:00:00Z,Falkirk,Dundee United,Falkirk,Dundee United,8,8,READY,YES
+Scottish Premiership,2026-12-26T15:00:00Z,St. Johnstone,Aberdeen,St. Johnstone,Aberdeen,8,8,READY,YES
+Scottish Premiership,2026-12-26T17:45:00Z,Kilmarnock,Rangers,Kilmarnock,Rangers,8,8,READY,YES
+Scottish Premiership,2026-12-27T12:00:00Z,Heart of Midlothian,Hibernian,Heart of Midlothian,Hibernian,8,8,READY,YES
+Scottish Premiership,2026-12-30T19:45:00Z,Aberdeen,Motherwell,Aberdeen,Motherwell,8,8,READY,YES
+Scottish Premiership,2026-12-30T19:45:00Z,Dundee United,Celtic,Dundee United,Celtic,7,8,READY,YES
+Scottish Premiership,2026-12-30T19:45:00Z,Hibernian,St. Mirren,Hibernian,St. Mirren,8,8,READY,YES
+Scottish Premiership,2026-12-30T19:45:00Z,Kilmarnock,Falkirk,Kilmarnock,Falkirk,8,8,READY,YES
+Scottish Premiership,2026-12-30T19:45:00Z,Rangers,Dundee,Rangers,Dundee,8,8,READY,YES
+Scottish Premiership,2026-12-30T19:45:00Z,St. Johnstone,Heart of Midlothian,St. Johnstone,Heart of Midlothian,8,7,READY,YES
+Scottish Premiership,2027-01-02T12:30:00Z,Dundee,Dundee United,Dundee,Dundee United,8,8,READY,YES
+Scottish Premiership,2027-01-02T15:00:00Z,Falkirk,Hibernian,Falkirk,Hibernian,8,8,READY,YES
+Scottish Premiership,2027-01-02T15:00:00Z,Heart of Midlothian,Kilmarnock,Heart of Midlothian,Kilmarnock,8,8,READY,YES
 Scottish Premiership,2027-01-02T15:00:00Z,Motherwell,St. Johnstone,Motherwell,St. Johnstone,8,8,READY,YES
-Scottish Premiership,2027-01-03T12:00:00Z,Rangers,Celtic,Rangers,Celtic,7,7,READY,YES
-Scottish Premiership,2027-01-03T14:30:00Z,St. Mirren,Aberdeen,St. Mirren,Aberdeen,8,7,READY,YES
+Scottish Premiership,2027-01-03T12:00:00Z,Rangers,Celtic,Rangers,Celtic,8,8,READY,YES
+Scottish Premiership,2027-01-03T14:30:00Z,St. Mirren,Aberdeen,St. Mirren,Aberdeen,8,8,READY,YES
 Scottish Premiership,2027-01-09T15:00:00Z,Aberdeen,Heart of Midlothian,Aberdeen,Heart of Midlothian,8,7,READY,YES
 Scottish Premiership,2027-01-09T15:00:00Z,Celtic,Dundee,Celtic,Dundee,8,8,READY,YES
-Scottish Premiership,2027-01-09T15:00:00Z,Hibernian,Motherwell,Hibernian,Motherwell,8,7,READY,YES
-Scottish Premiership,2027-01-09T15:00:00Z,Kilmarnock,St. Mirren,Kilmarnock,St. Mirren,7,7,READY,YES
-Scottish Premiership,2027-01-09T15:00:00Z,St. Johnstone,Falkirk,St. Johnstone,Falkirk,7,8,READY,YES
+Scottish Premiership,2027-01-09T15:00:00Z,Hibernian,Motherwell,Hibernian,Motherwell,8,8,READY,YES
+Scottish Premiership,2027-01-09T15:00:00Z,Kilmarnock,St. Mirren,Kilmarnock,St. Mirren,8,8,READY,YES
+Scottish Premiership,2027-01-09T15:00:00Z,St. Johnstone,Falkirk,St. Johnstone,Falkirk,8,8,READY,YES
 Scottish Premiership,2027-01-09T17:30:00Z,Dundee United,Rangers,Dundee United,Rangers,7,8,READY,YES
 Scottish Premiership,2027-01-12T19:45:00Z,Dundee United,Heart of Midlothian,Dundee United,Heart of Midlothian,7,7,READY,YES
-Scottish Premiership,2027-01-13T19:45:00Z,Celtic,Hibernian,Celtic,Hibernian,8,7,READY,YES
-Scottish Premiership,2027-01-13T20:00:00Z,St. Johnstone,Rangers,St. Johnstone,Rangers,7,8,READY,YES
-Scottish Premiership,2027-01-23T15:00:00Z,Dundee,Aberdeen,Dundee,Aberdeen,7,7,READY,YES
+Scottish Premiership,2027-01-13T19:45:00Z,Celtic,Hibernian,Celtic,Hibernian,8,8,READY,YES
+Scottish Premiership,2027-01-13T20:00:00Z,St. Johnstone,Rangers,St. Johnstone,Rangers,8,8,READY,YES
+Scottish Premiership,2027-01-23T15:00:00Z,Dundee,Aberdeen,Dundee,Aberdeen,8,8,READY,YES
 Scottish Premiership,2027-01-23T15:00:00Z,Hibernian,Kilmarnock,Hibernian,Kilmarnock,8,8,READY,YES
-Scottish Premiership,2027-01-23T15:00:00Z,Motherwell,Dundee United,Motherwell,Dundee United,8,7,READY,YES
-Scottish Premiership,2027-01-23T15:00:00Z,Rangers,St. Johnstone,Rangers,St. Johnstone,7,8,READY,YES
-Scottish Premiership,2027-01-23T17:45:00Z,Falkirk,Heart of Midlothian,Falkirk,Heart of Midlothian,7,7,READY,YES
-Scottish Premiership,2027-01-24T15:00:00Z,St. Mirren,Celtic,St. Mirren,Celtic,8,7,READY,YES
+Scottish Premiership,2027-01-23T15:00:00Z,Motherwell,Dundee United,Motherwell,Dundee United,8,8,READY,YES
+Scottish Premiership,2027-01-23T15:00:00Z,Rangers,St. Johnstone,Rangers,St. Johnstone,8,8,READY,YES
+Scottish Premiership,2027-01-23T17:45:00Z,Falkirk,Heart of Midlothian,Falkirk,Heart of Midlothian,8,7,READY,YES
+Scottish Premiership,2027-01-24T15:00:00Z,St. Mirren,Celtic,St. Mirren,Celtic,8,8,READY,YES
 Scottish Premiership,2027-01-29T20:00:00Z,Aberdeen,Rangers,Aberdeen,Rangers,8,8,READY,YES
-Scottish Premiership,2027-01-30T15:00:00Z,Dundee,Hibernian,Dundee,Hibernian,7,7,READY,YES
-Scottish Premiership,2027-01-30T15:00:00Z,Kilmarnock,Motherwell,Kilmarnock,Motherwell,7,7,READY,YES
-Scottish Premiership,2027-01-30T15:00:00Z,St. Johnstone,Dundee United,St. Johnstone,Dundee United,7,7,READY,YES
-Scottish Premiership,2027-01-30T17:45:00Z,Heart of Midlothian,St. Mirren,Heart of Midlothian,St. Mirren,7,7,READY,YES
+Scottish Premiership,2027-01-30T15:00:00Z,Dundee,Hibernian,Dundee,Hibernian,8,8,READY,YES
+Scottish Premiership,2027-01-30T15:00:00Z,Kilmarnock,Motherwell,Kilmarnock,Motherwell,8,8,READY,YES
+Scottish Premiership,2027-01-30T15:00:00Z,St. Johnstone,Dundee United,St. Johnstone,Dundee United,8,8,READY,YES
+Scottish Premiership,2027-01-30T17:45:00Z,Heart of Midlothian,St. Mirren,Heart of Midlothian,St. Mirren,8,8,READY,YES
 Scottish Premiership,2027-01-31T15:00:00Z,Celtic,Falkirk,Celtic,Falkirk,8,8,READY,YES
 Scottish Premiership,2027-02-03T19:45:00Z,Aberdeen,Falkirk,Aberdeen,Falkirk,8,8,READY,YES
-Scottish Premiership,2027-02-03T19:45:00Z,Dundee United,Hibernian,Dundee United,Hibernian,7,7,READY,YES
-Scottish Premiership,2027-02-03T19:45:00Z,Heart of Midlothian,Dundee,Heart of Midlothian,Dundee,7,8,READY,YES
-Scottish Premiership,2027-02-03T19:45:00Z,Rangers,Kilmarnock,Rangers,Kilmarnock,7,8,READY,YES
+Scottish Premiership,2027-02-03T19:45:00Z,Dundee United,Hibernian,Dundee United,Hibernian,7,8,READY,YES
+Scottish Premiership,2027-02-03T19:45:00Z,Heart of Midlothian,Dundee,Heart of Midlothian,Dundee,8,8,READY,YES
+Scottish Premiership,2027-02-03T19:45:00Z,Rangers,Kilmarnock,Rangers,Kilmarnock,8,8,READY,YES
 Scottish Premiership,2027-02-03T19:45:00Z,St. Mirren,St. Johnstone,St. Mirren,St. Johnstone,8,8,READY,YES
-Scottish Premiership,2027-02-03T20:00:00Z,Motherwell,Celtic,Motherwell,Celtic,8,7,READY,YES
+Scottish Premiership,2027-02-03T20:00:00Z,Motherwell,Celtic,Motherwell,Celtic,8,8,READY,YES
 Scottish Premiership,2027-02-13T15:00:00Z,Celtic,Heart of Midlothian,Celtic,Heart of Midlothian,8,7,READY,YES
-Scottish Premiership,2027-02-13T15:00:00Z,Dundee,St. Johnstone,Dundee,St. Johnstone,7,8,READY,YES
-Scottish Premiership,2027-02-13T15:00:00Z,Falkirk,Rangers,Falkirk,Rangers,7,8,READY,YES
-Scottish Premiership,2027-02-13T15:00:00Z,Hibernian,Aberdeen,Hibernian,Aberdeen,8,7,READY,YES
-Scottish Premiership,2027-02-13T15:00:00Z,Kilmarnock,Dundee United,Kilmarnock,Dundee United,7,7,READY,YES
-Scottish Premiership,2027-02-13T15:00:00Z,St. Mirren,Motherwell,St. Mirren,Motherwell,8,7,READY,YES
-Scottish Premiership,2027-02-20T15:00:00Z,Dundee United,Aberdeen,Dundee United,Aberdeen,7,7,READY,YES
-Scottish Premiership,2027-02-20T15:00:00Z,Falkirk,Dundee,Falkirk,Dundee,7,8,READY,YES
-Scottish Premiership,2027-02-20T15:00:00Z,Hibernian,Celtic,Hibernian,Celtic,8,7,READY,YES
+Scottish Premiership,2027-02-13T15:00:00Z,Dundee,St. Johnstone,Dundee,St. Johnstone,8,8,READY,YES
+Scottish Premiership,2027-02-13T15:00:00Z,Falkirk,Rangers,Falkirk,Rangers,8,8,READY,YES
+Scottish Premiership,2027-02-13T15:00:00Z,Hibernian,Aberdeen,Hibernian,Aberdeen,8,8,READY,YES
+Scottish Premiership,2027-02-13T15:00:00Z,Kilmarnock,Dundee United,Kilmarnock,Dundee United,8,8,READY,YES
+Scottish Premiership,2027-02-13T15:00:00Z,St. Mirren,Motherwell,St. Mirren,Motherwell,8,8,READY,YES
+Scottish Premiership,2027-02-20T15:00:00Z,Dundee United,Aberdeen,Dundee United,Aberdeen,7,8,READY,YES
+Scottish Premiership,2027-02-20T15:00:00Z,Falkirk,Dundee,Falkirk,Dundee,8,8,READY,YES
+Scottish Premiership,2027-02-20T15:00:00Z,Hibernian,Celtic,Hibernian,Celtic,8,8,READY,YES
 Scottish Premiership,2027-02-20T15:00:00Z,Motherwell,Heart of Midlothian,Motherwell,Heart of Midlothian,8,7,READY,YES
-Scottish Premiership,2027-02-20T15:00:00Z,Rangers,St. Mirren,Rangers,St. Mirren,7,7,READY,YES
-Scottish Premiership,2027-02-20T15:00:00Z,St. Johnstone,Kilmarnock,St. Johnstone,Kilmarnock,7,8,READY,YES
+Scottish Premiership,2027-02-20T15:00:00Z,Rangers,St. Mirren,Rangers,St. Mirren,8,8,READY,YES
+Scottish Premiership,2027-02-20T15:00:00Z,St. Johnstone,Kilmarnock,St. Johnstone,Kilmarnock,8,8,READY,YES
 Scottish Premiership,2027-02-27T15:00:00Z,Aberdeen,St. Johnstone,Aberdeen,St. Johnstone,8,8,READY,YES
 Scottish Premiership,2027-02-27T15:00:00Z,Celtic,Rangers,Celtic,Rangers,8,8,READY,YES
-Scottish Premiership,2027-02-27T15:00:00Z,Dundee,Kilmarnock,Dundee,Kilmarnock,7,8,READY,YES
-Scottish Premiership,2027-02-27T15:00:00Z,Heart of Midlothian,Dundee United,Heart of Midlothian,Dundee United,7,7,READY,YES
+Scottish Premiership,2027-02-27T15:00:00Z,Dundee,Kilmarnock,Dundee,Kilmarnock,8,8,READY,YES
+Scottish Premiership,2027-02-27T15:00:00Z,Heart of Midlothian,Dundee United,Heart of Midlothian,Dundee United,8,8,READY,YES
 Scottish Premiership,2027-02-27T15:00:00Z,Motherwell,Falkirk,Motherwell,Falkirk,8,8,READY,YES
-Scottish Premiership,2027-02-27T15:00:00Z,St. Mirren,Hibernian,St. Mirren,Hibernian,8,7,READY,YES
-Scottish Premiership,2027-03-13T15:00:00Z,Aberdeen,St. Mirren,Aberdeen,St. Mirren,8,7,READY,YES
+Scottish Premiership,2027-02-27T15:00:00Z,St. Mirren,Hibernian,St. Mirren,Hibernian,8,8,READY,YES
+Scottish Premiership,2027-03-13T15:00:00Z,Aberdeen,St. Mirren,Aberdeen,St. Mirren,8,8,READY,YES
 Scottish Premiership,2027-03-13T15:00:00Z,Dundee United,Dundee,Dundee United,Dundee,7,8,READY,YES
 Scottish Premiership,2027-03-13T15:00:00Z,Hibernian,Falkirk,Hibernian,Falkirk,8,8,READY,YES
-Scottish Premiership,2027-03-13T15:00:00Z,Kilmarnock,Heart of Midlothian,Kilmarnock,Heart of Midlothian,7,7,READY,YES
-Scottish Premiership,2027-03-13T15:00:00Z,Rangers,Motherwell,Rangers,Motherwell,7,7,READY,YES
-Scottish Premiership,2027-03-13T15:00:00Z,St. Johnstone,Celtic,St. Johnstone,Celtic,7,7,READY,YES
-Scottish Premiership,2027-03-20T15:00:00Z,Celtic,Aberdeen,Celtic,Aberdeen,8,7,READY,YES
-Scottish Premiership,2027-03-20T15:00:00Z,Dundee,Motherwell,Dundee,Motherwell,7,7,READY,YES
-Scottish Premiership,2027-03-20T15:00:00Z,Falkirk,Kilmarnock,Falkirk,Kilmarnock,7,8,READY,YES
-Scottish Premiership,2027-03-20T15:00:00Z,Heart of Midlothian,Rangers,Heart of Midlothian,Rangers,7,8,READY,YES
-Scottish Premiership,2027-03-20T15:00:00Z,St. Johnstone,Hibernian,St. Johnstone,Hibernian,7,7,READY,YES
-Scottish Premiership,2027-03-20T15:00:00Z,St. Mirren,Dundee United,St. Mirren,Dundee United,8,7,READY,YES
+Scottish Premiership,2027-03-13T15:00:00Z,Kilmarnock,Heart of Midlothian,Kilmarnock,Heart of Midlothian,8,7,READY,YES
+Scottish Premiership,2027-03-13T15:00:00Z,Rangers,Motherwell,Rangers,Motherwell,8,8,READY,YES
+Scottish Premiership,2027-03-13T15:00:00Z,St. Johnstone,Celtic,St. Johnstone,Celtic,8,8,READY,YES
+Scottish Premiership,2027-03-20T15:00:00Z,Celtic,Aberdeen,Celtic,Aberdeen,8,8,READY,YES
+Scottish Premiership,2027-03-20T15:00:00Z,Dundee,Motherwell,Dundee,Motherwell,8,8,READY,YES
+Scottish Premiership,2027-03-20T15:00:00Z,Falkirk,Kilmarnock,Falkirk,Kilmarnock,8,8,READY,YES
+Scottish Premiership,2027-03-20T15:00:00Z,Heart of Midlothian,Rangers,Heart of Midlothian,Rangers,8,8,READY,YES
+Scottish Premiership,2027-03-20T15:00:00Z,St. Johnstone,Hibernian,St. Johnstone,Hibernian,8,8,READY,YES
+Scottish Premiership,2027-03-20T15:00:00Z,St. Mirren,Dundee United,St. Mirren,Dundee United,8,8,READY,YES
 Scottish Premiership,2027-04-03T14:00:00Z,Dundee United,Falkirk,Dundee United,Falkirk,7,8,READY,YES
-Scottish Premiership,2027-04-03T14:00:00Z,Heart of Midlothian,St. Johnstone,Heart of Midlothian,St. Johnstone,7,8,READY,YES
-Scottish Premiership,2027-04-03T14:00:00Z,Kilmarnock,Celtic,Kilmarnock,Celtic,7,7,READY,YES
-Scottish Premiership,2027-04-03T14:00:00Z,Motherwell,Aberdeen,Motherwell,Aberdeen,8,7,READY,YES
-Scottish Premiership,2027-04-03T14:00:00Z,Rangers,Hibernian,Rangers,Hibernian,7,7,READY,YES
+Scottish Premiership,2027-04-03T14:00:00Z,Heart of Midlothian,St. Johnstone,Heart of Midlothian,St. Johnstone,8,8,READY,YES
+Scottish Premiership,2027-04-03T14:00:00Z,Kilmarnock,Celtic,Kilmarnock,Celtic,8,8,READY,YES
+Scottish Premiership,2027-04-03T14:00:00Z,Motherwell,Aberdeen,Motherwell,Aberdeen,8,8,READY,YES
+Scottish Premiership,2027-04-03T14:00:00Z,Rangers,Hibernian,Rangers,Hibernian,8,8,READY,YES
 Scottish Premiership,2027-04-03T14:00:00Z,St. Mirren,Dundee,St. Mirren,Dundee,8,8,READY,YES
 Scottish Premiership,2027-04-10T14:00:00Z,Aberdeen,Kilmarnock,Aberdeen,Kilmarnock,8,8,READY,YES
-Scottish Premiership,2027-04-10T14:00:00Z,Celtic,Dundee United,Celtic,Dundee United,8,7,READY,YES
-Scottish Premiership,2027-04-10T14:00:00Z,Dundee,Rangers,Dundee,Rangers,7,8,READY,YES
-Scottish Premiership,2027-04-10T14:00:00Z,Falkirk,St. Mirren,Falkirk,St. Mirren,7,7,READY,YES
+Scottish Premiership,2027-04-10T14:00:00Z,Celtic,Dundee United,Celtic,Dundee United,8,8,READY,YES
+Scottish Premiership,2027-04-10T14:00:00Z,Dundee,Rangers,Dundee,Rangers,8,8,READY,YES
+Scottish Premiership,2027-04-10T14:00:00Z,Falkirk,St. Mirren,Falkirk,St. Mirren,8,8,READY,YES
 Scottish Premiership,2027-04-10T14:00:00Z,Hibernian,Heart of Midlothian,Hibernian,Heart of Midlothian,8,7,READY,YES
-Scottish Premiership,2027-04-10T14:00:00Z,St. Johnstone,Motherwell,St. Johnstone,Motherwell,7,7,READY,YES
+Scottish Premiership,2027-04-10T14:00:00Z,St. Johnstone,Motherwell,St. Johnstone,Motherwell,8,8,READY,YES
 2. Bundesliga,2026-12-04T17:30:00Z,DSC Arminia Bielefeld,Dynamo Dresden,DSC Arminia Bielefeld,Dynamo Dresden,6,7,READY,YES
 2. Bundesliga,2026-12-04T17:30:00Z,Energie Cottbus,VfL Osnabrück,Energie Cottbus,VfL Osnabrück,6,6,READY,YES
 2. Bundesliga,2026-12-05T12:00:00Z,1. FC Kaiserslautern,SpVgg Greuther Fürth,1. FC Kaiserslautern,SpVgg Greuther Fürth,6,7,READY,YES
