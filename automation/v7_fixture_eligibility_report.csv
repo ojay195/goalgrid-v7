@@ -249,7 +249,6 @@ Premier League,2027-05-30T15:00:00Z,Ipswich,Everton,Ipswich,Everton FC,6,26,READ
 Premier League,2027-05-30T15:00:00Z,Liverpool,Bournemouth,Liverpool FC,AFC Bournemouth,26,25,READY,YES
 Premier League,2027-05-30T15:00:00Z,Man Utd,Fulham,Manchester United FC,Fulham FC,25,26,READY,YES
 Premier League,2027-05-30T15:00:00Z,Sunderland,Man City,Sunderland AFC,Manchester City FC,25,25,READY,YES
-La Liga,2026-12-04T20:00:00Z,Deportivo Alavés,RCD Espanyol de Barcelona,Deportivo Alavés,RCD Espanyol de Barcelona,26,26,READY,YES
 La Liga,2026-12-05T13:00:00Z,R. Racing Club,RC Deportivo,R. Racing Club,RC Deportivo,7,7,READY,YES
 La Liga,2026-12-05T15:15:00Z,Rayo Vallecano,Levante UD,Rayo Vallecano de Madrid,Levante UD,25,26,READY,YES
 La Liga,2026-12-05T17:30:00Z,Villarreal CF,Real Sociedad,Villarreal CF,Real Sociedad de Fútbol,25,26,READY,YES
@@ -488,7 +487,6 @@ La Liga,2027-05-30T00:00:00Z,RCD Espanyol de Barcelona,Deportivo Alavés,RCD Esp
 La Liga,2027-05-30T00:00:00Z,Real Betis,Atlético de Madrid,Real Betis Balompié,Club Atlético de Madrid,26,28,READY,YES
 La Liga,2027-05-30T00:00:00Z,Real Madrid,RC Deportivo,Real Madrid CF,RC Deportivo,26,7,READY,YES
 La Liga,2027-05-30T00:00:00Z,Real Sociedad,Villarreal CF,Real Sociedad de Fútbol,Villarreal CF,27,27,READY,YES
-Bundesliga,2026-12-04T19:30:00Z,FC Bayern München,SC Paderborn 07,FC Bayern München,SC Paderborn 07,22,5,READY,YES
 Bundesliga,2026-12-05T14:30:00Z,1. FC Union Berlin,Hamburger SV,1. FC Union Berlin,Hamburger SV,23,23,READY,YES
 Bundesliga,2026-12-05T14:30:00Z,Bayer 04 Leverkusen,Borussia Mönchengladbach,Bayer 04 Leverkusen,Borussia Mönchengladbach,22,23,READY,YES
 Bundesliga,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,FC Augsburg,1. FC Köln,23,22,READY,YES
@@ -695,7 +693,6 @@ Bundesliga,2027-05-22T13:30:00Z,FC Schalke 04,Bayer 04 Leverkusen,FC Schalke 04,
 Bundesliga,2027-05-22T13:30:00Z,RB Leipzig,TSG Hoffenheim,RB Leipzig,TSG 1899 Hoffenheim,22,22,READY,YES
 Bundesliga,2027-05-22T13:30:00Z,SC Freiburg,Borussia Dortmund,SC Freiburg,Borussia Dortmund,23,22,READY,YES
 Bundesliga,2027-05-22T13:30:00Z,SV 07 Elversberg,SV Werder Bremen,SV 07 Elversberg,SV Werder Bremen,5,22,READY,YES
-Serie A,2026-12-04T19:45:00Z,Bologna,Roma,Bologna FC 1909,AS Roma,25,25,READY,YES
 Serie A,2026-12-05T14:00:00Z,Monza,Como,Monza,Como 1907,6,26,READY,YES
 Serie A,2026-12-05T17:00:00Z,Frosinone,Internazionale,Frosinone,FC Internazionale Milano,7,25,READY,YES
 Serie A,2026-12-05T19:45:00Z,Napoli,Lecce,SSC Napoli,US Lecce,25,26,READY,YES
@@ -945,7 +942,6 @@ Serie A,2027-05-30T00:00:00Z,Milan,Udinese,AC Milan,Udinese Calcio,25,25,READY,Y
 Serie A,2027-05-30T00:00:00Z,Monza,Torino,Monza,Torino FC,6,25,READY,YES
 Serie A,2027-05-30T00:00:00Z,Napoli,Atalanta,SSC Napoli,Atalanta BC,25,25,READY,YES
 Serie A,2027-05-30T00:00:00Z,Sassuolo,Internazionale,US Sassuolo Calcio,FC Internazionale Milano,26,25,READY,YES
-Ligue 1,2026-12-04T19:45:00Z,Toulouse FC,Paris Saint-Germain,Toulouse FC,Paris Saint-Germain FC,23,24,READY,YES
 Ligue 1,2026-12-05T16:15:00Z,LOSC Lille,AJ Auxerre,Lille OSC,AJ Auxerre,23,23,READY,YES
 Ligue 1,2026-12-05T19:45:00Z,AS Monaco,Angers SCO,AS Monaco FC,Angers SCO,22,22,READY,YES
 Ligue 1,2026-12-05T19:45:00Z,Paris FC,Le Mans FC,Paris FC,Le Mans FC,23,6,READY,YES
@@ -1143,7 +1139,6 @@ Ligue 1,2027-05-28T22:00:00Z,Paris Saint-Germain,Toulouse FC,Paris Saint-Germain
 Ligue 1,2027-05-28T22:00:00Z,RC Strasbourg Alsace,OGC Nice,RC Strasbourg Alsace,OGC Nice,22,22,READY,YES
 Ligue 1,2027-05-28T22:00:00Z,Stade Brestois 29,RC Lens,Stade Brestois 29,Racing Club de Lens,23,23,READY,YES
 Ligue 1,2027-05-28T22:00:00Z,Stade Rennais FC,Angers SCO,Stade Rennais FC 1901,Angers SCO,23,22,READY,YES
-Eredivisie,2026-12-04T19:00:00Z,Telstar,FC Groningen,Telstar 1963,FC Groningen,24,23,READY,YES
 Eredivisie,2026-12-05T15:30:00Z,Willem II,Feyenoord,Willem II,Feyenoord Rotterdam,6,24,READY,YES
 Eredivisie,2026-12-05T17:45:00Z,Sparta Rotterdam,N.E.C. Nijmegen,Sparta Rotterdam,NEC,24,23,READY,YES
 Eredivisie,2026-12-05T19:00:00Z,AZ,PSV,AZ,PSV,23,24,READY,YES
@@ -1323,7 +1318,6 @@ Eredivisie,2027-05-23T12:30:00Z,Sparta Rotterdam,Fortuna Sittard,Sparta Rotterda
 Eredivisie,2027-05-23T12:30:00Z,Telstar,Excelsior Rotterdam,Telstar 1963,SBV Excelsior,24,24,READY,YES
 Eredivisie,2027-05-23T12:30:00Z,Willem II,Go Ahead Eagles,Willem II,Go Ahead Eagles,6,25,READY,YES
 Eredivisie,2027-05-23T12:30:00Z,sc Heerenveen,PSV,SC Heerenveen,PSV,24,24,READY,YES
-Primeira Liga,2026-12-04T20:15:00Z,Sporting CP,Marítimo M.,Sporting Clube de Portugal,Marítimo M.,23,5,READY,YES
 Primeira Liga,2026-12-05T15:30:00Z,CD Nacional,SL Benfica,CD Nacional,Sport Lisboa e Benfica,23,23,READY,YES
 Primeira Liga,2026-12-05T18:00:00Z,Santa Clara,FC Porto,CD Santa Clara,FC Porto,23,23,READY,YES
 Primeira Liga,2026-12-05T20:30:00Z,SC Braga,FC Arouca,Sporting Clube de Braga,FC Arouca,22,23,READY,YES
@@ -1522,7 +1516,6 @@ Primeira Liga,2027-05-14T23:00:00Z,Moreirense FC,Rio Ave FC,Moreirense FC,Rio Av
 Primeira Liga,2027-05-14T23:00:00Z,SL Benfica,FC Arouca,Sport Lisboa e Benfica,FC Arouca,23,23,READY,YES
 Primeira Liga,2027-05-14T23:00:00Z,Santa Clara,Sporting CP,CD Santa Clara,Sporting Clube de Portugal,23,23,READY,YES
 Primeira Liga,2027-05-14T23:00:00Z,Vitória SC,FC Famalicão,Vitória SC,FC Famalicão,24,24,READY,YES
-English Championship,2026-12-04T20:00:00Z,Sheffield United,West Ham United,Sheffield United FC,West Ham United,32,9,READY,YES
 English Championship,2026-12-05T12:30:00Z,Bolton Wanderers,Blackburn Rovers,Bolton Wanderers,Blackburn Rovers FC,9,32,READY,YES
 English Championship,2026-12-05T12:30:00Z,Bristol City,Swansea City,Bristol City FC,Swansea City AFC,32,32,READY,YES
 English Championship,2026-12-05T12:30:00Z,Middlesbrough,Derby County,Middlesbrough FC,Derby County FC,33,32,READY,YES
@@ -2191,7 +2184,6 @@ Belgian Pro League,2027-05-22T18:00:00Z,RAAL La Louvière,Anderlecht,RAAL La Lou
 Belgian Pro League,2027-05-22T18:00:00Z,Racing Genk,KV Mechelen,Racing Genk,KV Mechelen,6,7,READY,YES
 Belgian Pro League,2027-05-22T18:00:00Z,Union St.-Gilloise,Royal Charleroi SC,Union St.-Gilloise,Royal Charleroi SC,7,6,READY,YES
 Belgian Pro League,2027-05-22T18:00:00Z,Waasland-Beveren,Standard Liege,Waasland-Beveren,Standard Liege,6,6,READY,YES
-Süper Lig,2026-12-04T17:00:00Z,Galatasaray,Çaykur Rizespor,Galatasaray,Çaykur Rizespor,7,7,READY,YES
 Süper Lig,2026-12-05T10:30:00Z,Konyaspor,Gaziantep,Konyaspor,Gaziantep,7,6,READY,YES
 Süper Lig,2026-12-05T13:00:00Z,Amedspor,Alanyaspor,Amedspor,Alanyaspor,7,7,READY,YES
 Süper Lig,2026-12-05T16:00:00Z,Istanbul Basaksehir,Fenerbahçe,Istanbul Basaksehir,Fenerbahçe,7,7,READY,YES
@@ -2483,8 +2475,6 @@ Scottish Premiership,2027-04-10T14:00:00Z,Dundee,Rangers,Dundee,Rangers,8,8,READ
 Scottish Premiership,2027-04-10T14:00:00Z,Falkirk,St. Mirren,Falkirk,St. Mirren,8,8,READY,YES
 Scottish Premiership,2027-04-10T14:00:00Z,Hibernian,Heart of Midlothian,Hibernian,Heart of Midlothian,8,7,READY,YES
 Scottish Premiership,2027-04-10T14:00:00Z,St. Johnstone,Motherwell,St. Johnstone,Motherwell,8,8,READY,YES
-2. Bundesliga,2026-12-04T17:30:00Z,DSC Arminia Bielefeld,Dynamo Dresden,DSC Arminia Bielefeld,Dynamo Dresden,6,7,READY,YES
-2. Bundesliga,2026-12-04T17:30:00Z,Energie Cottbus,VfL Osnabrück,Energie Cottbus,VfL Osnabrück,6,6,READY,YES
 2. Bundesliga,2026-12-05T12:00:00Z,1. FC Kaiserslautern,SpVgg Greuther Fürth,1. FC Kaiserslautern,SpVgg Greuther Fürth,6,7,READY,YES
 2. Bundesliga,2026-12-05T12:00:00Z,1. FC Nürnberg,VfL Bochum,1. FC Nürnberg,VfL Bochum,7,6,READY,YES
 2. Bundesliga,2026-12-05T12:00:00Z,Karlsruher SC,Holstein Kiel,Karlsruher SC,Holstein Kiel,7,6,READY,YES
@@ -2672,12 +2662,6 @@ Scottish Premiership,2027-04-10T14:00:00Z,St. Johnstone,Motherwell,St. Johnstone
 2. Bundesliga,2027-05-23T13:30:00Z,SV Darmstadt 98,VfL Osnabrück,SV Darmstadt 98,VfL Osnabrück,7,6,READY,YES
 2. Bundesliga,2027-05-23T13:30:00Z,VfL Bochum,Holstein Kiel,VfL Bochum,Holstein Kiel,7,6,READY,YES
 2. Bundesliga,2027-05-23T13:30:00Z,VfL Wolfsburg,Dynamo Dresden,VfL Wolfsburg,Dynamo Dresden,6,7,READY,YES
-Ligue 2,2026-12-04T19:00:00Z,Clermont Foot 63,FC Metz,Clermont Foot 63,FC Metz,7,6,READY,YES
-Ligue 2,2026-12-04T19:00:00Z,Dijon FCO,FC Sochaux-Montbéliard,Dijon FCO,FC Sochaux-Montbéliard,6,7,READY,YES
-Ligue 2,2026-12-04T19:00:00Z,FC Annecy,Stade Lavallois MFC,FC Annecy,Stade Lavallois MFC,6,6,READY,YES
-Ligue 2,2026-12-04T19:00:00Z,Grenoble Foot 38,EN Avant Guingamp,Grenoble Foot 38,EN Avant Guingamp,6,6,READY,YES
-Ligue 2,2026-12-04T19:00:00Z,Montpellier Hérault SC,FC Nantes,Montpellier Hérault SC,FC Nantes,6,6,READY,YES
-Ligue 2,2026-12-04T19:00:00Z,US Boulogne CO,Pau FC,US Boulogne CO,Pau FC,6,6,READY,YES
 Ligue 2,2026-12-05T13:00:00Z,USL Dunkerque,Red Star FC,USL Dunkerque,Red Star FC,7,7,READY,YES
 Ligue 2,2026-12-05T19:45:00Z,AS Saint-Étienne,AS Nancy Lorraine,AS Saint-Étienne,AS Nancy Lorraine,6,6,READY,YES
 Ligue 2,2026-12-07T19:45:00Z,Rodez Aveyron Football,Stade DE Reims,Rodez Aveyron Football,Stade DE Reims,6,6,READY,YES
@@ -2861,8 +2845,6 @@ Ligue 2,2027-05-21T22:00:00Z,Grenoble Foot 38,USL Dunkerque,Grenoble Foot 38,USL
 Ligue 2,2027-05-21T22:00:00Z,Red Star FC,Clermont Foot 63,Red Star FC,Clermont Foot 63,6,6,READY,YES
 Ligue 2,2027-05-21T22:00:00Z,Stade DE Reims,US Boulogne CO,Stade DE Reims,US Boulogne CO,7,7,READY,YES
 Ligue 2,2027-05-21T22:00:00Z,Stade Lavallois MFC,Rodez Aveyron Football,Stade Lavallois MFC,Rodez Aveyron Football,7,7,READY,YES
-Ekstraklasa,2026-12-04T17:00:00Z,Wieczysta Krakow,Korona Kielce,,,0,0,UNMATCHED_TEAM_NAME,YES
-Ekstraklasa,2026-12-04T19:30:00Z,Zaglebie,Wisla,,,0,0,UNMATCHED_TEAM_NAME,YES
 Ekstraklasa,2026-12-05T13:45:00Z,Cracovia,Widzew Lodz,,,0,0,UNMATCHED_TEAM_NAME,YES
 Ekstraklasa,2026-12-05T16:30:00Z,Motor Lublin,Lech Poznan,,,0,0,UNMATCHED_TEAM_NAME,YES
 Ekstraklasa,2026-12-05T19:15:00Z,GKS Katowice,Legia,,,0,0,UNMATCHED_TEAM_NAME,YES
@@ -2971,7 +2953,6 @@ Ekstraklasa,2027-04-10T16:00:00Z,Radomiak Radom,Wisla Plock,,,0,0,UNMATCHED_TEAM
 Ekstraklasa,2027-04-10T16:00:00Z,Rakow,Wieczysta Krakow,,,0,0,UNMATCHED_TEAM_NAME,YES
 Ekstraklasa,2027-04-10T16:00:00Z,Slask Wroclaw,Motor Lublin,,,0,0,UNMATCHED_TEAM_NAME,YES
 Ekstraklasa,2027-04-10T16:00:00Z,Wisla,Widzew Lodz,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2026-12-04T16:00:00Z,FK Pardubice,Slavia Prague,,,0,0,UNMATCHED_TEAM_NAME,YES
 Chance Liga,2026-12-05T14:00:00Z,Liberec,Brno,,,0,0,UNMATCHED_TEAM_NAME,YES
 Chance Liga,2026-12-05T14:00:00Z,Sigma Olomouc,Artis Brno,,,0,0,UNMATCHED_TEAM_NAME,YES
 Chance Liga,2026-12-05T14:00:00Z,Slovacko,Jablonec,,,0,0,UNMATCHED_TEAM_NAME,YES
@@ -3083,7 +3064,6 @@ Chance Liga,2027-04-24T13:00:00Z,Ostrava,Zlin,,,0,0,UNMATCHED_TEAM_NAME,YES
 Chance Liga,2027-04-24T13:00:00Z,Sigma Olomouc,Jablonec,,,0,0,UNMATCHED_TEAM_NAME,YES
 Chance Liga,2027-04-24T13:00:00Z,Slovacko,Slavia Prague,,,0,0,UNMATCHED_TEAM_NAME,YES
 Chance Liga,2027-04-24T13:00:00Z,Sparta Prague,Brno,,,0,0,UNMATCHED_TEAM_NAME,YES
-Liga I,2026-12-04T18:00:00Z,Farul Constanta,FCSB,,,0,0,UNMATCHED_TEAM_NAME,YES
 Liga I,2026-12-05T15:00:00Z,Csikszereda M. Ciuc,FC Arges,,,0,0,UNMATCHED_TEAM_NAME,YES
 Liga I,2026-12-05T18:00:00Z,CFR Cluj,FC Rapid Bucuresti,,,0,0,UNMATCHED_TEAM_NAME,YES
 Liga I,2026-12-06T12:30:00Z,UTA Arad,FC Voluntari,,,0,0,UNMATCHED_TEAM_NAME,YES
