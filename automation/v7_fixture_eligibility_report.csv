@@ -239,7 +239,6 @@ Premier League,2027-05-30T15:00:00Z,Ipswich,Everton,Ipswich,Everton FC,6,26,READ
 Premier League,2027-05-30T15:00:00Z,Liverpool,Bournemouth,Liverpool FC,AFC Bournemouth,26,25,READY,YES
 Premier League,2027-05-30T15:00:00Z,Man Utd,Fulham,Manchester United FC,Fulham FC,26,27,READY,YES
 Premier League,2027-05-30T15:00:00Z,Sunderland,Man City,Sunderland AFC,Manchester City FC,25,26,READY,YES
-La Liga,2026-12-09T19:00:00Z,Rayo Vallecano,Athletic Club,Rayo Vallecano de Madrid,Athletic Club,26,25,READY,YES
 La Liga,2026-12-11T20:00:00Z,Elche CF,Sevilla FC,Elche CF,Sevilla FC,26,26,READY,YES
 La Liga,2026-12-12T13:00:00Z,Levante UD,Deportivo Alavés,Levante UD,Deportivo Alavés,26,26,READY,YES
 La Liga,2026-12-12T15:15:00Z,Villarreal CF,Rayo Vallecano,Villarreal CF,Rayo Vallecano de Madrid,26,26,READY,YES
@@ -260,16 +259,16 @@ La Liga,2026-12-20T17:30:00Z,Deportivo Alavés,Elche CF,Deportivo Alavés,Elche 
 La Liga,2026-12-20T17:30:00Z,Getafe CF,Levante UD,Getafe CF,Levante UD,27,27,READY,YES
 La Liga,2026-12-20T20:00:00Z,RC Deportivo,Real Madrid,RC Deportivo,Real Madrid CF,7,28,READY,YES
 La Liga,2026-12-21T20:00:00Z,Athletic Club,Real Betis,Athletic Club,Real Betis Balompié,27,27,READY,YES
-La Liga,2027-01-03T00:00:00Z,Celta,RC Deportivo,RC Celta de Vigo,RC Deportivo,27,8,READY,YES
-La Liga,2027-01-03T00:00:00Z,Levante UD,Valencia CF,Levante UD,Valencia CF,26,26,READY,YES
-La Liga,2027-01-03T00:00:00Z,Málaga CF,Elche CF,Málaga CF,Elche CF,7,27,READY,YES
-La Liga,2027-01-03T00:00:00Z,R. Racing Club,Athletic Club,R. Racing Club,Athletic Club,8,25,READY,YES
-La Liga,2027-01-03T00:00:00Z,RCD Espanyol de Barcelona,FC Barcelona,RCD Espanyol de Barcelona,FC Barcelona,26,26,READY,YES
-La Liga,2027-01-03T00:00:00Z,Rayo Vallecano,Atlético de Madrid,Rayo Vallecano de Madrid,Club Atlético de Madrid,26,28,READY,YES
-La Liga,2027-01-03T00:00:00Z,Real Betis,Deportivo Alavés,Real Betis Balompié,Deportivo Alavés,26,26,READY,YES
-La Liga,2027-01-03T00:00:00Z,Real Madrid,Getafe CF,Real Madrid CF,Getafe CF,26,26,READY,YES
-La Liga,2027-01-03T00:00:00Z,Real Sociedad,CA Osasuna,Real Sociedad de Fútbol,CA Osasuna,27,26,READY,YES
-La Liga,2027-01-03T00:00:00Z,Villarreal CF,Sevilla FC,Villarreal CF,Sevilla FC,26,26,READY,YES
+La Liga,2027-01-02T13:00:00Z,Rayo Vallecano,Atlético de Madrid,Rayo Vallecano de Madrid,Club Atlético de Madrid,26,28,READY,YES
+La Liga,2027-01-02T15:15:00Z,Levante UD,Valencia CF,Levante UD,Valencia CF,26,26,READY,YES
+La Liga,2027-01-02T17:30:00Z,Real Sociedad,CA Osasuna,Real Sociedad de Fútbol,CA Osasuna,27,26,READY,YES
+La Liga,2027-01-02T20:00:00Z,RCD Espanyol de Barcelona,FC Barcelona,RCD Espanyol de Barcelona,FC Barcelona,26,26,READY,YES
+La Liga,2027-01-03T13:00:00Z,Villarreal CF,Sevilla FC,Villarreal CF,Sevilla FC,26,26,READY,YES
+La Liga,2027-01-03T15:15:00Z,Real Madrid,Getafe CF,Real Madrid CF,Getafe CF,26,26,READY,YES
+La Liga,2027-01-03T17:30:00Z,Málaga CF,Elche CF,Málaga CF,Elche CF,7,27,READY,YES
+La Liga,2027-01-03T17:30:00Z,R. Racing Club,Athletic Club,R. Racing Club,Athletic Club,8,25,READY,YES
+La Liga,2027-01-03T20:00:00Z,Celta,RC Deportivo,RC Celta de Vigo,RC Deportivo,27,8,READY,YES
+La Liga,2027-01-04T20:00:00Z,Real Betis,Deportivo Alavés,Real Betis Balompié,Deportivo Alavés,26,26,READY,YES
 La Liga,2027-01-10T00:00:00Z,Athletic Club,Villarreal CF,Athletic Club,Villarreal CF,27,27,READY,YES
 La Liga,2027-01-10T00:00:00Z,Atlético de Madrid,R. Racing Club,Club Atlético de Madrid,R. Racing Club,26,7,READY,YES
 La Liga,2027-01-10T00:00:00Z,CA Osasuna,FC Barcelona,CA Osasuna,FC Barcelona,27,26,READY,YES
@@ -1456,177 +1455,173 @@ Primeira Liga,2027-05-14T23:00:00Z,Moreirense FC,Rio Ave FC,Moreirense FC,Rio Av
 Primeira Liga,2027-05-14T23:00:00Z,SL Benfica,FC Arouca,Sport Lisboa e Benfica,FC Arouca,23,24,READY,YES
 Primeira Liga,2027-05-14T23:00:00Z,Santa Clara,Sporting CP,CD Santa Clara,Sporting Clube de Portugal,24,23,READY,YES
 Primeira Liga,2027-05-14T23:00:00Z,Vitória SC,FC Famalicão,Vitória SC,FC Famalicão,24,24,READY,YES
-English Championship,2026-12-09T19:45:00Z,Derby County,Bristol City,Derby County FC,Bristol City FC,32,32,READY,YES
-English Championship,2026-12-09T19:45:00Z,Lincoln City,Stoke City,Lincoln City,Stoke City FC,9,32,READY,YES
-English Championship,2026-12-09T19:45:00Z,Preston North End,Portsmouth,Preston North End FC,Portsmouth FC,32,32,READY,YES
-English Championship,2026-12-09T20:00:00Z,Southampton,Burnley,Southampton FC,Burnley,33,9,READY,YES
 English Championship,2026-12-11T20:00:00Z,Bolton Wanderers,Wrexham,Bolton Wanderers,Wrexham AFC,10,33,READY,YES
-English Championship,2026-12-12T12:30:00Z,Preston North End,Middlesbrough,Preston North End FC,Middlesbrough FC,32,34,READY,YES
-English Championship,2026-12-12T12:30:00Z,Queens Park Rangers,Watford,Queens Park Rangers FC,Watford FC,32,32,READY,YES
+English Championship,2026-12-12T12:30:00Z,Preston North End,Middlesbrough,Preston North End FC,Middlesbrough FC,32,35,READY,YES
+English Championship,2026-12-12T12:30:00Z,Queens Park Rangers,Watford,Queens Park Rangers FC,Watford FC,33,33,READY,YES
 English Championship,2026-12-12T12:30:00Z,Stoke City,West Bromwich Albion,Stoke City FC,West Bromwich Albion FC,33,33,READY,YES
-English Championship,2026-12-12T15:00:00Z,Blackburn Rovers,Derby County,Blackburn Rovers FC,Derby County FC,32,33,READY,YES
+English Championship,2026-12-12T15:00:00Z,Blackburn Rovers,Derby County,Blackburn Rovers FC,Derby County FC,33,33,READY,YES
 English Championship,2026-12-12T15:00:00Z,Cardiff City,Southampton,Cardiff City,Southampton FC,10,34,READY,YES
 English Championship,2026-12-12T15:00:00Z,Charlton Athletic,Swansea City,Charlton Athletic FC,Swansea City AFC,33,33,READY,YES
 English Championship,2026-12-12T15:00:00Z,Portsmouth,Birmingham City,Portsmouth FC,Birmingham City FC,33,33,READY,YES
 English Championship,2026-12-12T15:00:00Z,Sheffield United,Burnley,Sheffield United FC,Burnley,33,9,READY,YES
-English Championship,2026-12-12T15:00:00Z,West Ham United,Bristol City,West Ham United,Bristol City FC,9,32,READY,YES
+English Championship,2026-12-12T15:00:00Z,West Ham United,Bristol City,West Ham United,Bristol City FC,10,32,READY,YES
 English Championship,2026-12-12T15:00:00Z,Wolverhampton Wanderers,Millwall,Wolverhampton Wanderers,Millwall FC,10,34,READY,YES
-English Championship,2026-12-13T14:00:00Z,Lincoln City,Norwich City,Lincoln City,Norwich City FC,9,32,READY,YES
-English Championship,2026-12-18T20:00:00Z,West Bromwich Albion,Sheffield United,West Bromwich Albion FC,Sheffield United FC,32,32,READY,YES
-English Championship,2026-12-19T12:30:00Z,Birmingham City,West Ham United,Birmingham City FC,West Ham United,32,10,READY,YES
-English Championship,2026-12-19T12:30:00Z,Bristol City,Cardiff City,Bristol City FC,Cardiff City,33,9,READY,YES
-English Championship,2026-12-19T12:30:00Z,Millwall,Charlton Athletic,Millwall FC,Charlton Athletic FC,33,32,READY,YES
-English Championship,2026-12-19T12:30:00Z,Swansea City,Preston North End,Swansea City AFC,Preston North End FC,32,33,READY,YES
-English Championship,2026-12-19T12:30:00Z,Watford,Bolton Wanderers,Watford FC,Bolton Wanderers,33,9,READY,YES
+English Championship,2026-12-13T14:00:00Z,Lincoln City,Norwich City,Lincoln City,Norwich City FC,9,33,READY,YES
+English Championship,2026-12-18T20:00:00Z,West Bromwich Albion,Sheffield United,West Bromwich Albion FC,Sheffield United FC,33,33,READY,YES
+English Championship,2026-12-19T12:30:00Z,Birmingham City,West Ham United,Birmingham City FC,West Ham United,33,10,READY,YES
+English Championship,2026-12-19T12:30:00Z,Bristol City,Cardiff City,Bristol City FC,Cardiff City,33,10,READY,YES
+English Championship,2026-12-19T12:30:00Z,Millwall,Charlton Athletic,Millwall FC,Charlton Athletic FC,34,33,READY,YES
+English Championship,2026-12-19T12:30:00Z,Swansea City,Preston North End,Swansea City AFC,Preston North End FC,33,33,READY,YES
+English Championship,2026-12-19T12:30:00Z,Watford,Bolton Wanderers,Watford FC,Bolton Wanderers,33,10,READY,YES
 English Championship,2026-12-19T15:00:00Z,Burnley,Stoke City,Burnley,Stoke City FC,10,32,READY,YES
 English Championship,2026-12-19T15:00:00Z,Derby County,Lincoln City,Derby County FC,Lincoln City,32,10,READY,YES
 English Championship,2026-12-19T15:00:00Z,Middlesbrough,Portsmouth,Middlesbrough FC,Portsmouth FC,34,32,READY,YES
-English Championship,2026-12-19T15:00:00Z,Norwich City,Wolverhampton Wanderers,Norwich City FC,Wolverhampton Wanderers,33,9,READY,YES
+English Championship,2026-12-19T15:00:00Z,Norwich City,Wolverhampton Wanderers,Norwich City FC,Wolverhampton Wanderers,33,10,READY,YES
 English Championship,2026-12-19T15:00:00Z,Southampton,Blackburn Rovers,Southampton FC,Blackburn Rovers FC,33,33,READY,YES
-English Championship,2026-12-19T15:00:00Z,Wrexham,Queens Park Rangers,Wrexham AFC,Queens Park Rangers FC,32,33,READY,YES
+English Championship,2026-12-19T15:00:00Z,Wrexham,Queens Park Rangers,Wrexham AFC,Queens Park Rangers FC,33,33,READY,YES
 English Championship,2026-12-26T12:30:00Z,Bolton Wanderers,Burnley,Bolton Wanderers,Burnley,10,9,READY,YES
-English Championship,2026-12-26T12:30:00Z,Sheffield United,Middlesbrough,Sheffield United FC,Middlesbrough FC,33,34,READY,YES
-English Championship,2026-12-26T15:00:00Z,Blackburn Rovers,Birmingham City,Blackburn Rovers FC,Birmingham City FC,32,33,READY,YES
+English Championship,2026-12-26T12:30:00Z,Sheffield United,Middlesbrough,Sheffield United FC,Middlesbrough FC,33,35,READY,YES
+English Championship,2026-12-26T15:00:00Z,Blackburn Rovers,Birmingham City,Blackburn Rovers FC,Birmingham City FC,33,33,READY,YES
 English Championship,2026-12-26T15:00:00Z,Cardiff City,Millwall,Cardiff City,Millwall FC,10,34,READY,YES
 English Championship,2026-12-26T15:00:00Z,Charlton Athletic,Southampton,Charlton Athletic FC,Southampton FC,33,34,READY,YES
 English Championship,2026-12-26T15:00:00Z,Lincoln City,West Bromwich Albion,Lincoln City,West Bromwich Albion FC,9,33,READY,YES
-English Championship,2026-12-26T15:00:00Z,Portsmouth,Watford,Portsmouth FC,Watford FC,33,32,READY,YES
+English Championship,2026-12-26T15:00:00Z,Portsmouth,Watford,Portsmouth FC,Watford FC,33,33,READY,YES
 English Championship,2026-12-26T15:00:00Z,Preston North End,Derby County,Preston North End FC,Derby County FC,32,33,READY,YES
-English Championship,2026-12-26T15:00:00Z,Queens Park Rangers,Bristol City,Queens Park Rangers FC,Bristol City FC,32,32,READY,YES
+English Championship,2026-12-26T15:00:00Z,Queens Park Rangers,Bristol City,Queens Park Rangers FC,Bristol City FC,33,32,READY,YES
 English Championship,2026-12-26T15:00:00Z,Stoke City,Wrexham,Stoke City FC,Wrexham AFC,33,33,READY,YES
-English Championship,2026-12-26T15:00:00Z,West Ham United,Norwich City,West Ham United,Norwich City FC,9,32,READY,YES
+English Championship,2026-12-26T15:00:00Z,West Ham United,Norwich City,West Ham United,Norwich City FC,10,33,READY,YES
 English Championship,2026-12-26T15:00:00Z,Wolverhampton Wanderers,Swansea City,Wolverhampton Wanderers,Swansea City AFC,10,33,READY,YES
-English Championship,2026-12-29T18:00:00Z,Wrexham,Blackburn Rovers,Wrexham AFC,Blackburn Rovers FC,32,33,READY,YES
+English Championship,2026-12-29T18:00:00Z,Wrexham,Blackburn Rovers,Wrexham AFC,Blackburn Rovers FC,33,33,READY,YES
 English Championship,2026-12-29T19:45:00Z,Bristol City,Stoke City,Bristol City FC,Stoke City FC,33,32,READY,YES
 English Championship,2026-12-29T19:45:00Z,Burnley,Lincoln City,Burnley,Lincoln City,10,10,READY,YES
-English Championship,2026-12-29T19:45:00Z,Derby County,Sheffield United,Derby County FC,Sheffield United FC,32,32,READY,YES
-English Championship,2026-12-29T19:45:00Z,Middlesbrough,Bolton Wanderers,Middlesbrough FC,Bolton Wanderers,34,9,READY,YES
-English Championship,2026-12-29T19:45:00Z,Millwall,Portsmouth,Millwall FC,Portsmouth FC,33,32,READY,YES
-English Championship,2026-12-29T19:45:00Z,Norwich City,Charlton Athletic,Norwich City FC,Charlton Athletic FC,33,32,READY,YES
-English Championship,2026-12-29T19:45:00Z,Swansea City,Queens Park Rangers,Swansea City AFC,Queens Park Rangers FC,32,33,READY,YES
-English Championship,2026-12-29T19:45:00Z,Watford,Wolverhampton Wanderers,Watford FC,Wolverhampton Wanderers,33,9,READY,YES
-English Championship,2026-12-29T19:45:00Z,West Bromwich Albion,Preston North End,West Bromwich Albion FC,Preston North End FC,32,33,READY,YES
-English Championship,2026-12-29T20:00:00Z,Birmingham City,Cardiff City,Birmingham City FC,Cardiff City,32,9,READY,YES
+English Championship,2026-12-29T19:45:00Z,Derby County,Sheffield United,Derby County FC,Sheffield United FC,32,33,READY,YES
+English Championship,2026-12-29T19:45:00Z,Middlesbrough,Bolton Wanderers,Middlesbrough FC,Bolton Wanderers,34,10,READY,YES
+English Championship,2026-12-29T19:45:00Z,Millwall,Portsmouth,Millwall FC,Portsmouth FC,34,32,READY,YES
+English Championship,2026-12-29T19:45:00Z,Norwich City,Charlton Athletic,Norwich City FC,Charlton Athletic FC,33,33,READY,YES
+English Championship,2026-12-29T19:45:00Z,Swansea City,Queens Park Rangers,Swansea City AFC,Queens Park Rangers FC,33,33,READY,YES
+English Championship,2026-12-29T19:45:00Z,Watford,Wolverhampton Wanderers,Watford FC,Wolverhampton Wanderers,33,10,READY,YES
+English Championship,2026-12-29T19:45:00Z,West Bromwich Albion,Preston North End,West Bromwich Albion FC,Preston North End FC,33,33,READY,YES
+English Championship,2026-12-29T20:00:00Z,Birmingham City,Cardiff City,Birmingham City FC,Cardiff City,33,10,READY,YES
 English Championship,2026-12-29T20:15:00Z,Southampton,West Ham United,Southampton FC,West Ham United,33,10,READY,YES
-English Championship,2027-01-01T12:30:00Z,Millwall,Wolverhampton Wanderers,Millwall FC,Wolverhampton Wanderers,33,9,READY,YES
-English Championship,2027-01-01T15:00:00Z,Birmingham City,Portsmouth,Birmingham City FC,Portsmouth FC,32,32,READY,YES
+English Championship,2027-01-01T12:30:00Z,Millwall,Wolverhampton Wanderers,Millwall FC,Wolverhampton Wanderers,34,10,READY,YES
+English Championship,2027-01-01T15:00:00Z,Birmingham City,Portsmouth,Birmingham City FC,Portsmouth FC,33,32,READY,YES
 English Championship,2027-01-01T15:00:00Z,Bristol City,West Ham United,Bristol City FC,West Ham United,33,10,READY,YES
 English Championship,2027-01-01T15:00:00Z,Derby County,Blackburn Rovers,Derby County FC,Blackburn Rovers FC,32,33,READY,YES
 English Championship,2027-01-01T15:00:00Z,Middlesbrough,Preston North End,Middlesbrough FC,Preston North End FC,34,33,READY,YES
 English Championship,2027-01-01T15:00:00Z,Norwich City,Lincoln City,Norwich City FC,Lincoln City,33,10,READY,YES
-English Championship,2027-01-01T15:00:00Z,Southampton,Cardiff City,Southampton FC,Cardiff City,33,9,READY,YES
-English Championship,2027-01-01T15:00:00Z,Swansea City,Charlton Athletic,Swansea City AFC,Charlton Athletic FC,32,32,READY,YES
+English Championship,2027-01-01T15:00:00Z,Southampton,Cardiff City,Southampton FC,Cardiff City,33,10,READY,YES
+English Championship,2027-01-01T15:00:00Z,Swansea City,Charlton Athletic,Swansea City AFC,Charlton Athletic FC,33,33,READY,YES
 English Championship,2027-01-01T15:00:00Z,Watford,Queens Park Rangers,Watford FC,Queens Park Rangers FC,33,33,READY,YES
-English Championship,2027-01-01T15:00:00Z,West Bromwich Albion,Stoke City,West Bromwich Albion FC,Stoke City FC,32,32,READY,YES
-English Championship,2027-01-01T15:00:00Z,Wrexham,Bolton Wanderers,Wrexham AFC,Bolton Wanderers,32,9,READY,YES
-English Championship,2027-01-01T17:30:00Z,Burnley,Sheffield United,Burnley,Sheffield United FC,10,32,READY,YES
-English Championship,2027-01-15T20:00:00Z,West Ham United,Swansea City,West Ham United,Swansea City AFC,9,33,READY,YES
-English Championship,2027-01-16T12:30:00Z,Queens Park Rangers,Birmingham City,Queens Park Rangers FC,Birmingham City FC,32,33,READY,YES
+English Championship,2027-01-01T15:00:00Z,West Bromwich Albion,Stoke City,West Bromwich Albion FC,Stoke City FC,33,32,READY,YES
+English Championship,2027-01-01T15:00:00Z,Wrexham,Bolton Wanderers,Wrexham AFC,Bolton Wanderers,33,10,READY,YES
+English Championship,2027-01-01T17:30:00Z,Burnley,Sheffield United,Burnley,Sheffield United FC,10,33,READY,YES
+English Championship,2027-01-15T20:00:00Z,West Ham United,Swansea City,West Ham United,Swansea City AFC,10,33,READY,YES
+English Championship,2027-01-16T12:30:00Z,Queens Park Rangers,Birmingham City,Queens Park Rangers FC,Birmingham City FC,33,33,READY,YES
 English Championship,2027-01-16T12:30:00Z,Stoke City,Derby County,Stoke City FC,Derby County FC,33,33,READY,YES
 English Championship,2027-01-16T12:30:00Z,Wolverhampton Wanderers,Burnley,Wolverhampton Wanderers,Burnley,10,9,READY,YES
-English Championship,2027-01-16T15:00:00Z,Blackburn Rovers,West Bromwich Albion,Blackburn Rovers FC,West Bromwich Albion FC,32,33,READY,YES
+English Championship,2027-01-16T15:00:00Z,Blackburn Rovers,West Bromwich Albion,Blackburn Rovers FC,West Bromwich Albion FC,33,33,READY,YES
 English Championship,2027-01-16T15:00:00Z,Bolton Wanderers,Southampton,Bolton Wanderers,Southampton FC,10,34,READY,YES
-English Championship,2027-01-16T15:00:00Z,Cardiff City,Middlesbrough,Cardiff City,Middlesbrough FC,10,34,READY,YES
+English Championship,2027-01-16T15:00:00Z,Cardiff City,Middlesbrough,Cardiff City,Middlesbrough FC,10,35,READY,YES
 English Championship,2027-01-16T15:00:00Z,Lincoln City,Millwall,Lincoln City,Millwall FC,9,34,READY,YES
-English Championship,2027-01-16T15:00:00Z,Portsmouth,Norwich City,Portsmouth FC,Norwich City FC,33,32,READY,YES
+English Championship,2027-01-16T15:00:00Z,Portsmouth,Norwich City,Portsmouth FC,Norwich City FC,33,33,READY,YES
 English Championship,2027-01-16T15:00:00Z,Preston North End,Wrexham,Preston North End FC,Wrexham AFC,32,33,READY,YES
 English Championship,2027-01-16T15:00:00Z,Sheffield United,Bristol City,Sheffield United FC,Bristol City FC,33,32,READY,YES
-English Championship,2027-01-17T12:00:00Z,Charlton Athletic,Watford,Charlton Athletic FC,Watford FC,33,32,READY,YES
+English Championship,2027-01-17T12:00:00Z,Charlton Athletic,Watford,Charlton Athletic FC,Watford FC,33,33,READY,YES
 English Championship,2027-01-22T20:00:00Z,Preston North End,Stoke City,Preston North End FC,Stoke City FC,32,32,READY,YES
-English Championship,2027-01-23T12:30:00Z,Birmingham City,Lincoln City,Birmingham City FC,Lincoln City,32,10,READY,YES
-English Championship,2027-01-23T12:30:00Z,Queens Park Rangers,Southampton,Queens Park Rangers FC,Southampton FC,32,34,READY,YES
-English Championship,2027-01-23T12:30:00Z,West Bromwich Albion,West Ham United,West Bromwich Albion FC,West Ham United,32,10,READY,YES
-English Championship,2027-01-23T15:00:00Z,Blackburn Rovers,Swansea City,Blackburn Rovers FC,Swansea City AFC,32,33,READY,YES
-English Championship,2027-01-23T15:00:00Z,Bristol City,Bolton Wanderers,Bristol City FC,Bolton Wanderers,33,9,READY,YES
-English Championship,2027-01-23T15:00:00Z,Charlton Athletic,Middlesbrough,Charlton Athletic FC,Middlesbrough FC,33,34,READY,YES
+English Championship,2027-01-23T12:30:00Z,Birmingham City,Lincoln City,Birmingham City FC,Lincoln City,33,10,READY,YES
+English Championship,2027-01-23T12:30:00Z,Queens Park Rangers,Southampton,Queens Park Rangers FC,Southampton FC,33,34,READY,YES
+English Championship,2027-01-23T12:30:00Z,West Bromwich Albion,West Ham United,West Bromwich Albion FC,West Ham United,33,10,READY,YES
+English Championship,2027-01-23T15:00:00Z,Blackburn Rovers,Swansea City,Blackburn Rovers FC,Swansea City AFC,33,33,READY,YES
+English Championship,2027-01-23T15:00:00Z,Bristol City,Bolton Wanderers,Bristol City FC,Bolton Wanderers,33,10,READY,YES
+English Championship,2027-01-23T15:00:00Z,Charlton Athletic,Middlesbrough,Charlton Athletic FC,Middlesbrough FC,33,35,READY,YES
 English Championship,2027-01-23T15:00:00Z,Derby County,Millwall,Derby County FC,Millwall FC,32,34,READY,YES
 English Championship,2027-01-23T15:00:00Z,Portsmouth,Burnley,Portsmouth FC,Burnley,33,9,READY,YES
-English Championship,2027-01-23T15:00:00Z,Watford,Norwich City,Watford FC,Norwich City FC,33,32,READY,YES
-English Championship,2027-01-23T15:00:00Z,Wrexham,Sheffield United,Wrexham AFC,Sheffield United FC,32,32,READY,YES
-English Championship,2027-01-24T12:00:00Z,Cardiff City,Wolverhampton Wanderers,Cardiff City,Wolverhampton Wanderers,10,9,READY,YES
-English Championship,2027-01-26T19:45:00Z,Bolton Wanderers,Charlton Athletic,Bolton Wanderers,Charlton Athletic FC,10,32,READY,YES
+English Championship,2027-01-23T15:00:00Z,Watford,Norwich City,Watford FC,Norwich City FC,33,33,READY,YES
+English Championship,2027-01-23T15:00:00Z,Wrexham,Sheffield United,Wrexham AFC,Sheffield United FC,33,33,READY,YES
+English Championship,2027-01-24T12:00:00Z,Cardiff City,Wolverhampton Wanderers,Cardiff City,Wolverhampton Wanderers,10,10,READY,YES
+English Championship,2027-01-26T19:45:00Z,Bolton Wanderers,Charlton Athletic,Bolton Wanderers,Charlton Athletic FC,10,33,READY,YES
 English Championship,2027-01-26T19:45:00Z,Burnley,Queens Park Rangers,Burnley,Queens Park Rangers FC,10,33,READY,YES
-English Championship,2027-01-26T19:45:00Z,Lincoln City,Watford,Lincoln City,Watford FC,9,32,READY,YES
-English Championship,2027-01-26T19:45:00Z,Millwall,Birmingham City,Millwall FC,Birmingham City FC,33,33,READY,YES
+English Championship,2027-01-26T19:45:00Z,Lincoln City,Watford,Lincoln City,Watford FC,9,33,READY,YES
+English Championship,2027-01-26T19:45:00Z,Millwall,Birmingham City,Millwall FC,Birmingham City FC,34,33,READY,YES
 English Championship,2027-01-26T19:45:00Z,Sheffield United,Preston North End,Sheffield United FC,Preston North End FC,33,33,READY,YES
 English Championship,2027-01-26T19:45:00Z,Southampton,West Bromwich Albion,Southampton FC,West Bromwich Albion FC,33,33,READY,YES
 English Championship,2027-01-26T19:45:00Z,Stoke City,Blackburn Rovers,Stoke City FC,Blackburn Rovers FC,33,33,READY,YES
 English Championship,2027-01-26T20:00:00Z,Norwich City,Derby County,Norwich City FC,Derby County FC,33,33,READY,YES
 English Championship,2027-01-27T19:45:00Z,Middlesbrough,Wrexham,Middlesbrough FC,Wrexham AFC,34,33,READY,YES
-English Championship,2027-01-27T19:45:00Z,West Ham United,Cardiff City,West Ham United,Cardiff City,9,9,READY,YES
+English Championship,2027-01-27T19:45:00Z,West Ham United,Cardiff City,West Ham United,Cardiff City,10,10,READY,YES
 English Championship,2027-01-27T19:45:00Z,Wolverhampton Wanderers,Bristol City,Wolverhampton Wanderers,Bristol City FC,10,32,READY,YES
-English Championship,2027-01-27T20:00:00Z,Swansea City,Portsmouth,Swansea City AFC,Portsmouth FC,32,32,READY,YES
+English Championship,2027-01-27T20:00:00Z,Swansea City,Portsmouth,Swansea City AFC,Portsmouth FC,33,32,READY,YES
 English Championship,2027-01-29T20:00:00Z,Lincoln City,Queens Park Rangers,Lincoln City,Queens Park Rangers FC,9,33,READY,YES
 English Championship,2027-01-30T12:30:00Z,Bolton Wanderers,Derby County,Bolton Wanderers,Derby County FC,10,33,READY,YES
-English Championship,2027-01-30T12:30:00Z,Swansea City,Birmingham City,Swansea City AFC,Birmingham City FC,32,33,READY,YES
+English Championship,2027-01-30T12:30:00Z,Swansea City,Birmingham City,Swansea City AFC,Birmingham City FC,33,33,READY,YES
 English Championship,2027-01-30T12:30:00Z,Wolverhampton Wanderers,Wrexham,Wolverhampton Wanderers,Wrexham AFC,10,33,READY,YES
-English Championship,2027-01-30T15:00:00Z,Burnley,Cardiff City,Burnley,Cardiff City,10,9,READY,YES
-English Championship,2027-01-30T15:00:00Z,Middlesbrough,Watford,Middlesbrough FC,Watford FC,34,32,READY,YES
-English Championship,2027-01-30T15:00:00Z,Millwall,West Bromwich Albion,Millwall FC,West Bromwich Albion FC,33,33,READY,YES
-English Championship,2027-01-30T15:00:00Z,Sheffield United,Charlton Athletic,Sheffield United FC,Charlton Athletic FC,33,32,READY,YES
+English Championship,2027-01-30T15:00:00Z,Burnley,Cardiff City,Burnley,Cardiff City,10,10,READY,YES
+English Championship,2027-01-30T15:00:00Z,Middlesbrough,Watford,Middlesbrough FC,Watford FC,34,33,READY,YES
+English Championship,2027-01-30T15:00:00Z,Millwall,West Bromwich Albion,Millwall FC,West Bromwich Albion FC,34,33,READY,YES
+English Championship,2027-01-30T15:00:00Z,Sheffield United,Charlton Athletic,Sheffield United FC,Charlton Athletic FC,33,33,READY,YES
 English Championship,2027-01-30T15:00:00Z,Southampton,Preston North End,Southampton FC,Preston North End FC,33,33,READY,YES
 English Championship,2027-01-30T15:00:00Z,Stoke City,Portsmouth,Stoke City FC,Portsmouth FC,33,32,READY,YES
-English Championship,2027-01-30T15:00:00Z,West Ham United,Blackburn Rovers,West Ham United,Blackburn Rovers FC,9,33,READY,YES
+English Championship,2027-01-30T15:00:00Z,West Ham United,Blackburn Rovers,West Ham United,Blackburn Rovers FC,10,33,READY,YES
 English Championship,2027-01-31T12:00:00Z,Norwich City,Bristol City,Norwich City FC,Bristol City FC,33,32,READY,YES
-English Championship,2027-02-05T20:00:00Z,Bristol City,Middlesbrough,Bristol City FC,Middlesbrough FC,33,34,READY,YES
-English Championship,2027-02-06T12:30:00Z,Charlton Athletic,Wolverhampton Wanderers,Charlton Athletic FC,Wolverhampton Wanderers,33,9,READY,YES
-English Championship,2027-02-06T12:30:00Z,Watford,Sheffield United,Watford FC,Sheffield United FC,33,32,READY,YES
-English Championship,2027-02-06T12:30:00Z,Wrexham,Lincoln City,Wrexham AFC,Lincoln City,32,10,READY,YES
-English Championship,2027-02-06T15:00:00Z,Birmingham City,Stoke City,Birmingham City FC,Stoke City FC,32,32,READY,YES
-English Championship,2027-02-06T15:00:00Z,Cardiff City,Norwich City,Cardiff City,Norwich City FC,10,32,READY,YES
+English Championship,2027-02-05T20:00:00Z,Bristol City,Middlesbrough,Bristol City FC,Middlesbrough FC,33,35,READY,YES
+English Championship,2027-02-06T12:30:00Z,Charlton Athletic,Wolverhampton Wanderers,Charlton Athletic FC,Wolverhampton Wanderers,33,10,READY,YES
+English Championship,2027-02-06T12:30:00Z,Watford,Sheffield United,Watford FC,Sheffield United FC,33,33,READY,YES
+English Championship,2027-02-06T12:30:00Z,Wrexham,Lincoln City,Wrexham AFC,Lincoln City,33,10,READY,YES
+English Championship,2027-02-06T15:00:00Z,Birmingham City,Stoke City,Birmingham City FC,Stoke City FC,33,32,READY,YES
+English Championship,2027-02-06T15:00:00Z,Cardiff City,Norwich City,Cardiff City,Norwich City FC,10,33,READY,YES
 English Championship,2027-02-06T15:00:00Z,Derby County,Southampton,Derby County FC,Southampton FC,32,34,READY,YES
-English Championship,2027-02-06T15:00:00Z,Portsmouth,Bolton Wanderers,Portsmouth FC,Bolton Wanderers,33,9,READY,YES
+English Championship,2027-02-06T15:00:00Z,Portsmouth,Bolton Wanderers,Portsmouth FC,Bolton Wanderers,33,10,READY,YES
 English Championship,2027-02-06T15:00:00Z,Preston North End,West Ham United,Preston North End FC,West Ham United,32,10,READY,YES
-English Championship,2027-02-06T15:00:00Z,Queens Park Rangers,Millwall,Queens Park Rangers FC,Millwall FC,32,34,READY,YES
-English Championship,2027-02-06T15:00:00Z,West Bromwich Albion,Swansea City,West Bromwich Albion FC,Swansea City AFC,32,33,READY,YES
-English Championship,2027-02-07T12:00:00Z,Blackburn Rovers,Burnley,Blackburn Rovers FC,Burnley,32,9,READY,YES
-English Championship,2027-02-12T20:00:00Z,Birmingham City,Derby County,Birmingham City FC,Derby County FC,32,33,READY,YES
+English Championship,2027-02-06T15:00:00Z,Queens Park Rangers,Millwall,Queens Park Rangers FC,Millwall FC,33,34,READY,YES
+English Championship,2027-02-06T15:00:00Z,West Bromwich Albion,Swansea City,West Bromwich Albion FC,Swansea City AFC,33,33,READY,YES
+English Championship,2027-02-07T12:00:00Z,Blackburn Rovers,Burnley,Blackburn Rovers FC,Burnley,33,9,READY,YES
+English Championship,2027-02-12T20:00:00Z,Birmingham City,Derby County,Birmingham City FC,Derby County FC,33,33,READY,YES
 English Championship,2027-02-13T12:30:00Z,Bristol City,Southampton,Bristol City FC,Southampton FC,33,34,READY,YES
-English Championship,2027-02-13T12:30:00Z,Millwall,Blackburn Rovers,Millwall FC,Blackburn Rovers FC,33,33,READY,YES
-English Championship,2027-02-13T12:30:00Z,Portsmouth,Charlton Athletic,Portsmouth FC,Charlton Athletic FC,33,32,READY,YES
+English Championship,2027-02-13T12:30:00Z,Millwall,Blackburn Rovers,Millwall FC,Blackburn Rovers FC,34,33,READY,YES
+English Championship,2027-02-13T12:30:00Z,Portsmouth,Charlton Athletic,Portsmouth FC,Charlton Athletic FC,33,33,READY,YES
 English Championship,2027-02-13T15:00:00Z,Burnley,Swansea City,Burnley,Swansea City AFC,10,33,READY,YES
-English Championship,2027-02-13T15:00:00Z,Norwich City,Middlesbrough,Norwich City FC,Middlesbrough FC,33,34,READY,YES
-English Championship,2027-02-13T15:00:00Z,Queens Park Rangers,West Bromwich Albion,Queens Park Rangers FC,West Bromwich Albion FC,32,33,READY,YES
-English Championship,2027-02-13T15:00:00Z,Stoke City,Watford,Stoke City FC,Watford FC,33,32,READY,YES
-English Championship,2027-02-13T15:00:00Z,Wolverhampton Wanderers,Sheffield United,Wolverhampton Wanderers,Sheffield United FC,10,32,READY,YES
-English Championship,2027-02-13T15:00:00Z,Wrexham,West Ham United,Wrexham AFC,West Ham United,32,10,READY,YES
+English Championship,2027-02-13T15:00:00Z,Norwich City,Middlesbrough,Norwich City FC,Middlesbrough FC,33,35,READY,YES
+English Championship,2027-02-13T15:00:00Z,Queens Park Rangers,West Bromwich Albion,Queens Park Rangers FC,West Bromwich Albion FC,33,33,READY,YES
+English Championship,2027-02-13T15:00:00Z,Stoke City,Watford,Stoke City FC,Watford FC,33,33,READY,YES
+English Championship,2027-02-13T15:00:00Z,Wolverhampton Wanderers,Sheffield United,Wolverhampton Wanderers,Sheffield United FC,10,33,READY,YES
+English Championship,2027-02-13T15:00:00Z,Wrexham,West Ham United,Wrexham AFC,West Ham United,33,10,READY,YES
 English Championship,2027-02-13T17:30:00Z,Lincoln City,Preston North End,Lincoln City,Preston North End FC,9,33,READY,YES
-English Championship,2027-02-14T12:00:00Z,Cardiff City,Bolton Wanderers,Cardiff City,Bolton Wanderers,10,9,READY,YES
+English Championship,2027-02-14T12:00:00Z,Cardiff City,Bolton Wanderers,Cardiff City,Bolton Wanderers,10,10,READY,YES
 English Championship,2027-02-16T19:45:00Z,Charlton Athletic,Burnley,Charlton Athletic FC,Burnley,33,9,READY,YES
 English Championship,2027-02-16T19:45:00Z,Derby County,Queens Park Rangers,Derby County FC,Queens Park Rangers FC,32,33,READY,YES
 English Championship,2027-02-16T19:45:00Z,Middlesbrough,Stoke City,Middlesbrough FC,Stoke City FC,34,32,READY,YES
 English Championship,2027-02-16T19:45:00Z,Preston North End,Birmingham City,Preston North End FC,Birmingham City FC,32,33,READY,YES
 English Championship,2027-02-16T19:45:00Z,Sheffield United,Portsmouth,Sheffield United FC,Portsmouth FC,33,32,READY,YES
-English Championship,2027-02-16T19:45:00Z,West Bromwich Albion,Wrexham,West Bromwich Albion FC,Wrexham AFC,32,33,READY,YES
-English Championship,2027-02-16T19:45:00Z,West Ham United,Lincoln City,West Ham United,Lincoln City,9,10,READY,YES
-English Championship,2027-02-16T20:00:00Z,Blackburn Rovers,Bristol City,Blackburn Rovers FC,Bristol City FC,32,32,READY,YES
-English Championship,2027-02-17T19:45:00Z,Bolton Wanderers,Wolverhampton Wanderers,Bolton Wanderers,Wolverhampton Wanderers,10,9,READY,YES
-English Championship,2027-02-17T19:45:00Z,Southampton,Norwich City,Southampton FC,Norwich City FC,33,32,READY,YES
-English Championship,2027-02-17T19:45:00Z,Swansea City,Millwall,Swansea City AFC,Millwall FC,32,34,READY,YES
-English Championship,2027-02-17T20:00:00Z,Watford,Cardiff City,Watford FC,Cardiff City,33,9,READY,YES
+English Championship,2027-02-16T19:45:00Z,West Bromwich Albion,Wrexham,West Bromwich Albion FC,Wrexham AFC,33,33,READY,YES
+English Championship,2027-02-16T19:45:00Z,West Ham United,Lincoln City,West Ham United,Lincoln City,10,10,READY,YES
+English Championship,2027-02-16T20:00:00Z,Blackburn Rovers,Bristol City,Blackburn Rovers FC,Bristol City FC,33,32,READY,YES
+English Championship,2027-02-17T19:45:00Z,Bolton Wanderers,Wolverhampton Wanderers,Bolton Wanderers,Wolverhampton Wanderers,10,10,READY,YES
+English Championship,2027-02-17T19:45:00Z,Southampton,Norwich City,Southampton FC,Norwich City FC,33,33,READY,YES
+English Championship,2027-02-17T19:45:00Z,Swansea City,Millwall,Swansea City AFC,Millwall FC,33,34,READY,YES
+English Championship,2027-02-17T20:00:00Z,Watford,Cardiff City,Watford FC,Cardiff City,33,10,READY,YES
 English Championship,2027-02-19T20:00:00Z,Middlesbrough,Birmingham City,Middlesbrough FC,Birmingham City FC,34,33,READY,YES
 English Championship,2027-02-20T12:30:00Z,Sheffield United,Stoke City,Sheffield United FC,Stoke City FC,33,32,READY,YES
 English Championship,2027-02-20T12:30:00Z,Watford,Bristol City,Watford FC,Bristol City FC,33,32,READY,YES
-English Championship,2027-02-20T12:30:00Z,West Bromwich Albion,Wolverhampton Wanderers,West Bromwich Albion FC,Wolverhampton Wanderers,32,9,READY,YES
-English Championship,2027-02-20T15:00:00Z,Blackburn Rovers,Portsmouth,Blackburn Rovers FC,Portsmouth FC,32,32,READY,YES
-English Championship,2027-02-20T15:00:00Z,Bolton Wanderers,Norwich City,Bolton Wanderers,Norwich City FC,10,32,READY,YES
-English Championship,2027-02-20T15:00:00Z,Charlton Athletic,Cardiff City,Charlton Athletic FC,Cardiff City,33,9,READY,YES
+English Championship,2027-02-20T12:30:00Z,West Bromwich Albion,Wolverhampton Wanderers,West Bromwich Albion FC,Wolverhampton Wanderers,33,10,READY,YES
+English Championship,2027-02-20T15:00:00Z,Blackburn Rovers,Portsmouth,Blackburn Rovers FC,Portsmouth FC,33,32,READY,YES
+English Championship,2027-02-20T15:00:00Z,Bolton Wanderers,Norwich City,Bolton Wanderers,Norwich City FC,10,33,READY,YES
+English Championship,2027-02-20T15:00:00Z,Charlton Athletic,Cardiff City,Charlton Athletic FC,Cardiff City,33,10,READY,YES
 English Championship,2027-02-20T15:00:00Z,Derby County,Burnley,Derby County FC,Burnley,32,9,READY,YES
 English Championship,2027-02-20T15:00:00Z,Preston North End,Queens Park Rangers,Preston North End FC,Queens Park Rangers FC,32,33,READY,YES
 English Championship,2027-02-20T15:00:00Z,Southampton,Wrexham,Southampton FC,Wrexham AFC,33,33,READY,YES
-English Championship,2027-02-20T15:00:00Z,Swansea City,Lincoln City,Swansea City AFC,Lincoln City,32,10,READY,YES
-English Championship,2027-02-21T12:00:00Z,West Ham United,Millwall,West Ham United,Millwall FC,9,34,READY,YES
-English Championship,2027-02-26T20:00:00Z,Birmingham City,West Bromwich Albion,Birmingham City FC,West Bromwich Albion FC,32,33,READY,YES
-English Championship,2027-02-27T12:30:00Z,Bristol City,Charlton Athletic,Bristol City FC,Charlton Athletic FC,33,32,READY,YES
+English Championship,2027-02-20T15:00:00Z,Swansea City,Lincoln City,Swansea City AFC,Lincoln City,33,10,READY,YES
+English Championship,2027-02-21T12:00:00Z,West Ham United,Millwall,West Ham United,Millwall FC,10,34,READY,YES
+English Championship,2027-02-26T20:00:00Z,Birmingham City,West Bromwich Albion,Birmingham City FC,West Bromwich Albion FC,33,33,READY,YES
+English Championship,2027-02-27T12:30:00Z,Bristol City,Charlton Athletic,Bristol City FC,Charlton Athletic FC,33,33,READY,YES
 English Championship,2027-02-27T12:30:00Z,Norwich City,Swansea City,Norwich City FC,Swansea City AFC,33,33,READY,YES
-English Championship,2027-02-27T12:30:00Z,Queens Park Rangers,West Ham United,Queens Park Rangers FC,West Ham United,32,10,READY,YES
-English Championship,2027-02-27T15:00:00Z,Burnley,Watford,Burnley,Watford FC,10,32,READY,YES
+English Championship,2027-02-27T12:30:00Z,Queens Park Rangers,West Ham United,Queens Park Rangers FC,West Ham United,33,10,READY,YES
+English Championship,2027-02-27T15:00:00Z,Burnley,Watford,Burnley,Watford FC,10,33,READY,YES
 English Championship,2027-02-27T15:00:00Z,Cardiff City,Blackburn Rovers,Cardiff City,Blackburn Rovers FC,10,33,READY,YES
-English Championship,2027-02-27T15:00:00Z,Lincoln City,Sheffield United,Lincoln City,Sheffield United FC,9,32,READY,YES
-English Championship,2027-02-27T15:00:00Z,Millwall,Preston North End,Millwall FC,Preston North End FC,33,33,READY,YES
-English Championship,2027-02-27T15:00:00Z,Stoke City,Bolton Wanderers,Stoke City FC,Bolton Wanderers,33,9,READY,YES
-English Championship,2027-02-27T15:00:00Z,Wolverhampton Wanderers,Middlesbrough,Wolverhampton Wanderers,Middlesbrough FC,10,34,READY,YES
-English Championship,2027-02-27T15:00:00Z,Wrexham,Derby County,Wrexham AFC,Derby County FC,32,33,READY,YES
+English Championship,2027-02-27T15:00:00Z,Lincoln City,Sheffield United,Lincoln City,Sheffield United FC,9,33,READY,YES
+English Championship,2027-02-27T15:00:00Z,Millwall,Preston North End,Millwall FC,Preston North End FC,34,33,READY,YES
+English Championship,2027-02-27T15:00:00Z,Stoke City,Bolton Wanderers,Stoke City FC,Bolton Wanderers,33,10,READY,YES
+English Championship,2027-02-27T15:00:00Z,Wolverhampton Wanderers,Middlesbrough,Wolverhampton Wanderers,Middlesbrough FC,10,35,READY,YES
+English Championship,2027-02-27T15:00:00Z,Wrexham,Derby County,Wrexham AFC,Derby County FC,33,33,READY,YES
 English Championship,2027-02-28T12:00:00Z,Portsmouth,Southampton,Portsmouth FC,Southampton FC,33,34,READY,YES
 English Championship,2027-03-02T19:45:00Z,Bolton Wanderers,Queens Park Rangers,Bolton Wanderers,Queens Park Rangers FC,10,33,READY,YES
 English Championship,2027-03-02T19:45:00Z,Burnley,West Bromwich Albion,Burnley,West Bromwich Albion FC,10,33,READY,YES
@@ -1640,18 +1635,18 @@ English Championship,2027-03-03T19:45:00Z,Sheffield United,Swansea City,Sheffiel
 English Championship,2027-03-03T19:45:00Z,Stoke City,Southampton,Stoke City FC,Southampton FC,33,34,READY,YES
 English Championship,2027-03-03T19:45:00Z,Wolverhampton Wanderers,Preston North End,Wolverhampton Wanderers,Preston North End FC,10,33,READY,YES
 English Championship,2027-03-03T20:00:00Z,Portsmouth,Lincoln City,Portsmouth FC,Lincoln City,33,10,READY,YES
-English Championship,2027-03-06T15:00:00Z,Birmingham City,Sheffield United,Birmingham City FC,Sheffield United FC,32,32,READY,YES
-English Championship,2027-03-06T15:00:00Z,Blackburn Rovers,Wolverhampton Wanderers,Blackburn Rovers FC,Wolverhampton Wanderers,32,9,READY,YES
-English Championship,2027-03-06T15:00:00Z,Derby County,Charlton Athletic,Derby County FC,Charlton Athletic FC,32,32,READY,YES
-English Championship,2027-03-06T15:00:00Z,Lincoln City,Middlesbrough,Lincoln City,Middlesbrough FC,9,34,READY,YES
-English Championship,2027-03-06T15:00:00Z,Millwall,Bristol City,Millwall FC,Bristol City FC,33,32,READY,YES
-English Championship,2027-03-06T15:00:00Z,Preston North End,Bolton Wanderers,Preston North End FC,Bolton Wanderers,32,9,READY,YES
-English Championship,2027-03-06T15:00:00Z,Queens Park Rangers,Portsmouth,Queens Park Rangers FC,Portsmouth FC,32,32,READY,YES
-English Championship,2027-03-06T15:00:00Z,Southampton,Watford,Southampton FC,Watford FC,33,32,READY,YES
-English Championship,2027-03-06T15:00:00Z,Swansea City,Stoke City,Swansea City AFC,Stoke City FC,32,32,READY,YES
-English Championship,2027-03-06T15:00:00Z,West Bromwich Albion,Norwich City,West Bromwich Albion FC,Norwich City FC,32,32,READY,YES
-English Championship,2027-03-06T15:00:00Z,West Ham United,Burnley,West Ham United,Burnley,9,9,READY,YES
-English Championship,2027-03-06T15:00:00Z,Wrexham,Cardiff City,Wrexham AFC,Cardiff City,32,9,READY,YES
+English Championship,2027-03-06T15:00:00Z,Birmingham City,Sheffield United,Birmingham City FC,Sheffield United FC,33,33,READY,YES
+English Championship,2027-03-06T15:00:00Z,Blackburn Rovers,Wolverhampton Wanderers,Blackburn Rovers FC,Wolverhampton Wanderers,33,10,READY,YES
+English Championship,2027-03-06T15:00:00Z,Derby County,Charlton Athletic,Derby County FC,Charlton Athletic FC,32,33,READY,YES
+English Championship,2027-03-06T15:00:00Z,Lincoln City,Middlesbrough,Lincoln City,Middlesbrough FC,9,35,READY,YES
+English Championship,2027-03-06T15:00:00Z,Millwall,Bristol City,Millwall FC,Bristol City FC,34,32,READY,YES
+English Championship,2027-03-06T15:00:00Z,Preston North End,Bolton Wanderers,Preston North End FC,Bolton Wanderers,32,10,READY,YES
+English Championship,2027-03-06T15:00:00Z,Queens Park Rangers,Portsmouth,Queens Park Rangers FC,Portsmouth FC,33,32,READY,YES
+English Championship,2027-03-06T15:00:00Z,Southampton,Watford,Southampton FC,Watford FC,33,33,READY,YES
+English Championship,2027-03-06T15:00:00Z,Swansea City,Stoke City,Swansea City AFC,Stoke City FC,33,32,READY,YES
+English Championship,2027-03-06T15:00:00Z,West Bromwich Albion,Norwich City,West Bromwich Albion FC,Norwich City FC,33,33,READY,YES
+English Championship,2027-03-06T15:00:00Z,West Ham United,Burnley,West Ham United,Burnley,10,9,READY,YES
+English Championship,2027-03-06T15:00:00Z,Wrexham,Cardiff City,Wrexham AFC,Cardiff City,33,10,READY,YES
 English Championship,2027-03-13T15:00:00Z,Bolton Wanderers,Birmingham City,Bolton Wanderers,Birmingham City FC,10,33,READY,YES
 English Championship,2027-03-13T15:00:00Z,Bristol City,West Bromwich Albion,Bristol City FC,West Bromwich Albion FC,33,33,READY,YES
 English Championship,2027-03-13T15:00:00Z,Burnley,Millwall,Burnley,Millwall FC,10,34,READY,YES
@@ -1664,87 +1659,87 @@ English Championship,2027-03-13T15:00:00Z,Sheffield United,Queens Park Rangers,S
 English Championship,2027-03-13T15:00:00Z,Stoke City,West Ham United,Stoke City FC,West Ham United,33,10,READY,YES
 English Championship,2027-03-13T15:00:00Z,Watford,Derby County,Watford FC,Derby County FC,33,33,READY,YES
 English Championship,2027-03-13T15:00:00Z,Wolverhampton Wanderers,Lincoln City,Wolverhampton Wanderers,Lincoln City,10,10,READY,YES
-English Championship,2027-03-16T19:45:00Z,Derby County,Middlesbrough,Derby County FC,Middlesbrough FC,32,34,READY,YES
-English Championship,2027-03-16T19:45:00Z,Lincoln City,Cardiff City,Lincoln City,Cardiff City,9,9,READY,YES
+English Championship,2027-03-16T19:45:00Z,Derby County,Middlesbrough,Derby County FC,Middlesbrough FC,32,35,READY,YES
+English Championship,2027-03-16T19:45:00Z,Lincoln City,Cardiff City,Lincoln City,Cardiff City,9,10,READY,YES
 English Championship,2027-03-16T19:45:00Z,Preston North End,Burnley,Preston North End FC,Burnley,32,9,READY,YES
-English Championship,2027-03-16T19:45:00Z,Queens Park Rangers,Stoke City,Queens Park Rangers FC,Stoke City FC,32,32,READY,YES
-English Championship,2027-03-16T19:45:00Z,Southampton,Wolverhampton Wanderers,Southampton FC,Wolverhampton Wanderers,33,9,READY,YES
-English Championship,2027-03-16T19:45:00Z,Swansea City,Bristol City,Swansea City AFC,Bristol City FC,32,32,READY,YES
-English Championship,2027-03-16T19:45:00Z,West Bromwich Albion,Portsmouth,West Bromwich Albion FC,Portsmouth FC,32,32,READY,YES
-English Championship,2027-03-16T19:45:00Z,Wrexham,Norwich City,Wrexham AFC,Norwich City FC,32,32,READY,YES
-English Championship,2027-03-17T19:45:00Z,Blackburn Rovers,Bolton Wanderers,Blackburn Rovers FC,Bolton Wanderers,32,9,READY,YES
-English Championship,2027-03-17T19:45:00Z,Millwall,Watford,Millwall FC,Watford FC,33,32,READY,YES
-English Championship,2027-03-17T19:45:00Z,West Ham United,Sheffield United,West Ham United,Sheffield United FC,9,32,READY,YES
-English Championship,2027-03-17T20:00:00Z,Birmingham City,Charlton Athletic,Birmingham City FC,Charlton Athletic FC,32,32,READY,YES
-English Championship,2027-03-20T15:00:00Z,Birmingham City,Blackburn Rovers,Birmingham City FC,Blackburn Rovers FC,32,33,READY,YES
+English Championship,2027-03-16T19:45:00Z,Queens Park Rangers,Stoke City,Queens Park Rangers FC,Stoke City FC,33,32,READY,YES
+English Championship,2027-03-16T19:45:00Z,Southampton,Wolverhampton Wanderers,Southampton FC,Wolverhampton Wanderers,33,10,READY,YES
+English Championship,2027-03-16T19:45:00Z,Swansea City,Bristol City,Swansea City AFC,Bristol City FC,33,32,READY,YES
+English Championship,2027-03-16T19:45:00Z,West Bromwich Albion,Portsmouth,West Bromwich Albion FC,Portsmouth FC,33,32,READY,YES
+English Championship,2027-03-16T19:45:00Z,Wrexham,Norwich City,Wrexham AFC,Norwich City FC,33,33,READY,YES
+English Championship,2027-03-17T19:45:00Z,Blackburn Rovers,Bolton Wanderers,Blackburn Rovers FC,Bolton Wanderers,33,10,READY,YES
+English Championship,2027-03-17T19:45:00Z,Millwall,Watford,Millwall FC,Watford FC,34,33,READY,YES
+English Championship,2027-03-17T19:45:00Z,West Ham United,Sheffield United,West Ham United,Sheffield United FC,10,33,READY,YES
+English Championship,2027-03-17T20:00:00Z,Birmingham City,Charlton Athletic,Birmingham City FC,Charlton Athletic FC,33,33,READY,YES
+English Championship,2027-03-20T15:00:00Z,Birmingham City,Blackburn Rovers,Birmingham City FC,Blackburn Rovers FC,33,33,READY,YES
 English Championship,2027-03-20T15:00:00Z,Bristol City,Queens Park Rangers,Bristol City FC,Queens Park Rangers FC,33,33,READY,YES
-English Championship,2027-03-20T15:00:00Z,Burnley,Bolton Wanderers,Burnley,Bolton Wanderers,10,9,READY,YES
+English Championship,2027-03-20T15:00:00Z,Burnley,Bolton Wanderers,Burnley,Bolton Wanderers,10,10,READY,YES
 English Championship,2027-03-20T15:00:00Z,Derby County,Preston North End,Derby County FC,Preston North End FC,32,33,READY,YES
-English Championship,2027-03-20T15:00:00Z,Middlesbrough,Sheffield United,Middlesbrough FC,Sheffield United FC,34,32,READY,YES
-English Championship,2027-03-20T15:00:00Z,Millwall,Cardiff City,Millwall FC,Cardiff City,33,9,READY,YES
+English Championship,2027-03-20T15:00:00Z,Middlesbrough,Sheffield United,Middlesbrough FC,Sheffield United FC,34,33,READY,YES
+English Championship,2027-03-20T15:00:00Z,Millwall,Cardiff City,Millwall FC,Cardiff City,34,10,READY,YES
 English Championship,2027-03-20T15:00:00Z,Norwich City,West Ham United,Norwich City FC,West Ham United,33,10,READY,YES
-English Championship,2027-03-20T15:00:00Z,Southampton,Charlton Athletic,Southampton FC,Charlton Athletic FC,33,32,READY,YES
-English Championship,2027-03-20T15:00:00Z,Swansea City,Wolverhampton Wanderers,Swansea City AFC,Wolverhampton Wanderers,32,9,READY,YES
+English Championship,2027-03-20T15:00:00Z,Southampton,Charlton Athletic,Southampton FC,Charlton Athletic FC,33,33,READY,YES
+English Championship,2027-03-20T15:00:00Z,Swansea City,Wolverhampton Wanderers,Swansea City AFC,Wolverhampton Wanderers,33,10,READY,YES
 English Championship,2027-03-20T15:00:00Z,Watford,Portsmouth,Watford FC,Portsmouth FC,33,32,READY,YES
-English Championship,2027-03-20T15:00:00Z,West Bromwich Albion,Lincoln City,West Bromwich Albion FC,Lincoln City,32,10,READY,YES
-English Championship,2027-03-20T15:00:00Z,Wrexham,Stoke City,Wrexham AFC,Stoke City FC,32,32,READY,YES
+English Championship,2027-03-20T15:00:00Z,West Bromwich Albion,Lincoln City,West Bromwich Albion FC,Lincoln City,33,10,READY,YES
+English Championship,2027-03-20T15:00:00Z,Wrexham,Stoke City,Wrexham AFC,Stoke City FC,33,32,READY,YES
 English Championship,2027-04-03T11:30:00Z,Charlton Athletic,Millwall,Charlton Athletic FC,Millwall FC,33,34,READY,YES
-English Championship,2027-04-03T14:00:00Z,Blackburn Rovers,Southampton,Blackburn Rovers FC,Southampton FC,32,34,READY,YES
-English Championship,2027-04-03T14:00:00Z,Bolton Wanderers,Watford,Bolton Wanderers,Watford FC,10,32,READY,YES
+English Championship,2027-04-03T14:00:00Z,Blackburn Rovers,Southampton,Blackburn Rovers FC,Southampton FC,33,34,READY,YES
+English Championship,2027-04-03T14:00:00Z,Bolton Wanderers,Watford,Bolton Wanderers,Watford FC,10,33,READY,YES
 English Championship,2027-04-03T14:00:00Z,Cardiff City,Bristol City,Cardiff City,Bristol City FC,10,32,READY,YES
 English Championship,2027-04-03T14:00:00Z,Lincoln City,Derby County,Lincoln City,Derby County FC,9,33,READY,YES
-English Championship,2027-04-03T14:00:00Z,Portsmouth,Middlesbrough,Portsmouth FC,Middlesbrough FC,33,34,READY,YES
+English Championship,2027-04-03T14:00:00Z,Portsmouth,Middlesbrough,Portsmouth FC,Middlesbrough FC,33,35,READY,YES
 English Championship,2027-04-03T14:00:00Z,Preston North End,Swansea City,Preston North End FC,Swansea City AFC,32,33,READY,YES
-English Championship,2027-04-03T14:00:00Z,Queens Park Rangers,Wrexham,Queens Park Rangers FC,Wrexham AFC,32,33,READY,YES
+English Championship,2027-04-03T14:00:00Z,Queens Park Rangers,Wrexham,Queens Park Rangers FC,Wrexham AFC,33,33,READY,YES
 English Championship,2027-04-03T14:00:00Z,Sheffield United,West Bromwich Albion,Sheffield United FC,West Bromwich Albion FC,33,33,READY,YES
 English Championship,2027-04-03T14:00:00Z,Stoke City,Burnley,Stoke City FC,Burnley,33,9,READY,YES
-English Championship,2027-04-03T14:00:00Z,West Ham United,Birmingham City,West Ham United,Birmingham City FC,9,33,READY,YES
-English Championship,2027-04-03T14:00:00Z,Wolverhampton Wanderers,Norwich City,Wolverhampton Wanderers,Norwich City FC,10,32,READY,YES
+English Championship,2027-04-03T14:00:00Z,West Ham United,Birmingham City,West Ham United,Birmingham City FC,10,33,READY,YES
+English Championship,2027-04-03T14:00:00Z,Wolverhampton Wanderers,Norwich City,Wolverhampton Wanderers,Norwich City FC,10,33,READY,YES
 English Championship,2027-04-06T18:45:00Z,Burnley,Wrexham,Burnley,Wrexham AFC,10,33,READY,YES
 English Championship,2027-04-06T18:45:00Z,Lincoln City,Bristol City,Lincoln City,Bristol City FC,9,32,READY,YES
-English Championship,2027-04-06T18:45:00Z,Millwall,Middlesbrough,Millwall FC,Middlesbrough FC,33,34,READY,YES
-English Championship,2027-04-06T18:45:00Z,Portsmouth,Wolverhampton Wanderers,Portsmouth FC,Wolverhampton Wanderers,33,9,READY,YES
-English Championship,2027-04-06T18:45:00Z,Queens Park Rangers,Charlton Athletic,Queens Park Rangers FC,Charlton Athletic FC,32,32,READY,YES
-English Championship,2027-04-06T18:45:00Z,Stoke City,Cardiff City,Stoke City FC,Cardiff City,33,9,READY,YES
-English Championship,2027-04-06T18:45:00Z,Swansea City,Southampton,Swansea City AFC,Southampton FC,32,34,READY,YES
-English Championship,2027-04-06T18:45:00Z,West Ham United,Bolton Wanderers,West Ham United,Bolton Wanderers,9,9,READY,YES
-English Championship,2027-04-07T18:45:00Z,Preston North End,Watford,Preston North End FC,Watford FC,32,32,READY,YES
+English Championship,2027-04-06T18:45:00Z,Millwall,Middlesbrough,Millwall FC,Middlesbrough FC,34,35,READY,YES
+English Championship,2027-04-06T18:45:00Z,Portsmouth,Wolverhampton Wanderers,Portsmouth FC,Wolverhampton Wanderers,33,10,READY,YES
+English Championship,2027-04-06T18:45:00Z,Queens Park Rangers,Charlton Athletic,Queens Park Rangers FC,Charlton Athletic FC,33,33,READY,YES
+English Championship,2027-04-06T18:45:00Z,Stoke City,Cardiff City,Stoke City FC,Cardiff City,33,10,READY,YES
+English Championship,2027-04-06T18:45:00Z,Swansea City,Southampton,Swansea City AFC,Southampton FC,33,34,READY,YES
+English Championship,2027-04-06T18:45:00Z,West Ham United,Bolton Wanderers,West Ham United,Bolton Wanderers,10,10,READY,YES
+English Championship,2027-04-07T18:45:00Z,Preston North End,Watford,Preston North End FC,Watford FC,32,33,READY,YES
 English Championship,2027-04-07T18:45:00Z,Sheffield United,Blackburn Rovers,Sheffield United FC,Blackburn Rovers FC,33,33,READY,YES
-English Championship,2027-04-07T18:45:00Z,West Bromwich Albion,Derby County,West Bromwich Albion FC,Derby County FC,32,33,READY,YES
-English Championship,2027-04-07T19:00:00Z,Birmingham City,Norwich City,Birmingham City FC,Norwich City FC,32,32,READY,YES
-English Championship,2027-04-10T14:00:00Z,Blackburn Rovers,Preston North End,Blackburn Rovers FC,Preston North End FC,32,33,READY,YES
+English Championship,2027-04-07T18:45:00Z,West Bromwich Albion,Derby County,West Bromwich Albion FC,Derby County FC,33,33,READY,YES
+English Championship,2027-04-07T19:00:00Z,Birmingham City,Norwich City,Birmingham City FC,Norwich City FC,33,33,READY,YES
+English Championship,2027-04-10T14:00:00Z,Blackburn Rovers,Preston North End,Blackburn Rovers FC,Preston North End FC,33,33,READY,YES
 English Championship,2027-04-10T14:00:00Z,Bolton Wanderers,Millwall,Bolton Wanderers,Millwall FC,10,34,READY,YES
 English Championship,2027-04-10T14:00:00Z,Bristol City,Burnley,Bristol City FC,Burnley,33,9,READY,YES
 English Championship,2027-04-10T14:00:00Z,Cardiff City,Portsmouth,Cardiff City,Portsmouth FC,10,32,READY,YES
 English Championship,2027-04-10T14:00:00Z,Charlton Athletic,Stoke City,Charlton Athletic FC,Stoke City FC,33,32,READY,YES
 English Championship,2027-04-10T14:00:00Z,Derby County,West Ham United,Derby County FC,West Ham United,32,10,READY,YES
 English Championship,2027-04-10T14:00:00Z,Middlesbrough,Queens Park Rangers,Middlesbrough FC,Queens Park Rangers FC,34,33,READY,YES
-English Championship,2027-04-10T14:00:00Z,Norwich City,Sheffield United,Norwich City FC,Sheffield United FC,33,32,READY,YES
+English Championship,2027-04-10T14:00:00Z,Norwich City,Sheffield United,Norwich City FC,Sheffield United FC,33,33,READY,YES
 English Championship,2027-04-10T14:00:00Z,Southampton,Lincoln City,Southampton FC,Lincoln City,33,10,READY,YES
 English Championship,2027-04-10T14:00:00Z,Watford,West Bromwich Albion,Watford FC,West Bromwich Albion FC,33,33,READY,YES
 English Championship,2027-04-10T14:00:00Z,Wolverhampton Wanderers,Birmingham City,Wolverhampton Wanderers,Birmingham City FC,10,33,READY,YES
-English Championship,2027-04-10T14:00:00Z,Wrexham,Swansea City,Wrexham AFC,Swansea City AFC,32,33,READY,YES
-English Championship,2027-04-17T14:00:00Z,Birmingham City,Wrexham,Birmingham City FC,Wrexham AFC,32,33,READY,YES
-English Championship,2027-04-17T14:00:00Z,Burnley,Norwich City,Burnley,Norwich City FC,10,32,READY,YES
-English Championship,2027-04-17T14:00:00Z,Lincoln City,Bolton Wanderers,Lincoln City,Bolton Wanderers,9,9,READY,YES
-English Championship,2027-04-17T14:00:00Z,Millwall,Southampton,Millwall FC,Southampton FC,33,34,READY,YES
+English Championship,2027-04-10T14:00:00Z,Wrexham,Swansea City,Wrexham AFC,Swansea City AFC,33,33,READY,YES
+English Championship,2027-04-17T14:00:00Z,Birmingham City,Wrexham,Birmingham City FC,Wrexham AFC,33,33,READY,YES
+English Championship,2027-04-17T14:00:00Z,Burnley,Norwich City,Burnley,Norwich City FC,10,33,READY,YES
+English Championship,2027-04-17T14:00:00Z,Lincoln City,Bolton Wanderers,Lincoln City,Bolton Wanderers,9,10,READY,YES
+English Championship,2027-04-17T14:00:00Z,Millwall,Southampton,Millwall FC,Southampton FC,34,34,READY,YES
 English Championship,2027-04-17T14:00:00Z,Portsmouth,Bristol City,Portsmouth FC,Bristol City FC,33,32,READY,YES
-English Championship,2027-04-17T14:00:00Z,Preston North End,Charlton Athletic,Preston North End FC,Charlton Athletic FC,32,32,READY,YES
-English Championship,2027-04-17T14:00:00Z,Queens Park Rangers,Blackburn Rovers,Queens Park Rangers FC,Blackburn Rovers FC,32,33,READY,YES
-English Championship,2027-04-17T14:00:00Z,Sheffield United,Cardiff City,Sheffield United FC,Cardiff City,33,9,READY,YES
-English Championship,2027-04-17T14:00:00Z,Stoke City,Wolverhampton Wanderers,Stoke City FC,Wolverhampton Wanderers,33,9,READY,YES
-English Championship,2027-04-17T14:00:00Z,Swansea City,Derby County,Swansea City AFC,Derby County FC,32,33,READY,YES
-English Championship,2027-04-17T14:00:00Z,West Bromwich Albion,Middlesbrough,West Bromwich Albion FC,Middlesbrough FC,32,34,READY,YES
-English Championship,2027-04-17T14:00:00Z,West Ham United,Watford,West Ham United,Watford FC,9,32,READY,YES
-English Championship,2027-04-20T18:45:00Z,Bolton Wanderers,Sheffield United,Bolton Wanderers,Sheffield United FC,10,32,READY,YES
+English Championship,2027-04-17T14:00:00Z,Preston North End,Charlton Athletic,Preston North End FC,Charlton Athletic FC,32,33,READY,YES
+English Championship,2027-04-17T14:00:00Z,Queens Park Rangers,Blackburn Rovers,Queens Park Rangers FC,Blackburn Rovers FC,33,33,READY,YES
+English Championship,2027-04-17T14:00:00Z,Sheffield United,Cardiff City,Sheffield United FC,Cardiff City,33,10,READY,YES
+English Championship,2027-04-17T14:00:00Z,Stoke City,Wolverhampton Wanderers,Stoke City FC,Wolverhampton Wanderers,33,10,READY,YES
+English Championship,2027-04-17T14:00:00Z,Swansea City,Derby County,Swansea City AFC,Derby County FC,33,33,READY,YES
+English Championship,2027-04-17T14:00:00Z,West Bromwich Albion,Middlesbrough,West Bromwich Albion FC,Middlesbrough FC,33,35,READY,YES
+English Championship,2027-04-17T14:00:00Z,West Ham United,Watford,West Ham United,Watford FC,10,33,READY,YES
+English Championship,2027-04-20T18:45:00Z,Bolton Wanderers,Sheffield United,Bolton Wanderers,Sheffield United FC,10,33,READY,YES
 English Championship,2027-04-20T18:45:00Z,Charlton Athletic,West Bromwich Albion,Charlton Athletic FC,West Bromwich Albion FC,33,33,READY,YES
 English Championship,2027-04-20T18:45:00Z,Derby County,Portsmouth,Derby County FC,Portsmouth FC,32,32,READY,YES
 English Championship,2027-04-20T18:45:00Z,Middlesbrough,Burnley,Middlesbrough FC,Burnley,34,9,READY,YES
 English Championship,2027-04-20T18:45:00Z,Norwich City,Stoke City,Norwich City FC,Stoke City FC,33,32,READY,YES
 English Championship,2027-04-20T18:45:00Z,Southampton,Birmingham City,Southampton FC,Birmingham City FC,33,33,READY,YES
 English Championship,2027-04-20T18:45:00Z,Wolverhampton Wanderers,West Ham United,Wolverhampton Wanderers,West Ham United,10,10,READY,YES
-English Championship,2027-04-20T18:45:00Z,Wrexham,Millwall,Wrexham AFC,Millwall FC,32,34,READY,YES
-English Championship,2027-04-21T18:45:00Z,Blackburn Rovers,Lincoln City,Blackburn Rovers FC,Lincoln City,32,10,READY,YES
+English Championship,2027-04-20T18:45:00Z,Wrexham,Millwall,Wrexham AFC,Millwall FC,33,34,READY,YES
+English Championship,2027-04-21T18:45:00Z,Blackburn Rovers,Lincoln City,Blackburn Rovers FC,Lincoln City,33,10,READY,YES
 English Championship,2027-04-21T18:45:00Z,Bristol City,Preston North End,Bristol City FC,Preston North End FC,33,33,READY,YES
 English Championship,2027-04-21T18:45:00Z,Cardiff City,Queens Park Rangers,Cardiff City,Queens Park Rangers FC,10,33,READY,YES
 English Championship,2027-04-21T18:45:00Z,Watford,Swansea City,Watford FC,Swansea City AFC,33,33,READY,YES
@@ -1760,63 +1755,54 @@ English Championship,2027-04-24T14:00:00Z,Sheffield United,Millwall,Sheffield Un
 English Championship,2027-04-24T14:00:00Z,Stoke City,Lincoln City,Stoke City FC,Lincoln City,33,10,READY,YES
 English Championship,2027-04-24T14:00:00Z,Watford,Birmingham City,Watford FC,Birmingham City FC,33,33,READY,YES
 English Championship,2027-04-24T14:00:00Z,Wolverhampton Wanderers,Queens Park Rangers,Wolverhampton Wanderers,Queens Park Rangers FC,10,33,READY,YES
-English Championship,2027-05-01T11:30:00Z,Birmingham City,Burnley,Birmingham City FC,Burnley,32,9,READY,YES
-English Championship,2027-05-01T11:30:00Z,Blackburn Rovers,Watford,Blackburn Rovers FC,Watford FC,32,32,READY,YES
-English Championship,2027-05-01T11:30:00Z,Derby County,Wolverhampton Wanderers,Derby County FC,Wolverhampton Wanderers,32,9,READY,YES
-English Championship,2027-05-01T11:30:00Z,Lincoln City,Charlton Athletic,Lincoln City,Charlton Athletic FC,9,32,READY,YES
-English Championship,2027-05-01T11:30:00Z,Millwall,Stoke City,Millwall FC,Stoke City FC,33,32,READY,YES
-English Championship,2027-05-01T11:30:00Z,Preston North End,Cardiff City,Preston North End FC,Cardiff City,32,9,READY,YES
-English Championship,2027-05-01T11:30:00Z,Queens Park Rangers,Norwich City,Queens Park Rangers FC,Norwich City FC,32,32,READY,YES
-English Championship,2027-05-01T11:30:00Z,Southampton,Sheffield United,Southampton FC,Sheffield United FC,33,32,READY,YES
-English Championship,2027-05-01T11:30:00Z,Swansea City,Middlesbrough,Swansea City AFC,Middlesbrough FC,32,34,READY,YES
-English Championship,2027-05-01T11:30:00Z,West Bromwich Albion,Bolton Wanderers,West Bromwich Albion FC,Bolton Wanderers,32,9,READY,YES
-English Championship,2027-05-01T11:30:00Z,West Ham United,Portsmouth,West Ham United,Portsmouth FC,9,32,READY,YES
-English Championship,2027-05-01T11:30:00Z,Wrexham,Bristol City,Wrexham AFC,Bristol City FC,32,32,READY,YES
-UEFA Champions League,2026-12-09T17:45:00Z,Real Betis,Como,Real Betis,Como,2,2,INSUFFICIENT_HISTORY,YES
-UEFA Champions League,2026-12-09T17:45:00Z,S. Bratislava,Shakhtar,S. Bratislava,Shakhtar,2,2,INSUFFICIENT_HISTORY,YES
-UEFA Champions League,2026-12-09T20:00:00Z,Arsenal,Real Madrid,Arsenal,Real Madrid,7,14,READY,YES
-UEFA Champions League,2026-12-09T20:00:00Z,B. Dortmund,Inter,B. Dortmund,Inter,2,8,INSUFFICIENT_HISTORY,YES
-UEFA Champions League,2026-12-09T20:00:00Z,LASK,Fenerbahçe,LASK,Fenerbahçe,2,2,INSUFFICIENT_HISTORY,YES
-UEFA Champions League,2026-12-09T20:00:00Z,Lens,Bodø/Glimt,Lens,Bodø/Glimt,2,2,INSUFFICIENT_HISTORY,YES
-UEFA Champions League,2026-12-09T20:00:00Z,Liverpool,Porto,Liverpool,Porto,13,5,READY,YES
-UEFA Champions League,2026-12-09T20:00:00Z,PSV,Atleti,PSV,Atleti,7,2,INSUFFICIENT_HISTORY,YES
-UEFA Champions League,2026-12-09T20:00:00Z,Stuttgart,Lille,Stuttgart,Lille,2,2,INSUFFICIENT_HISTORY,YES
+English Championship,2027-05-01T11:30:00Z,Birmingham City,Burnley,Birmingham City FC,Burnley,33,9,READY,YES
+English Championship,2027-05-01T11:30:00Z,Blackburn Rovers,Watford,Blackburn Rovers FC,Watford FC,33,33,READY,YES
+English Championship,2027-05-01T11:30:00Z,Derby County,Wolverhampton Wanderers,Derby County FC,Wolverhampton Wanderers,32,10,READY,YES
+English Championship,2027-05-01T11:30:00Z,Lincoln City,Charlton Athletic,Lincoln City,Charlton Athletic FC,9,33,READY,YES
+English Championship,2027-05-01T11:30:00Z,Millwall,Stoke City,Millwall FC,Stoke City FC,34,32,READY,YES
+English Championship,2027-05-01T11:30:00Z,Preston North End,Cardiff City,Preston North End FC,Cardiff City,32,10,READY,YES
+English Championship,2027-05-01T11:30:00Z,Queens Park Rangers,Norwich City,Queens Park Rangers FC,Norwich City FC,33,33,READY,YES
+English Championship,2027-05-01T11:30:00Z,Southampton,Sheffield United,Southampton FC,Sheffield United FC,33,33,READY,YES
+English Championship,2027-05-01T11:30:00Z,Swansea City,Middlesbrough,Swansea City AFC,Middlesbrough FC,33,35,READY,YES
+English Championship,2027-05-01T11:30:00Z,West Bromwich Albion,Bolton Wanderers,West Bromwich Albion FC,Bolton Wanderers,33,10,READY,YES
+English Championship,2027-05-01T11:30:00Z,West Ham United,Portsmouth,West Ham United,Portsmouth FC,10,32,READY,YES
+English Championship,2027-05-01T11:30:00Z,Wrexham,Bristol City,Wrexham AFC,Bristol City FC,33,32,READY,YES
 UEFA Champions League,2027-01-19T17:45:00Z,Bodø/Glimt,Atleti,Bodø/Glimt,Atleti,3,2,INSUFFICIENT_HISTORY,YES
-UEFA Champions League,2027-01-19T17:45:00Z,Galatasaray,Feyenoord,Galatasaray,Feyenoord Rotterdam,3,2,INSUFFICIENT_HISTORY,YES
-UEFA Champions League,2027-01-19T20:00:00Z,AEK Athens,Roma,AEK Athens,Roma,2,3,INSUFFICIENT_HISTORY,YES
-UEFA Champions League,2027-01-19T20:00:00Z,Aston Villa,B. Dortmund,Aston Villa,B. Dortmund,3,3,INSUFFICIENT_HISTORY,YES
+UEFA Champions League,2027-01-19T17:45:00Z,Galatasaray,Feyenoord,Galatasaray,Feyenoord Rotterdam,3,3,INSUFFICIENT_HISTORY,YES
+UEFA Champions League,2027-01-19T20:00:00Z,AEK Athens,Roma,AEK Athens,Roma,3,3,INSUFFICIENT_HISTORY,YES
+UEFA Champions League,2027-01-19T20:00:00Z,Aston Villa,B. Dortmund,Aston Villa,B. Dortmund,4,3,INSUFFICIENT_HISTORY,YES
 UEFA Champions League,2027-01-19T20:00:00Z,Inter,Liverpool,Inter,Liverpool,9,11,READY,YES
 UEFA Champions League,2027-01-19T20:00:00Z,Lille,S. Bratislava,Lille,S. Bratislava,3,3,INSUFFICIENT_HISTORY,YES
-UEFA Champions League,2027-01-19T20:00:00Z,Porto,Slavia Praha,Porto,Slavia Praha,7,2,INSUFFICIENT_HISTORY,YES
+UEFA Champions League,2027-01-19T20:00:00Z,Porto,Slavia Praha,Porto,Slavia Praha,7,3,INSUFFICIENT_HISTORY,YES
 UEFA Champions League,2027-01-19T20:00:00Z,Real Madrid,LASK,Real Madrid,LASK,13,3,INSUFFICIENT_HISTORY,YES
-UEFA Champions League,2027-01-19T20:00:00Z,Stuttgart,Club Brugge,Stuttgart,Club Brugge,2,2,INSUFFICIENT_HISTORY,YES
+UEFA Champions League,2027-01-19T20:00:00Z,Stuttgart,Club Brugge,Stuttgart,Club Brugge,2,3,INSUFFICIENT_HISTORY,YES
 UEFA Champions League,2027-01-20T17:45:00Z,Fenerbahçe,Villarreal,Fenerbahçe,Villarreal,3,6,INSUFFICIENT_HISTORY,YES
 UEFA Champions League,2027-01-20T17:45:00Z,Sabah,Napoli,Sabah,Napoli,3,7,INSUFFICIENT_HISTORY,YES
-UEFA Champions League,2027-01-20T20:00:00Z,Como,Paris,Como,Paris,3,2,INSUFFICIENT_HISTORY,YES
+UEFA Champions League,2027-01-20T20:00:00Z,Como,Paris,Como,Paris,3,3,INSUFFICIENT_HISTORY,YES
 UEFA Champions League,2027-01-20T20:00:00Z,Leipzig,Shakhtar,Leipzig,Shakhtar,3,2,INSUFFICIENT_HISTORY,YES
-UEFA Champions League,2027-01-20T20:00:00Z,Lens,Man City,Lens,Man City,2,2,INSUFFICIENT_HISTORY,YES
-UEFA Champions League,2027-01-20T20:00:00Z,Man Utd,Bayern München,Man Utd,Bayern München,2,14,INSUFFICIENT_HISTORY,YES
+UEFA Champions League,2027-01-20T20:00:00Z,Lens,Man City,Lens,Man City,2,3,INSUFFICIENT_HISTORY,YES
+UEFA Champions League,2027-01-20T20:00:00Z,Man Utd,Bayern München,Man Utd,Bayern München,3,14,INSUFFICIENT_HISTORY,YES
 UEFA Champions League,2027-01-20T20:00:00Z,Real Betis,Arsenal,Real Betis,Arsenal,2,8,INSUFFICIENT_HISTORY,YES
 UEFA Champions League,2027-01-20T20:00:00Z,Sporting CP,Barcelona,Sporting CP,Barcelona,3,8,INSUFFICIENT_HISTORY,YES
-UEFA Champions League,2027-01-20T20:00:00Z,Viking,PSV,Viking,PSV,2,6,INSUFFICIENT_HISTORY,YES
-UEFA Champions League,2027-01-27T20:00:00Z,Arsenal,Sabah,Arsenal,Sabah,7,2,INSUFFICIENT_HISTORY,YES
+UEFA Champions League,2027-01-20T20:00:00Z,Viking,PSV,Viking,PSV,3,6,INSUFFICIENT_HISTORY,YES
+UEFA Champions League,2027-01-27T20:00:00Z,Arsenal,Sabah,Arsenal,Sabah,7,3,INSUFFICIENT_HISTORY,YES
 UEFA Champions League,2027-01-27T20:00:00Z,Atleti,Fenerbahçe,Atleti,Fenerbahçe,3,2,INSUFFICIENT_HISTORY,YES
 UEFA Champions League,2027-01-27T20:00:00Z,B. Dortmund,AEK Athens,B. Dortmund,AEK Athens,2,3,INSUFFICIENT_HISTORY,YES
-UEFA Champions League,2027-01-27T20:00:00Z,Barcelona,Como,Barcelona,Como,8,2,INSUFFICIENT_HISTORY,YES
-UEFA Champions League,2027-01-27T20:00:00Z,Bayern München,Real Betis,Bayern München,Real Betis,9,3,INSUFFICIENT_HISTORY,YES
+UEFA Champions League,2027-01-27T20:00:00Z,Barcelona,Como,Barcelona,Como,9,2,INSUFFICIENT_HISTORY,YES
+UEFA Champions League,2027-01-27T20:00:00Z,Bayern München,Real Betis,Bayern München,Real Betis,10,3,INSUFFICIENT_HISTORY,YES
 UEFA Champions League,2027-01-27T20:00:00Z,Club Brugge,Bodø/Glimt,Club Brugge,Bodø/Glimt,3,2,INSUFFICIENT_HISTORY,YES
-UEFA Champions League,2027-01-27T20:00:00Z,Feyenoord,Leipzig,Feyenoord Rotterdam,Leipzig,3,2,INSUFFICIENT_HISTORY,YES
+UEFA Champions League,2027-01-27T20:00:00Z,Feyenoord,Leipzig,Feyenoord Rotterdam,Leipzig,3,3,INSUFFICIENT_HISTORY,YES
 UEFA Champions League,2027-01-27T20:00:00Z,LASK,Porto,LASK,Porto,2,5,INSUFFICIENT_HISTORY,YES
 UEFA Champions League,2027-01-27T20:00:00Z,Liverpool,Lens,Liverpool,Lens,13,3,INSUFFICIENT_HISTORY,YES
-UEFA Champions League,2027-01-27T20:00:00Z,Man City,Sporting CP,Man City,Sporting CP,3,2,INSUFFICIENT_HISTORY,YES
-UEFA Champions League,2027-01-27T20:00:00Z,Napoli,Viking,Napoli,Viking,5,3,INSUFFICIENT_HISTORY,YES
+UEFA Champions League,2027-01-27T20:00:00Z,Man City,Sporting CP,Man City,Sporting CP,3,3,INSUFFICIENT_HISTORY,YES
+UEFA Champions League,2027-01-27T20:00:00Z,Napoli,Viking,Napoli,Viking,6,3,INSUFFICIENT_HISTORY,YES
 UEFA Champions League,2027-01-27T20:00:00Z,PSV,Stuttgart,PSV,Stuttgart,7,4,INSUFFICIENT_HISTORY,YES
-UEFA Champions League,2027-01-27T20:00:00Z,Paris,Galatasaray,Paris,Galatasaray,3,2,INSUFFICIENT_HISTORY,YES
-UEFA Champions League,2027-01-27T20:00:00Z,Roma,Lille,Roma,Lille,2,2,INSUFFICIENT_HISTORY,YES
+UEFA Champions League,2027-01-27T20:00:00Z,Paris,Galatasaray,Paris,Galatasaray,3,3,INSUFFICIENT_HISTORY,YES
+UEFA Champions League,2027-01-27T20:00:00Z,Roma,Lille,Roma,Lille,3,2,INSUFFICIENT_HISTORY,YES
 UEFA Champions League,2027-01-27T20:00:00Z,S. Bratislava,Inter,S. Bratislava,Inter,2,8,INSUFFICIENT_HISTORY,YES
 UEFA Champions League,2027-01-27T20:00:00Z,Shakhtar,Real Madrid,Shakhtar,Real Madrid,3,14,INSUFFICIENT_HISTORY,YES
 UEFA Champions League,2027-01-27T20:00:00Z,Slavia Praha,Aston Villa,Slavia Praha,Aston Villa,3,3,INSUFFICIENT_HISTORY,YES
-UEFA Champions League,2027-01-27T20:00:00Z,Villarreal,Man Utd,Villarreal,Man Utd,5,3,INSUFFICIENT_HISTORY,YES
+UEFA Champions League,2027-01-27T20:00:00Z,Villarreal,Man Utd,Villarreal,Man Utd,6,3,INSUFFICIENT_HISTORY,YES
 UEFA Europa League,2026-12-10T17:45:00Z,AZ Alkmaar,Sturm Graz,AZ Alkmaar,Sturm Graz,3,4,INSUFFICIENT_HISTORY,YES
 UEFA Europa League,2026-12-10T17:45:00Z,Anderlecht,Hoffenheim,Anderlecht,Hoffenheim,2,2,INSUFFICIENT_HISTORY,YES
 UEFA Europa League,2026-12-10T17:45:00Z,Ararat-Armenia,N.E.C.,Ararat-Armenia,N.E.C.,2,2,INSUFFICIENT_HISTORY,YES
@@ -2953,8 +2939,7 @@ Liga I,2026-12-12T15:00:00Z,Corvinul,FC Botosani,,,0,0,UNMATCHED_TEAM_NAME,YES
 Liga I,2026-12-12T18:00:00Z,FCSB,Sepsi Sf. Gheorghe,,,0,0,UNMATCHED_TEAM_NAME,YES
 Liga I,2026-12-13T15:45:00Z,FC Voluntari,Dinamo Bucuresti,,,0,0,UNMATCHED_TEAM_NAME,YES
 Liga I,2026-12-13T18:30:00Z,FC Rapid Bucuresti,UTA Arad,,,0,0,UNMATCHED_TEAM_NAME,YES
-Liga I,2026-12-14T15:00:00Z,Otelul,Petrolul,,,0,0,UNMATCHED_TEAM_NAME,YES
-Liga I,2026-12-14T18:00:00Z,FC Arges,Univ. Craiova,,,0,0,UNMATCHED_TEAM_NAME,YES
+Liga I,2026-12-14T17:30:00Z,Otelul,Petrolul,,,0,0,UNMATCHED_TEAM_NAME,YES
 Liga I,2026-12-18T15:00:00Z,Sepsi Sf. Gheorghe,Csikszereda M. Ciuc,,,0,0,UNMATCHED_TEAM_NAME,YES
 Liga I,2026-12-18T18:00:00Z,CFR Cluj,Corvinul,,,0,0,UNMATCHED_TEAM_NAME,YES
 Liga I,2026-12-19T11:30:00Z,Petrolul,FC Voluntari,,,0,0,UNMATCHED_TEAM_NAME,YES
@@ -2979,6 +2964,7 @@ Liga I,2027-01-23T18:00:00Z,Petrolul,U. Cluj,,,0,0,UNMATCHED_TEAM_NAME,YES
 Liga I,2027-01-23T18:00:00Z,Sepsi Sf. Gheorghe,FC Arges,,,0,0,UNMATCHED_TEAM_NAME,YES
 Liga I,2027-01-23T18:00:00Z,UTA Arad,FCSB,,,0,0,UNMATCHED_TEAM_NAME,YES
 Liga I,2027-01-23T18:00:00Z,Univ. Craiova,FC Rapid Bucuresti,,,0,0,UNMATCHED_TEAM_NAME,YES
+Liga I,2027-01-28T16:00:00Z,FC Arges,Univ. Craiova,,,0,0,UNMATCHED_TEAM_NAME,YES
 Liga I,2027-01-30T18:00:00Z,Corvinul,Petrolul,,,0,0,UNMATCHED_TEAM_NAME,YES
 Liga I,2027-01-30T18:00:00Z,Csikszereda M. Ciuc,UTA Arad,,,0,0,UNMATCHED_TEAM_NAME,YES
 Liga I,2027-01-30T18:00:00Z,FC Arges,FC Voluntari,,,0,0,UNMATCHED_TEAM_NAME,YES

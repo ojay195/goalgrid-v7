@@ -239,7 +239,6 @@ Premier League,2027-05-30T15:00:00Z,Ipswich,Everton
 Premier League,2027-05-30T15:00:00Z,Liverpool,Bournemouth
 Premier League,2027-05-30T15:00:00Z,Man Utd,Fulham
 Premier League,2027-05-30T15:00:00Z,Sunderland,Man City
-La Liga,2026-12-09T19:00:00Z,Rayo Vallecano,Athletic Club
 La Liga,2026-12-11T20:00:00Z,Elche CF,Sevilla FC
 La Liga,2026-12-12T13:00:00Z,Levante UD,Deportivo Alavés
 La Liga,2026-12-12T15:15:00Z,Villarreal CF,Rayo Vallecano
@@ -260,16 +259,16 @@ La Liga,2026-12-20T17:30:00Z,Deportivo Alavés,Elche CF
 La Liga,2026-12-20T17:30:00Z,Getafe CF,Levante UD
 La Liga,2026-12-20T20:00:00Z,RC Deportivo,Real Madrid
 La Liga,2026-12-21T20:00:00Z,Athletic Club,Real Betis
-La Liga,2027-01-03T00:00:00Z,Celta,RC Deportivo
-La Liga,2027-01-03T00:00:00Z,Levante UD,Valencia CF
-La Liga,2027-01-03T00:00:00Z,Málaga CF,Elche CF
-La Liga,2027-01-03T00:00:00Z,R. Racing Club,Athletic Club
-La Liga,2027-01-03T00:00:00Z,RCD Espanyol de Barcelona,FC Barcelona
-La Liga,2027-01-03T00:00:00Z,Rayo Vallecano,Atlético de Madrid
-La Liga,2027-01-03T00:00:00Z,Real Betis,Deportivo Alavés
-La Liga,2027-01-03T00:00:00Z,Real Madrid,Getafe CF
-La Liga,2027-01-03T00:00:00Z,Real Sociedad,CA Osasuna
-La Liga,2027-01-03T00:00:00Z,Villarreal CF,Sevilla FC
+La Liga,2027-01-02T13:00:00Z,Rayo Vallecano,Atlético de Madrid
+La Liga,2027-01-02T15:15:00Z,Levante UD,Valencia CF
+La Liga,2027-01-02T17:30:00Z,Real Sociedad,CA Osasuna
+La Liga,2027-01-02T20:00:00Z,RCD Espanyol de Barcelona,FC Barcelona
+La Liga,2027-01-03T13:00:00Z,Villarreal CF,Sevilla FC
+La Liga,2027-01-03T15:15:00Z,Real Madrid,Getafe CF
+La Liga,2027-01-03T17:30:00Z,Málaga CF,Elche CF
+La Liga,2027-01-03T17:30:00Z,R. Racing Club,Athletic Club
+La Liga,2027-01-03T20:00:00Z,Celta,RC Deportivo
+La Liga,2027-01-04T20:00:00Z,Real Betis,Deportivo Alavés
 La Liga,2027-01-10T00:00:00Z,Athletic Club,Villarreal CF
 La Liga,2027-01-10T00:00:00Z,Atlético de Madrid,R. Racing Club
 La Liga,2027-01-10T00:00:00Z,CA Osasuna,FC Barcelona
@@ -1456,10 +1455,6 @@ Primeira Liga,2027-05-14T23:00:00Z,Moreirense FC,Rio Ave FC
 Primeira Liga,2027-05-14T23:00:00Z,SL Benfica,FC Arouca
 Primeira Liga,2027-05-14T23:00:00Z,Santa Clara,Sporting CP
 Primeira Liga,2027-05-14T23:00:00Z,Vitória SC,FC Famalicão
-English Championship,2026-12-09T19:45:00Z,Derby County,Bristol City
-English Championship,2026-12-09T19:45:00Z,Lincoln City,Stoke City
-English Championship,2026-12-09T19:45:00Z,Preston North End,Portsmouth
-English Championship,2026-12-09T20:00:00Z,Southampton,Burnley
 English Championship,2026-12-11T20:00:00Z,Bolton Wanderers,Wrexham
 English Championship,2026-12-12T12:30:00Z,Preston North End,Middlesbrough
 English Championship,2026-12-12T12:30:00Z,Queens Park Rangers,Watford
@@ -1772,15 +1767,6 @@ English Championship,2027-05-01T11:30:00Z,Swansea City,Middlesbrough
 English Championship,2027-05-01T11:30:00Z,West Bromwich Albion,Bolton Wanderers
 English Championship,2027-05-01T11:30:00Z,West Ham United,Portsmouth
 English Championship,2027-05-01T11:30:00Z,Wrexham,Bristol City
-UEFA Champions League,2026-12-09T17:45:00Z,Real Betis,Como
-UEFA Champions League,2026-12-09T17:45:00Z,S. Bratislava,Shakhtar
-UEFA Champions League,2026-12-09T20:00:00Z,Arsenal,Real Madrid
-UEFA Champions League,2026-12-09T20:00:00Z,B. Dortmund,Inter
-UEFA Champions League,2026-12-09T20:00:00Z,LASK,Fenerbahçe
-UEFA Champions League,2026-12-09T20:00:00Z,Lens,Bodø/Glimt
-UEFA Champions League,2026-12-09T20:00:00Z,Liverpool,Porto
-UEFA Champions League,2026-12-09T20:00:00Z,PSV,Atleti
-UEFA Champions League,2026-12-09T20:00:00Z,Stuttgart,Lille
 UEFA Champions League,2027-01-19T17:45:00Z,Bodø/Glimt,Atleti
 UEFA Champions League,2027-01-19T17:45:00Z,Galatasaray,Feyenoord
 UEFA Champions League,2027-01-19T20:00:00Z,AEK Athens,Roma
@@ -2953,8 +2939,7 @@ Liga I,2026-12-12T15:00:00Z,Corvinul,FC Botosani
 Liga I,2026-12-12T18:00:00Z,FCSB,Sepsi Sf. Gheorghe
 Liga I,2026-12-13T15:45:00Z,FC Voluntari,Dinamo Bucuresti
 Liga I,2026-12-13T18:30:00Z,FC Rapid Bucuresti,UTA Arad
-Liga I,2026-12-14T15:00:00Z,Otelul,Petrolul
-Liga I,2026-12-14T18:00:00Z,FC Arges,Univ. Craiova
+Liga I,2026-12-14T17:30:00Z,Otelul,Petrolul
 Liga I,2026-12-18T15:00:00Z,Sepsi Sf. Gheorghe,Csikszereda M. Ciuc
 Liga I,2026-12-18T18:00:00Z,CFR Cluj,Corvinul
 Liga I,2026-12-19T11:30:00Z,Petrolul,FC Voluntari
@@ -2979,6 +2964,7 @@ Liga I,2027-01-23T18:00:00Z,Petrolul,U. Cluj
 Liga I,2027-01-23T18:00:00Z,Sepsi Sf. Gheorghe,FC Arges
 Liga I,2027-01-23T18:00:00Z,UTA Arad,FCSB
 Liga I,2027-01-23T18:00:00Z,Univ. Craiova,FC Rapid Bucuresti
+Liga I,2027-01-28T16:00:00Z,FC Arges,Univ. Craiova
 Liga I,2027-01-30T18:00:00Z,Corvinul,Petrolul
 Liga I,2027-01-30T18:00:00Z,Csikszereda M. Ciuc,UTA Arad
 Liga I,2027-01-30T18:00:00Z,FC Arges,FC Voluntari
