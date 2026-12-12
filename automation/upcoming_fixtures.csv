@@ -239,7 +239,6 @@ Premier League,2027-05-30T15:00:00Z,Ipswich,Everton
 Premier League,2027-05-30T15:00:00Z,Liverpool,Bournemouth
 Premier League,2027-05-30T15:00:00Z,Man Utd,Fulham
 Premier League,2027-05-30T15:00:00Z,Sunderland,Man City
-La Liga,2026-12-11T20:00:00Z,Elche CF,Sevilla FC
 La Liga,2026-12-12T13:00:00Z,Levante UD,Deportivo Alavés
 La Liga,2026-12-12T15:15:00Z,Villarreal CF,Rayo Vallecano
 La Liga,2026-12-12T17:30:00Z,Málaga CF,FC Barcelona
@@ -467,7 +466,6 @@ La Liga,2027-05-30T00:00:00Z,RCD Espanyol de Barcelona,Deportivo Alavés
 La Liga,2027-05-30T00:00:00Z,Real Betis,Atlético de Madrid
 La Liga,2027-05-30T00:00:00Z,Real Madrid,RC Deportivo
 La Liga,2027-05-30T00:00:00Z,Real Sociedad,Villarreal CF
-Bundesliga,2026-12-11T19:30:00Z,Hamburger SV,FC Schalke 04
 Bundesliga,2026-12-12T14:30:00Z,1. FC Köln,RB Leipzig
 Bundesliga,2026-12-12T14:30:00Z,Borussia Dortmund,FC Augsburg
 Bundesliga,2026-12-12T14:30:00Z,SC Paderborn 07,SV 07 Elversberg
@@ -665,7 +663,6 @@ Bundesliga,2027-05-22T13:30:00Z,FC Schalke 04,Bayer 04 Leverkusen
 Bundesliga,2027-05-22T13:30:00Z,RB Leipzig,TSG Hoffenheim
 Bundesliga,2027-05-22T13:30:00Z,SC Freiburg,Borussia Dortmund
 Bundesliga,2027-05-22T13:30:00Z,SV 07 Elversberg,SV Werder Bremen
-Serie A,2026-12-11T19:45:00Z,Udinese,Frosinone
 Serie A,2026-12-12T14:00:00Z,Cagliari,Venezia
 Serie A,2026-12-12T17:00:00Z,Lecce,Sassuolo
 Serie A,2026-12-12T19:45:00Z,Como,Bologna
@@ -905,7 +902,6 @@ Serie A,2027-05-30T00:00:00Z,Milan,Udinese
 Serie A,2027-05-30T00:00:00Z,Monza,Torino
 Serie A,2027-05-30T00:00:00Z,Napoli,Atalanta
 Serie A,2027-05-30T00:00:00Z,Sassuolo,Internazionale
-Ligue 1,2026-12-11T19:45:00Z,AJ Auxerre,Toulouse FC
 Ligue 1,2026-12-12T16:15:00Z,Paris Saint-Germain,Paris FC
 Ligue 1,2026-12-12T19:45:00Z,Angers SCO,RC Strasbourg Alsace
 Ligue 1,2026-12-12T19:45:00Z,Havre Athletic Club,Le Mans FC
@@ -1265,7 +1261,6 @@ Eredivisie,2027-05-23T12:30:00Z,Sparta Rotterdam,Fortuna Sittard
 Eredivisie,2027-05-23T12:30:00Z,Telstar,Excelsior Rotterdam
 Eredivisie,2027-05-23T12:30:00Z,Willem II,Go Ahead Eagles
 Eredivisie,2027-05-23T12:30:00Z,sc Heerenveen,PSV
-Primeira Liga,2026-12-11T20:15:00Z,Académico,FC Arouca
 Primeira Liga,2026-12-12T15:30:00Z,Estoril Praia,Santa Clara
 Primeira Liga,2026-12-12T18:00:00Z,Marítimo M.,Rio Ave FC
 Primeira Liga,2026-12-12T20:30:00Z,Gil Vicente FC,Sporting CP
@@ -1455,7 +1450,6 @@ Primeira Liga,2027-05-14T23:00:00Z,Moreirense FC,Rio Ave FC
 Primeira Liga,2027-05-14T23:00:00Z,SL Benfica,FC Arouca
 Primeira Liga,2027-05-14T23:00:00Z,Santa Clara,Sporting CP
 Primeira Liga,2027-05-14T23:00:00Z,Vitória SC,FC Famalicão
-English Championship,2026-12-11T20:00:00Z,Bolton Wanderers,Wrexham
 English Championship,2026-12-12T12:30:00Z,Preston North End,Middlesbrough
 English Championship,2026-12-12T12:30:00Z,Queens Park Rangers,Watford
 English Championship,2026-12-12T12:30:00Z,Stoke City,West Bromwich Albion
@@ -1857,7 +1851,6 @@ UEFA Conference League,2026-12-17T20:00:00Z,Pafos,Hearts
 UEFA Conference League,2026-12-17T20:00:00Z,Panathinaikos,Brighton
 UEFA Conference League,2026-12-17T20:00:00Z,Twente,Kairat Almaty
 UEFA Conference League,2026-12-17T20:00:00Z,U. Craiova,Copenhagen
-Belgian Pro League,2026-12-11T19:45:00Z,Racing Genk,OH Leuven
 Belgian Pro League,2026-12-12T15:00:00Z,KV Kortrijk,Lommel SK
 Belgian Pro League,2026-12-12T17:15:00Z,RAAL La Louvière,Antwerp
 Belgian Pro League,2026-12-12T19:45:00Z,Waasland-Beveren,Cercle Brugge KSV
@@ -1893,87 +1886,87 @@ Belgian Pro League,2027-01-17T12:30:00Z,Sint-Truidense,Standard Liege
 Belgian Pro League,2027-01-17T15:00:00Z,Cercle Brugge KSV,Racing Genk
 Belgian Pro League,2027-01-17T17:30:00Z,Royal Charleroi SC,KAA Gent
 Belgian Pro League,2027-01-17T18:15:00Z,Zulte-Waregem,OH Leuven
-Belgian Pro League,2027-01-23T20:00:00Z,Club Brugge,RAAL La Louvière
-Belgian Pro League,2027-01-23T20:00:00Z,KAA Gent,Cercle Brugge KSV
-Belgian Pro League,2027-01-23T20:00:00Z,KV Kortrijk,Anderlecht
-Belgian Pro League,2027-01-23T20:00:00Z,KV Mechelen,Lommel SK
-Belgian Pro League,2027-01-23T20:00:00Z,OH Leuven,Sint-Truidense
-Belgian Pro League,2027-01-23T20:00:00Z,Racing Genk,Zulte-Waregem
-Belgian Pro League,2027-01-23T20:00:00Z,Royal Charleroi SC,Antwerp
-Belgian Pro League,2027-01-23T20:00:00Z,Standard Liege,KVC Westerlo
-Belgian Pro League,2027-01-23T20:00:00Z,Union St.-Gilloise,Waasland-Beveren
-Belgian Pro League,2027-01-30T20:00:00Z,Anderlecht,KAA Gent
-Belgian Pro League,2027-01-30T20:00:00Z,Antwerp,Club Brugge
-Belgian Pro League,2027-01-30T20:00:00Z,Cercle Brugge KSV,Standard Liege
-Belgian Pro League,2027-01-30T20:00:00Z,KVC Westerlo,Racing Genk
-Belgian Pro League,2027-01-30T20:00:00Z,Lommel SK,OH Leuven
-Belgian Pro League,2027-01-30T20:00:00Z,RAAL La Louvière,Royal Charleroi SC
-Belgian Pro League,2027-01-30T20:00:00Z,Sint-Truidense,KV Mechelen
-Belgian Pro League,2027-01-30T20:00:00Z,Waasland-Beveren,KV Kortrijk
-Belgian Pro League,2027-01-30T20:00:00Z,Zulte-Waregem,Union St.-Gilloise
-Belgian Pro League,2027-02-06T20:00:00Z,Club Brugge,Standard Liege
-Belgian Pro League,2027-02-06T20:00:00Z,KAA Gent,Waasland-Beveren
-Belgian Pro League,2027-02-06T20:00:00Z,KV Kortrijk,RAAL La Louvière
-Belgian Pro League,2027-02-06T20:00:00Z,KV Mechelen,Cercle Brugge KSV
-Belgian Pro League,2027-02-06T20:00:00Z,OH Leuven,Anderlecht
-Belgian Pro League,2027-02-06T20:00:00Z,Racing Genk,Antwerp
-Belgian Pro League,2027-02-06T20:00:00Z,Royal Charleroi SC,KVC Westerlo
-Belgian Pro League,2027-02-06T20:00:00Z,Union St.-Gilloise,Sint-Truidense
-Belgian Pro League,2027-02-06T20:00:00Z,Zulte-Waregem,Lommel SK
-Belgian Pro League,2027-02-13T20:00:00Z,Anderlecht,KV Mechelen
-Belgian Pro League,2027-02-13T20:00:00Z,Antwerp,KV Kortrijk
-Belgian Pro League,2027-02-13T20:00:00Z,Cercle Brugge KSV,Royal Charleroi SC
-Belgian Pro League,2027-02-13T20:00:00Z,KVC Westerlo,Club Brugge
-Belgian Pro League,2027-02-13T20:00:00Z,Lommel SK,Union St.-Gilloise
-Belgian Pro League,2027-02-13T20:00:00Z,RAAL La Louvière,OH Leuven
-Belgian Pro League,2027-02-13T20:00:00Z,Sint-Truidense,KAA Gent
-Belgian Pro League,2027-02-13T20:00:00Z,Standard Liege,Zulte-Waregem
-Belgian Pro League,2027-02-13T20:00:00Z,Waasland-Beveren,Racing Genk
-Belgian Pro League,2027-02-20T20:00:00Z,Club Brugge,Lommel SK
-Belgian Pro League,2027-02-20T20:00:00Z,KAA Gent,RAAL La Louvière
-Belgian Pro League,2027-02-20T20:00:00Z,KV Kortrijk,Racing Genk
-Belgian Pro League,2027-02-20T20:00:00Z,KV Mechelen,Waasland-Beveren
-Belgian Pro League,2027-02-20T20:00:00Z,OH Leuven,Antwerp
-Belgian Pro League,2027-02-20T20:00:00Z,Royal Charleroi SC,Standard Liege
-Belgian Pro League,2027-02-20T20:00:00Z,Sint-Truidense,Cercle Brugge KSV
-Belgian Pro League,2027-02-20T20:00:00Z,Union St.-Gilloise,KVC Westerlo
-Belgian Pro League,2027-02-20T20:00:00Z,Zulte-Waregem,Anderlecht
-Belgian Pro League,2027-02-27T20:00:00Z,Anderlecht,Club Brugge
-Belgian Pro League,2027-02-27T20:00:00Z,Antwerp,Zulte-Waregem
-Belgian Pro League,2027-02-27T20:00:00Z,Cercle Brugge KSV,OH Leuven
-Belgian Pro League,2027-02-27T20:00:00Z,KVC Westerlo,KV Mechelen
-Belgian Pro League,2027-02-27T20:00:00Z,Lommel SK,KV Kortrijk
-Belgian Pro League,2027-02-27T20:00:00Z,RAAL La Louvière,Sint-Truidense
-Belgian Pro League,2027-02-27T20:00:00Z,Racing Genk,Union St.-Gilloise
-Belgian Pro League,2027-02-27T20:00:00Z,Standard Liege,KAA Gent
-Belgian Pro League,2027-02-27T20:00:00Z,Waasland-Beveren,Royal Charleroi SC
-Belgian Pro League,2027-03-06T20:00:00Z,Club Brugge,Waasland-Beveren
-Belgian Pro League,2027-03-06T20:00:00Z,KAA Gent,Royal Charleroi SC
-Belgian Pro League,2027-03-06T20:00:00Z,KV Mechelen,KV Kortrijk
-Belgian Pro League,2027-03-06T20:00:00Z,KVC Westerlo,Anderlecht
-Belgian Pro League,2027-03-06T20:00:00Z,OH Leuven,Racing Genk
-Belgian Pro League,2027-03-06T20:00:00Z,RAAL La Louvière,Lommel SK
-Belgian Pro League,2027-03-06T20:00:00Z,Sint-Truidense,Antwerp
-Belgian Pro League,2027-03-06T20:00:00Z,Union St.-Gilloise,Standard Liege
-Belgian Pro League,2027-03-06T20:00:00Z,Zulte-Waregem,Cercle Brugge KSV
-Belgian Pro League,2027-03-13T20:00:00Z,Anderlecht,Lommel SK
-Belgian Pro League,2027-03-13T20:00:00Z,Antwerp,RAAL La Louvière
-Belgian Pro League,2027-03-13T20:00:00Z,Cercle Brugge KSV,Union St.-Gilloise
-Belgian Pro League,2027-03-13T20:00:00Z,KAA Gent,Zulte-Waregem
-Belgian Pro League,2027-03-13T20:00:00Z,KV Kortrijk,OH Leuven
-Belgian Pro League,2027-03-13T20:00:00Z,Racing Genk,Sint-Truidense
-Belgian Pro League,2027-03-13T20:00:00Z,Royal Charleroi SC,Club Brugge
-Belgian Pro League,2027-03-13T20:00:00Z,Standard Liege,KV Mechelen
-Belgian Pro League,2027-03-13T20:00:00Z,Waasland-Beveren,KVC Westerlo
-Belgian Pro League,2027-03-20T18:00:00Z,Anderlecht,Standard Liege
-Belgian Pro League,2027-03-20T18:00:00Z,Club Brugge,KAA Gent
-Belgian Pro League,2027-03-20T18:00:00Z,KV Mechelen,Royal Charleroi SC
-Belgian Pro League,2027-03-20T18:00:00Z,KVC Westerlo,Cercle Brugge KSV
-Belgian Pro League,2027-03-20T18:00:00Z,Lommel SK,Antwerp
-Belgian Pro League,2027-03-20T18:00:00Z,OH Leuven,Union St.-Gilloise
-Belgian Pro League,2027-03-20T18:00:00Z,RAAL La Louvière,Racing Genk
-Belgian Pro League,2027-03-20T18:00:00Z,Sint-Truidense,Waasland-Beveren
-Belgian Pro League,2027-03-20T18:00:00Z,Zulte-Waregem,KV Kortrijk
+Belgian Pro League,2027-01-22T19:45:00Z,KV Mechelen,Lommel SK
+Belgian Pro League,2027-01-23T15:00:00Z,OH Leuven,Sint-Truidense
+Belgian Pro League,2027-01-23T17:15:00Z,Royal Charleroi SC,Antwerp
+Belgian Pro League,2027-01-23T19:45:00Z,KAA Gent,Cercle Brugge KSV
+Belgian Pro League,2027-01-24T12:30:00Z,Standard Liege,KVC Westerlo
+Belgian Pro League,2027-01-24T15:00:00Z,Union St.-Gilloise,Waasland-Beveren
+Belgian Pro League,2027-01-24T17:30:00Z,KV Kortrijk,Anderlecht
+Belgian Pro League,2027-01-24T18:15:00Z,Racing Genk,Zulte-Waregem
+Belgian Pro League,2027-01-29T19:45:00Z,Cercle Brugge KSV,Standard Liege
+Belgian Pro League,2027-01-30T15:00:00Z,RAAL La Louvière,Royal Charleroi SC
+Belgian Pro League,2027-01-30T17:15:00Z,Lommel SK,OH Leuven
+Belgian Pro League,2027-01-30T19:45:00Z,KVC Westerlo,Racing Genk
+Belgian Pro League,2027-01-30T19:45:00Z,Waasland-Beveren,KV Kortrijk
+Belgian Pro League,2027-01-31T12:30:00Z,Antwerp,Club Brugge
+Belgian Pro League,2027-01-31T15:00:00Z,Zulte-Waregem,Union St.-Gilloise
+Belgian Pro League,2027-01-31T17:30:00Z,Anderlecht,KAA Gent
+Belgian Pro League,2027-01-31T18:15:00Z,Sint-Truidense,KV Mechelen
+Belgian Pro League,2027-02-05T19:45:00Z,Club Brugge,Standard Liege
+Belgian Pro League,2027-02-06T15:00:00Z,Royal Charleroi SC,KVC Westerlo
+Belgian Pro League,2027-02-06T17:15:00Z,KV Kortrijk,RAAL La Louvière
+Belgian Pro League,2027-02-06T19:45:00Z,KAA Gent,Waasland-Beveren
+Belgian Pro League,2027-02-06T19:45:00Z,KV Mechelen,Cercle Brugge KSV
+Belgian Pro League,2027-02-07T12:30:00Z,Racing Genk,Antwerp
+Belgian Pro League,2027-02-07T15:00:00Z,Union St.-Gilloise,Sint-Truidense
+Belgian Pro League,2027-02-07T17:30:00Z,OH Leuven,Anderlecht
+Belgian Pro League,2027-02-07T18:15:00Z,Zulte-Waregem,Lommel SK
+Belgian Pro League,2027-02-09T19:30:00Z,Club Brugge,RAAL La Louvière
+Belgian Pro League,2027-02-12T19:45:00Z,Standard Liege,Zulte-Waregem
+Belgian Pro League,2027-02-13T15:00:00Z,KVC Westerlo,Club Brugge
+Belgian Pro League,2027-02-13T17:15:00Z,Cercle Brugge KSV,Royal Charleroi SC
+Belgian Pro League,2027-02-13T19:45:00Z,RAAL La Louvière,OH Leuven
+Belgian Pro League,2027-02-13T19:45:00Z,Sint-Truidense,KAA Gent
+Belgian Pro League,2027-02-14T12:30:00Z,Lommel SK,Union St.-Gilloise
+Belgian Pro League,2027-02-14T15:00:00Z,Waasland-Beveren,Racing Genk
+Belgian Pro League,2027-02-14T17:30:00Z,Anderlecht,KV Mechelen
+Belgian Pro League,2027-02-14T18:15:00Z,Antwerp,KV Kortrijk
+Belgian Pro League,2027-02-19T19:45:00Z,OH Leuven,Antwerp
+Belgian Pro League,2027-02-20T15:00:00Z,KV Mechelen,Waasland-Beveren
+Belgian Pro League,2027-02-20T17:15:00Z,Club Brugge,Lommel SK
+Belgian Pro League,2027-02-20T19:45:00Z,KV Kortrijk,Racing Genk
+Belgian Pro League,2027-02-20T19:45:00Z,Royal Charleroi SC,Standard Liege
+Belgian Pro League,2027-02-21T12:30:00Z,Union St.-Gilloise,KVC Westerlo
+Belgian Pro League,2027-02-21T15:00:00Z,KAA Gent,RAAL La Louvière
+Belgian Pro League,2027-02-21T17:30:00Z,Zulte-Waregem,Anderlecht
+Belgian Pro League,2027-02-21T18:15:00Z,Sint-Truidense,Cercle Brugge KSV
+Belgian Pro League,2027-02-26T19:45:00Z,Waasland-Beveren,Royal Charleroi SC
+Belgian Pro League,2027-02-27T15:00:00Z,Lommel SK,KV Kortrijk
+Belgian Pro League,2027-02-27T17:15:00Z,Cercle Brugge KSV,OH Leuven
+Belgian Pro League,2027-02-27T19:45:00Z,Antwerp,Zulte-Waregem
+Belgian Pro League,2027-02-27T19:45:00Z,KVC Westerlo,KV Mechelen
+Belgian Pro League,2027-02-28T12:30:00Z,Racing Genk,Union St.-Gilloise
+Belgian Pro League,2027-02-28T15:00:00Z,Standard Liege,KAA Gent
+Belgian Pro League,2027-02-28T17:30:00Z,Anderlecht,Club Brugge
+Belgian Pro League,2027-02-28T18:15:00Z,RAAL La Louvière,Sint-Truidense
+Belgian Pro League,2027-03-05T19:45:00Z,Sint-Truidense,Antwerp
+Belgian Pro League,2027-03-06T15:00:00Z,Club Brugge,Waasland-Beveren
+Belgian Pro League,2027-03-06T17:15:00Z,KV Mechelen,KV Kortrijk
+Belgian Pro League,2027-03-06T19:45:00Z,KVC Westerlo,Anderlecht
+Belgian Pro League,2027-03-06T19:45:00Z,RAAL La Louvière,Lommel SK
+Belgian Pro League,2027-03-07T12:30:00Z,KAA Gent,Royal Charleroi SC
+Belgian Pro League,2027-03-07T15:00:00Z,OH Leuven,Racing Genk
+Belgian Pro League,2027-03-07T17:30:00Z,Union St.-Gilloise,Standard Liege
+Belgian Pro League,2027-03-07T18:15:00Z,Zulte-Waregem,Cercle Brugge KSV
+Belgian Pro League,2027-03-12T19:45:00Z,Standard Liege,KV Mechelen
+Belgian Pro League,2027-03-13T15:00:00Z,KV Kortrijk,OH Leuven
+Belgian Pro League,2027-03-13T17:15:00Z,Royal Charleroi SC,Club Brugge
+Belgian Pro League,2027-03-13T19:45:00Z,Antwerp,RAAL La Louvière
+Belgian Pro League,2027-03-13T19:45:00Z,Waasland-Beveren,KVC Westerlo
+Belgian Pro League,2027-03-14T12:30:00Z,Racing Genk,Sint-Truidense
+Belgian Pro League,2027-03-14T15:00:00Z,Cercle Brugge KSV,Union St.-Gilloise
+Belgian Pro League,2027-03-14T17:30:00Z,Anderlecht,Lommel SK
+Belgian Pro League,2027-03-14T18:15:00Z,KAA Gent,Zulte-Waregem
+Belgian Pro League,2027-03-19T19:45:00Z,KVC Westerlo,Cercle Brugge KSV
+Belgian Pro League,2027-03-20T15:00:00Z,KV Mechelen,Royal Charleroi SC
+Belgian Pro League,2027-03-20T17:15:00Z,Zulte-Waregem,KV Kortrijk
+Belgian Pro League,2027-03-20T19:45:00Z,Lommel SK,Antwerp
+Belgian Pro League,2027-03-20T19:45:00Z,RAAL La Louvière,Racing Genk
+Belgian Pro League,2027-03-21T12:30:00Z,Club Brugge,KAA Gent
+Belgian Pro League,2027-03-21T15:00:00Z,OH Leuven,Union St.-Gilloise
+Belgian Pro League,2027-03-21T17:30:00Z,Anderlecht,Standard Liege
+Belgian Pro League,2027-03-21T18:15:00Z,Sint-Truidense,Waasland-Beveren
 Belgian Pro League,2027-04-03T18:00:00Z,Cercle Brugge KSV,RAAL La Louvière
 Belgian Pro League,2027-04-03T18:00:00Z,KAA Gent,KVC Westerlo
 Belgian Pro League,2027-04-03T18:00:00Z,KV Kortrijk,Club Brugge
@@ -2046,7 +2039,6 @@ Belgian Pro League,2027-05-22T18:00:00Z,RAAL La Louvière,Anderlecht
 Belgian Pro League,2027-05-22T18:00:00Z,Racing Genk,KV Mechelen
 Belgian Pro League,2027-05-22T18:00:00Z,Union St.-Gilloise,Royal Charleroi SC
 Belgian Pro League,2027-05-22T18:00:00Z,Waasland-Beveren,Standard Liege
-Süper Lig,2026-12-11T17:00:00Z,Çorum,Amedspor
 Süper Lig,2026-12-12T10:30:00Z,Erzurumspor,Kasimpasa
 Süper Lig,2026-12-12T13:00:00Z,Alanyaspor,Samsunspor
 Süper Lig,2026-12-12T16:00:00Z,Eyüpspor,Galatasaray
@@ -2323,8 +2315,6 @@ Scottish Premiership,2027-04-10T14:00:00Z,Dundee,Rangers
 Scottish Premiership,2027-04-10T14:00:00Z,Falkirk,St. Mirren
 Scottish Premiership,2027-04-10T14:00:00Z,Hibernian,Heart of Midlothian
 Scottish Premiership,2027-04-10T14:00:00Z,St. Johnstone,Motherwell
-2. Bundesliga,2026-12-11T17:30:00Z,1. FC Magdeburg,1. FC Nürnberg
-2. Bundesliga,2026-12-11T17:30:00Z,DSC Arminia Bielefeld,1. FC Kaiserslautern
 2. Bundesliga,2026-12-12T12:00:00Z,Eintracht Braunschweig,Karlsruher SC
 2. Bundesliga,2026-12-12T12:00:00Z,Hertha BSC,SV Darmstadt 98
 2. Bundesliga,2026-12-12T12:00:00Z,Holstein Kiel,Hannover 96
@@ -2503,11 +2493,6 @@ Scottish Premiership,2027-04-10T14:00:00Z,St. Johnstone,Motherwell
 2. Bundesliga,2027-05-23T13:30:00Z,SV Darmstadt 98,VfL Osnabrück
 2. Bundesliga,2027-05-23T13:30:00Z,VfL Bochum,Holstein Kiel
 2. Bundesliga,2027-05-23T13:30:00Z,VfL Wolfsburg,Dynamo Dresden
-Ligue 2,2026-12-11T19:00:00Z,AS Nancy Lorraine,Clermont Foot 63
-Ligue 2,2026-12-11T19:00:00Z,En Avant Guingamp,Dijon FCO
-Ligue 2,2026-12-11T19:00:00Z,FC Nantes,FC Annecy
-Ligue 2,2026-12-11T19:00:00Z,Stade Lavallois MFC,USL Dunkerque
-Ligue 2,2026-12-11T19:00:00Z,US Boulogne CO,Rodez Aveyron Football
 Ligue 2,2026-12-12T13:00:00Z,Pau FC,AS Saint-Étienne
 Ligue 2,2026-12-12T13:00:00Z,Red Star FC,Grenoble Foot 38
 Ligue 2,2026-12-12T19:00:00Z,FC Metz,Stade de Reims
@@ -2683,8 +2668,6 @@ Ligue 2,2027-05-21T22:00:00Z,Grenoble Foot 38,USL Dunkerque
 Ligue 2,2027-05-21T22:00:00Z,Red Star FC,Clermont Foot 63
 Ligue 2,2027-05-21T22:00:00Z,Stade Lavallois MFC,Rodez Aveyron Football
 Ligue 2,2027-05-21T22:00:00Z,Stade de Reims,US Boulogne CO
-Ekstraklasa,2026-12-11T17:00:00Z,Wisla Plock,Rakow
-Ekstraklasa,2026-12-11T19:30:00Z,Legia,Pogon Szczecin
 Ekstraklasa,2026-12-12T13:45:00Z,Wieczysta Krakow,Radomiak Radom
 Ekstraklasa,2026-12-12T16:30:00Z,Motor Lublin,Widzew Lodz
 Ekstraklasa,2026-12-12T19:15:00Z,Slask Wroclaw,Gornik Zabrze
@@ -2897,7 +2880,6 @@ Chance Liga,2027-04-24T13:00:00Z,Ostrava,Zlin
 Chance Liga,2027-04-24T13:00:00Z,Sigma Olomouc,Jablonec
 Chance Liga,2027-04-24T13:00:00Z,Slovacko,Slavia Prague
 Chance Liga,2027-04-24T13:00:00Z,Sparta Prague,Zbrojovka Brno
-Liga I,2026-12-11T18:00:00Z,U. Cluj,CFR Cluj
 Liga I,2026-12-12T12:30:00Z,Csikszereda M. Ciuc,Farul Constanta
 Liga I,2026-12-12T15:00:00Z,Corvinul,FC Botosani
 Liga I,2026-12-12T18:00:00Z,FCSB,Sepsi Sf. Gheorghe
