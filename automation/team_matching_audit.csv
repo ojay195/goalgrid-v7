@@ -2134,9 +2134,23 @@ UEFA Champions League,2026-04-28,Paris Saint-Germain FC,FC Bayern München,UNMAT
 UEFA Champions League,2026-04-29,Club Atlético de Madrid,Arsenal FC,UNMATCHED_RESULT_TEAM
 UEFA Champions League,2026-05-05,Arsenal FC,Club Atlético de Madrid,UNMATCHED_RESULT_TEAM
 UEFA Champions League,2026-05-06,FC Bayern München,Paris Saint-Germain FC,UNMATCHED_RESULT_TEAM
-Ekstraklasa,2026-09-06,Cracovia,Gornik Zabrze,UNMATCHED_RESULT_TEAM
-Ekstraklasa,2026-09-06,Lech Poznan,Rakow,UNMATCHED_RESULT_TEAM
-Ekstraklasa,2026-09-06,Jagiellonia,Slask Wroclaw,UNMATCHED_RESULT_TEAM
+UEFA Champions League,2026-09-10,Slavia Prague,Lens,UNMATCHED_RESULT_TEAM
+UEFA Champions League,2026-10-13,Sabah FK,Slavia Prague,UNMATCHED_RESULT_TEAM
+UEFA Champions League,2026-10-20,Fenerbahce,Slavia Prague,UNMATCHED_RESULT_TEAM
+UEFA Champions League,2026-11-04,Slavia Prague,Arsenal,UNMATCHED_RESULT_TEAM
+UEFA Champions League,2026-11-25,Slavia Prague,Villarreal,UNMATCHED_RESULT_TEAM
+UEFA Champions League,2026-12-08,Bayern Munich,Slavia Prague,UNMATCHED_RESULT_TEAM
+UEFA Europa League,2026-09-16,Ararat-Armenia,Sparta Prague,UNMATCHED_RESULT_TEAM
+UEFA Europa League,2026-10-15,Sparta Prague,Lillestrom,UNMATCHED_RESULT_TEAM
+UEFA Europa League,2026-10-22,Olympiacos,Sparta Prague,UNMATCHED_RESULT_TEAM
+UEFA Europa League,2026-11-05,Sparta Prague,AFC Bournemouth,UNMATCHED_RESULT_TEAM
+UEFA Europa League,2026-11-26,Sparta Prague,AZ Alkmaar,UNMATCHED_RESULT_TEAM
+UEFA Europa League,2026-12-10,RB Salzburg,Sparta Prague,UNMATCHED_RESULT_TEAM
+UEFA Conference League,2026-10-15,Sint-Truidense,Iberia 1999,UNMATCHED_RESULT_TEAM
+UEFA Conference League,2026-10-22,Iberia 1999,Mjällby AIF,UNMATCHED_RESULT_TEAM
+UEFA Conference League,2026-11-05,F.C. København,Iberia 1999,UNMATCHED_RESULT_TEAM
+UEFA Conference League,2026-11-26,Iberia 1999,Getafe,UNMATCHED_RESULT_TEAM
+UEFA Conference League,2026-12-10,Iberia 1999,Red Star Belgrade,UNMATCHED_RESULT_TEAM
 Ekstraklasa,2026-09-07,Wieczysta Krakow,Zaglebie,UNMATCHED_RESULT_TEAM
 Ekstraklasa,2026-09-07,Pogon Szczecin,Wisla Plock,UNMATCHED_RESULT_TEAM
 Ekstraklasa,2026-09-11,Rakow,Motor Lublin,UNMATCHED_RESULT_TEAM
@@ -2239,6 +2253,8 @@ Ekstraklasa,2026-12-12,Motor Lublin,Widzew Lodz,UNMATCHED_RESULT_TEAM
 Ekstraklasa,2026-12-12,Slask Wroclaw,Gornik Zabrze,UNMATCHED_RESULT_TEAM
 Ekstraklasa,2026-12-13,Korona Kielce,Jagiellonia,UNMATCHED_RESULT_TEAM
 Ekstraklasa,2026-12-13,Cracovia,Lech Poznan,UNMATCHED_RESULT_TEAM
+Ekstraklasa,2026-12-13,GKS Katowice,Wisla,UNMATCHED_RESULT_TEAM
+Ekstraklasa,2026-12-14,Piast Gliwice,Zaglebie,UNMATCHED_RESULT_TEAM
 Chance Liga,2026-08-29,FK Pardubice,Artis Brno,UNMATCHED_RESULT_TEAM
 Chance Liga,2026-08-29,Zbrojovka Brno,Zlin,UNMATCHED_RESULT_TEAM
 Chance Liga,2026-08-29,Ostrava,Sigma Olomouc,UNMATCHED_RESULT_TEAM
@@ -2343,8 +2359,8 @@ Chance Liga,2026-12-12,Artis Brno,Ostrava,UNMATCHED_RESULT_TEAM
 Chance Liga,2026-12-12,Mlada Boleslav,FK Pardubice,UNMATCHED_RESULT_TEAM
 Chance Liga,2026-12-12,Hradec Kralove,Zbrojovka Brno,UNMATCHED_RESULT_TEAM
 Chance Liga,2026-12-13,Sigma Olomouc,Slovacko,UNMATCHED_RESULT_TEAM
-Liga I,2026-08-24,FC Botosani,Csikszereda M. Ciuc,UNMATCHED_RESULT_TEAM
-Liga I,2026-08-24,Otelul,FC Arges,UNMATCHED_RESULT_TEAM
+Chance Liga,2026-12-13,Slavia Prague,Liberec,UNMATCHED_RESULT_TEAM
+Chance Liga,2026-12-14,Teplice,Sparta Prague,UNMATCHED_RESULT_TEAM
 Liga I,2026-08-28,FC Voluntari,Otelul,UNMATCHED_RESULT_TEAM
 Liga I,2026-08-28,U. Cluj,Petrolul,UNMATCHED_RESULT_TEAM
 Liga I,2026-08-29,Csikszereda M. Ciuc,CFR Cluj,UNMATCHED_RESULT_TEAM
@@ -2446,6 +2462,15 @@ Liga I,2026-12-11,U. Cluj,CFR Cluj,UNMATCHED_RESULT_TEAM
 Liga I,2026-12-12,Csikszereda M. Ciuc,Farul Constanta,UNMATCHED_RESULT_TEAM
 Liga I,2026-12-12,Corvinul,FC Botosani,UNMATCHED_RESULT_TEAM
 Liga I,2026-12-12,FCSB,Sepsi Sf. Gheorghe,UNMATCHED_RESULT_TEAM
+Liga I,2026-12-13,FC Voluntari,Dinamo Bucuresti,UNMATCHED_RESULT_TEAM
+Liga I,2026-12-13,FC Rapid Bucuresti,UTA Arad,UNMATCHED_RESULT_TEAM
+Liga I,2026-12-14,Otelul,Petrolul,UNMATCHED_RESULT_TEAM
+UEFA Champions League,2027-01-19T20:00:00Z,Slavia Prague,,UNMATCHED_FIXTURE_TEAM
+UEFA Champions League,2027-01-27T20:00:00Z,Slavia Prague,,UNMATCHED_FIXTURE_TEAM
+UEFA Europa League,2027-01-21T20:00:00Z,Sparta Prague,,UNMATCHED_FIXTURE_TEAM
+UEFA Europa League,2027-01-28T20:00:00Z,Sparta Prague,,UNMATCHED_FIXTURE_TEAM
+UEFA Europa League,2027-01-28T20:00:00Z,Stade Rennais,,UNMATCHED_FIXTURE_TEAM
+UEFA Conference League,2026-12-17T20:00:00Z,Iberia 1999,,UNMATCHED_FIXTURE_TEAM
 Ekstraklasa,2026-12-16T19:00:00Z,Jagiellonia,,UNMATCHED_FIXTURE_TEAM
 Ekstraklasa,2026-12-16T19:00:00Z,Pogon Szczecin,,UNMATCHED_FIXTURE_TEAM
 Ekstraklasa,2026-12-17T19:00:00Z,Wisla Plock,,UNMATCHED_FIXTURE_TEAM
