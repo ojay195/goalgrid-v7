@@ -2571,7 +2571,6 @@ Ligue 2,2027-05-21T22:00:00Z,Grenoble Foot 38,USL Dunkerque,PREDICTED,AWAY,0.295
 Ligue 2,2027-05-21T22:00:00Z,Red Star FC,Clermont Foot 63,PREDICTED,AWAY,0.3528,0.2525,0.3948,0.3948,0.7123,0.4964,0.307,0.5547,1-1,1.354,1.447,135,7,7
 Ligue 2,2027-05-21T22:00:00Z,Stade Lavallois MFC,Rodez Aveyron Football,PREDICTED,AWAY,0.3786,0.2209,0.4006,0.4006,0.7375,0.4964,0.3486,0.5547,1-1,1.75,1.804,135,8,8
 Ligue 2,2027-05-21T22:00:00Z,Stade de Reims,US Boulogne CO,PREDICTED,HOME,0.4544,0.2816,0.2639,0.4544,0.6836,0.4964,0.2768,0.5547,1-0,1.31,0.926,135,7,7
-Ekstraklasa,2026-12-16T19:00:00Z,Jagiellonia,Pogon Szczecin,UNMATCHED_TEAM_NAME,,,,,,,,,,,,,0,0,0
 Ekstraklasa,2026-12-17T19:00:00Z,Wisla Plock,Lech Poznan,UNMATCHED_TEAM_NAME,,,,,,,,,,,,,0,0,0
 Ekstraklasa,2027-01-29T17:00:00Z,Radomiak Radom,GKS Katowice,UNMATCHED_TEAM_NAME,,,,,,,,,,,,,0,0,0
 Ekstraklasa,2027-01-29T19:30:00Z,Wisla,Piast Gliwice,UNMATCHED_TEAM_NAME,,,,,,,,,,,,,0,0,0
@@ -2681,6 +2680,15 @@ Ekstraklasa,2027-04-23T16:00:00Z,Pogon Szczecin,Rakow,UNMATCHED_TEAM_NAME,,,,,,,
 Ekstraklasa,2027-04-23T16:00:00Z,Slask Wroclaw,Radomiak Radom,UNMATCHED_TEAM_NAME,,,,,,,,,,,,,0,0,0
 Ekstraklasa,2027-04-23T16:00:00Z,Widzew Lodz,GKS Katowice,UNMATCHED_TEAM_NAME,,,,,,,,,,,,,0,0,0
 Ekstraklasa,2027-04-23T16:00:00Z,Wisla,Lech Poznan,UNMATCHED_TEAM_NAME,,,,,,,,,,,,,0,0,0
+Ekstraklasa,2027-05-01T16:00:00Z,Cracovia,Wisla,UNMATCHED_TEAM_NAME,,,,,,,,,,,,,0,0,0
+Ekstraklasa,2027-05-01T16:00:00Z,GKS Katowice,Jagiellonia,UNMATCHED_TEAM_NAME,,,,,,,,,,,,,0,0,0
+Ekstraklasa,2027-05-01T16:00:00Z,Piast Gliwice,Slask Wroclaw,UNMATCHED_TEAM_NAME,,,,,,,,,,,,,0,0,0
+Ekstraklasa,2027-05-01T16:00:00Z,Pogon Szczecin,Widzew Lodz,UNMATCHED_TEAM_NAME,,,,,,,,,,,,,0,0,0
+Ekstraklasa,2027-05-01T16:00:00Z,Radomiak Radom,Korona Kielce,UNMATCHED_TEAM_NAME,,,,,,,,,,,,,0,0,0
+Ekstraklasa,2027-05-01T16:00:00Z,Rakow,Legia,UNMATCHED_TEAM_NAME,,,,,,,,,,,,,0,0,0
+Ekstraklasa,2027-05-01T16:00:00Z,Wieczysta Krakow,Gornik Zabrze,UNMATCHED_TEAM_NAME,,,,,,,,,,,,,0,0,0
+Ekstraklasa,2027-05-01T16:00:00Z,Wisla Plock,Motor Lublin,UNMATCHED_TEAM_NAME,,,,,,,,,,,,,0,0,0
+Ekstraklasa,2027-05-01T16:00:00Z,Zaglebie,Lech Poznan,UNMATCHED_TEAM_NAME,,,,,,,,,,,,,0,0,0
 Chance Liga,2027-01-30T14:00:00Z,Bohemians,Slavia Prague,UNMATCHED_TEAM_NAME,,,,,,,,,,,,,0,0,0
 Chance Liga,2027-01-30T14:00:00Z,FK Pardubice,Sigma Olomouc,UNMATCHED_TEAM_NAME,,,,,,,,,,,,,0,0,0
 Chance Liga,2027-01-30T14:00:00Z,Liberec,Zlin,UNMATCHED_TEAM_NAME,,,,,,,,,,,,,0,0,0
@@ -2777,6 +2785,8 @@ Chance Liga,2027-04-24T13:00:00Z,Ostrava,Zlin,UNMATCHED_TEAM_NAME,,,,,,,,,,,,,0,
 Chance Liga,2027-04-24T13:00:00Z,Sigma Olomouc,Jablonec,UNMATCHED_TEAM_NAME,,,,,,,,,,,,,0,0,0
 Chance Liga,2027-04-24T13:00:00Z,Slovacko,Slavia Prague,UNMATCHED_TEAM_NAME,,,,,,,,,,,,,0,0,0
 Chance Liga,2027-04-24T13:00:00Z,Sparta Prague,Zbrojovka Brno,UNMATCHED_TEAM_NAME,,,,,,,,,,,,,0,0,0
+Chance Liga,2027-04-30T13:00:00Z,Jablonec,Bohemians,UNMATCHED_TEAM_NAME,,,,,,,,,,,,,0,0,0
+Chance Liga,2027-04-30T15:00:00Z,Zlin,Plzen,UNMATCHED_TEAM_NAME,,,,,,,,,,,,,0,0,0
 Liga I,2026-12-18T15:00:00Z,Farul Constanta,FC Arges,UNMATCHED_TEAM_NAME,,,,,,,,,,,,,0,0,0
 Liga I,2026-12-18T18:00:00Z,CFR Cluj,Corvinul,UNMATCHED_TEAM_NAME,,,,,,,,,,,,,0,0,0
 Liga I,2026-12-19T11:30:00Z,Sepsi Sf. Gheorghe,Csikszereda M. Ciuc,UNMATCHED_TEAM_NAME,,,,,,,,,,,,,0,0,0

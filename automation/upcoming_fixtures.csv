@@ -2571,7 +2571,6 @@ Ligue 2,2027-05-21T22:00:00Z,Grenoble Foot 38,USL Dunkerque
 Ligue 2,2027-05-21T22:00:00Z,Red Star FC,Clermont Foot 63
 Ligue 2,2027-05-21T22:00:00Z,Stade Lavallois MFC,Rodez Aveyron Football
 Ligue 2,2027-05-21T22:00:00Z,Stade de Reims,US Boulogne CO
-Ekstraklasa,2026-12-16T19:00:00Z,Jagiellonia,Pogon Szczecin
 Ekstraklasa,2026-12-17T19:00:00Z,Wisla Plock,Lech Poznan
 Ekstraklasa,2027-01-29T17:00:00Z,Radomiak Radom,GKS Katowice
 Ekstraklasa,2027-01-29T19:30:00Z,Wisla,Piast Gliwice
@@ -2681,6 +2680,15 @@ Ekstraklasa,2027-04-23T16:00:00Z,Pogon Szczecin,Rakow
 Ekstraklasa,2027-04-23T16:00:00Z,Slask Wroclaw,Radomiak Radom
 Ekstraklasa,2027-04-23T16:00:00Z,Widzew Lodz,GKS Katowice
 Ekstraklasa,2027-04-23T16:00:00Z,Wisla,Lech Poznan
+Ekstraklasa,2027-05-01T16:00:00Z,Cracovia,Wisla
+Ekstraklasa,2027-05-01T16:00:00Z,GKS Katowice,Jagiellonia
+Ekstraklasa,2027-05-01T16:00:00Z,Piast Gliwice,Slask Wroclaw
+Ekstraklasa,2027-05-01T16:00:00Z,Pogon Szczecin,Widzew Lodz
+Ekstraklasa,2027-05-01T16:00:00Z,Radomiak Radom,Korona Kielce
+Ekstraklasa,2027-05-01T16:00:00Z,Rakow,Legia
+Ekstraklasa,2027-05-01T16:00:00Z,Wieczysta Krakow,Gornik Zabrze
+Ekstraklasa,2027-05-01T16:00:00Z,Wisla Plock,Motor Lublin
+Ekstraklasa,2027-05-01T16:00:00Z,Zaglebie,Lech Poznan
 Chance Liga,2027-01-30T14:00:00Z,Bohemians,Slavia Prague
 Chance Liga,2027-01-30T14:00:00Z,FK Pardubice,Sigma Olomouc
 Chance Liga,2027-01-30T14:00:00Z,Liberec,Zlin
@@ -2777,6 +2785,8 @@ Chance Liga,2027-04-24T13:00:00Z,Ostrava,Zlin
 Chance Liga,2027-04-24T13:00:00Z,Sigma Olomouc,Jablonec
 Chance Liga,2027-04-24T13:00:00Z,Slovacko,Slavia Prague
 Chance Liga,2027-04-24T13:00:00Z,Sparta Prague,Zbrojovka Brno
+Chance Liga,2027-04-30T13:00:00Z,Jablonec,Bohemians
+Chance Liga,2027-04-30T15:00:00Z,Zlin,Plzen
 Liga I,2026-12-18T15:00:00Z,Farul Constanta,FC Arges
 Liga I,2026-12-18T18:00:00Z,CFR Cluj,Corvinul
 Liga I,2026-12-19T11:30:00Z,Sepsi Sf. Gheorghe,Csikszereda M. Ciuc
