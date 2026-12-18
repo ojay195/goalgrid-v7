@@ -1766,25 +1766,6 @@ UEFA Europa League,2027-01-28T20:00:00Z,Sunderland,Levski Sofia,Sunderland,Levsk
 UEFA Europa League,2027-01-28T20:00:00Z,Torreense,Olympiacos,Torreense,Olympiacos,3,3,INSUFFICIENT_HISTORY,YES
 UEFA Europa League,2027-01-28T20:00:00Z,Union SG,Celtic,Union SG,Celtic,3,3,INSUFFICIENT_HISTORY,YES
 UEFA Europa League,2027-01-28T20:00:00Z,Viktoria Plzen,Jagiellonia,Viktoria Plzen,Jagiellonia,4,3,INSUFFICIENT_HISTORY,YES
-UEFA Conference League,2026-12-17T20:00:00Z,Ajax,Getafe,Ajax,Getafe,2,2,INSUFFICIENT_HISTORY,YES
-UEFA Conference League,2026-12-17T20:00:00Z,Atalanta,Mjällby,Atalanta BC,Mjällby,2,2,INSUFFICIENT_HISTORY,YES
-UEFA Conference League,2026-12-17T20:00:00Z,Borac,Riga,Borac,Riga,2,2,INSUFFICIENT_HISTORY,YES
-UEFA Conference League,2026-12-17T20:00:00Z,Braga,Egnatia,Braga,Egnatia,2,2,INSUFFICIENT_HISTORY,YES
-UEFA Conference League,2026-12-17T20:00:00Z,CSKA Sofia,Thun,CSKA Sofia,Thun,2,2,INSUFFICIENT_HISTORY,YES
-UEFA Conference League,2026-12-17T20:00:00Z,Crvena Zvezda,Trabzonspor,Crvena Zvezda,Trabzonspor,2,2,INSUFFICIENT_HISTORY,YES
-UEFA Conference League,2026-12-17T20:00:00Z,Gent,Brann,Gent,Brann,2,2,INSUFFICIENT_HISTORY,YES
-UEFA Conference League,2026-12-17T20:00:00Z,Inter Escaldes,Aarhus,Inter Escaldes,Aarhus,2,2,INSUFFICIENT_HISTORY,YES
-UEFA Conference League,2026-12-17T20:00:00Z,Jablonec,Iberia Tbilisi,Jablonec,Iberia Tbilisi,2,2,INSUFFICIENT_HISTORY,YES
-UEFA Conference League,2026-12-17T20:00:00Z,Jablonec,Iberia 1999,Jablonec,,0,0,UNMATCHED_TEAM_NAME,YES
-UEFA Conference League,2026-12-17T20:00:00Z,Kauno Žalgiris,Freiburg,Kauno Žalgiris,Freiburg,2,2,INSUFFICIENT_HISTORY,YES
-UEFA Conference League,2026-12-17T20:00:00Z,Lugano,Sint-Truidense,Lugano,Sint-Truidense,2,2,INSUFFICIENT_HISTORY,YES
-UEFA Conference League,2026-12-17T20:00:00Z,Midtjylland,Hajduk Split,Midtjylland,Hajduk Split,2,2,INSUFFICIENT_HISTORY,YES
-UEFA Conference League,2026-12-17T20:00:00Z,Monaco,L. Red Imps,Monaco,L. Red Imps,2,2,INSUFFICIENT_HISTORY,YES
-UEFA Conference League,2026-12-17T20:00:00Z,Nordsjælland,KuPS Kuopio,Nordsjælland,KuPS Kuopio,2,2,INSUFFICIENT_HISTORY,YES
-UEFA Conference League,2026-12-17T20:00:00Z,Pafos,Hearts,Pafos,Hearts,2,2,INSUFFICIENT_HISTORY,YES
-UEFA Conference League,2026-12-17T20:00:00Z,Panathinaikos,Brighton,Panathinaikos,Brighton,2,2,INSUFFICIENT_HISTORY,YES
-UEFA Conference League,2026-12-17T20:00:00Z,Twente,Kairat Almaty,Twente,Kairat Almaty,2,2,INSUFFICIENT_HISTORY,YES
-UEFA Conference League,2026-12-17T20:00:00Z,U. Craiova,Copenhagen,U. Craiova,Copenhagen,2,2,INSUFFICIENT_HISTORY,YES
 Belgian Pro League,2026-12-18T19:45:00Z,Antwerp,OH Leuven,Antwerp,OH Leuven,7,7,READY,YES
 Belgian Pro League,2026-12-19T15:00:00Z,Waasland-Beveren,KV Mechelen,Waasland-Beveren,KV Mechelen,7,7,READY,YES
 Belgian Pro League,2026-12-19T17:15:00Z,Cercle Brugge KSV,Zulte-Waregem,Cercle Brugge KSV,Zulte-Waregem,7,7,READY,YES
@@ -2571,7 +2552,6 @@ Ligue 2,2027-05-21T22:00:00Z,Grenoble Foot 38,USL Dunkerque,Grenoble Foot 38,USL
 Ligue 2,2027-05-21T22:00:00Z,Red Star FC,Clermont Foot 63,Red Star FC,Clermont Foot 63,7,7,READY,YES
 Ligue 2,2027-05-21T22:00:00Z,Stade Lavallois MFC,Rodez Aveyron Football,Stade Lavallois MFC,Rodez Aveyron Football,8,8,READY,YES
 Ligue 2,2027-05-21T22:00:00Z,Stade de Reims,US Boulogne CO,Stade DE Reims,US Boulogne CO,7,7,READY,YES
-Ekstraklasa,2026-12-17T19:00:00Z,Wisla Plock,Lech Poznan,,,0,0,UNMATCHED_TEAM_NAME,YES
 Ekstraklasa,2027-01-29T17:00:00Z,Radomiak Radom,GKS Katowice,,,0,0,UNMATCHED_TEAM_NAME,YES
 Ekstraklasa,2027-01-29T19:30:00Z,Wisla,Piast Gliwice,,,0,0,UNMATCHED_TEAM_NAME,YES
 Ekstraklasa,2027-01-30T13:45:00Z,Gornik Zabrze,Korona Kielce,,,0,0,UNMATCHED_TEAM_NAME,YES
