@@ -1,13 +1,4 @@
 league,date,home,away
-Premier League,2026-12-19T12:30:00Z,Brentford,Newcastle
-Premier League,2026-12-19T15:00:00Z,Bournemouth,Coventry
-Premier League,2026-12-19T15:00:00Z,Leeds,Fulham
-Premier League,2026-12-19T15:00:00Z,Man City,Hull
-Premier League,2026-12-19T17:30:00Z,Liverpool,Spurs
-Premier League,2026-12-20T14:00:00Z,Brighton,Ipswich
-Premier League,2026-12-20T14:00:00Z,Nott'm Forest,Everton
-Premier League,2026-12-20T14:00:00Z,Sunderland,Crystal Palace
-Premier League,2026-12-20T16:30:00Z,Arsenal,Man Utd
 Premier League,2026-12-21T20:00:00Z,Chelsea,Aston Villa
 Premier League,2026-12-26T12:30:00Z,Aston Villa,Leeds
 Premier League,2026-12-26T15:00:00Z,Everton,Sunderland
@@ -229,15 +220,6 @@ Premier League,2027-05-30T15:00:00Z,Ipswich,Everton
 Premier League,2027-05-30T15:00:00Z,Liverpool,Bournemouth
 Premier League,2027-05-30T15:00:00Z,Man Utd,Fulham
 Premier League,2027-05-30T15:00:00Z,Sunderland,Man City
-La Liga,2026-12-19T13:00:00Z,Sevilla FC,R. Racing Club
-La Liga,2026-12-19T15:15:00Z,Valencia CF,RCD Espanyol de Barcelona
-La Liga,2026-12-19T17:30:00Z,CA Osasuna,Villarreal CF
-La Liga,2026-12-19T20:00:00Z,FC Barcelona,Real Sociedad
-La Liga,2026-12-20T13:00:00Z,Rayo Vallecano,Málaga CF
-La Liga,2026-12-20T15:15:00Z,Celta,Atlético de Madrid
-La Liga,2026-12-20T17:30:00Z,Deportivo Alavés,Elche CF
-La Liga,2026-12-20T17:30:00Z,Getafe CF,Levante UD
-La Liga,2026-12-20T20:00:00Z,RC Deportivo,Real Madrid
 La Liga,2026-12-21T20:00:00Z,Athletic Club,Real Betis
 La Liga,2027-01-02T13:00:00Z,Rayo Vallecano,Atlético de Madrid
 La Liga,2027-01-02T15:15:00Z,Levante UD,Valencia CF
@@ -249,16 +231,16 @@ La Liga,2027-01-03T17:30:00Z,Málaga CF,Elche CF
 La Liga,2027-01-03T17:30:00Z,R. Racing Club,Athletic Club
 La Liga,2027-01-03T20:00:00Z,Celta,RC Deportivo
 La Liga,2027-01-04T20:00:00Z,Real Betis,Deportivo Alavés
-La Liga,2027-01-10T00:00:00Z,Athletic Club,Villarreal CF
-La Liga,2027-01-10T00:00:00Z,Atlético de Madrid,R. Racing Club
-La Liga,2027-01-10T00:00:00Z,CA Osasuna,FC Barcelona
-La Liga,2027-01-10T00:00:00Z,Deportivo Alavés,Real Sociedad
-La Liga,2027-01-10T00:00:00Z,Elche CF,Getafe CF
-La Liga,2027-01-10T00:00:00Z,RC Deportivo,Rayo Vallecano
-La Liga,2027-01-10T00:00:00Z,RCD Espanyol de Barcelona,Real Betis
-La Liga,2027-01-10T00:00:00Z,Real Madrid,Levante UD
-La Liga,2027-01-10T00:00:00Z,Sevilla FC,Celta
-La Liga,2027-01-10T00:00:00Z,Valencia CF,Málaga CF
+La Liga,2027-01-08T20:00:00Z,Elche CF,Getafe CF
+La Liga,2027-01-09T13:00:00Z,Atlético de Madrid,R. Racing Club
+La Liga,2027-01-09T15:15:00Z,RC Deportivo,Rayo Vallecano
+La Liga,2027-01-09T17:30:00Z,Valencia CF,Málaga CF
+La Liga,2027-01-09T20:00:00Z,Real Madrid,Levante UD
+La Liga,2027-01-10T13:00:00Z,Deportivo Alavés,Real Sociedad
+La Liga,2027-01-10T15:15:00Z,RCD Espanyol de Barcelona,Real Betis
+La Liga,2027-01-10T17:30:00Z,Athletic Club,Villarreal CF
+La Liga,2027-01-10T20:00:00Z,CA Osasuna,FC Barcelona
+La Liga,2027-01-11T20:00:00Z,Sevilla FC,Celta
 La Liga,2027-01-17T00:00:00Z,Atlético de Madrid,Real Sociedad
 La Liga,2027-01-17T00:00:00Z,Celta,Valencia CF
 La Liga,2027-01-17T00:00:00Z,FC Barcelona,Elche CF
@@ -447,14 +429,6 @@ La Liga,2027-05-30T00:00:00Z,RCD Espanyol de Barcelona,Deportivo Alavés
 La Liga,2027-05-30T00:00:00Z,Real Betis,Atlético de Madrid
 La Liga,2027-05-30T00:00:00Z,Real Madrid,RC Deportivo
 La Liga,2027-05-30T00:00:00Z,Real Sociedad,Villarreal CF
-Bundesliga,2026-12-19T14:30:00Z,1. FSV Mainz 05,1. FC Köln
-Bundesliga,2026-12-19T14:30:00Z,Bayer 04 Leverkusen,Eintracht Frankfurt
-Bundesliga,2026-12-19T14:30:00Z,FC Augsburg,SC Paderborn 07
-Bundesliga,2026-12-19T14:30:00Z,SV 07 Elversberg,Hamburger SV
-Bundesliga,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund
-Bundesliga,2026-12-20T14:30:00Z,SC Freiburg,VfB Stuttgart
-Bundesliga,2026-12-20T16:30:00Z,1. FC Union Berlin,TSG Hoffenheim
-Bundesliga,2026-12-20T18:30:00Z,FC Schalke 04,Borussia Mönchengladbach
 Bundesliga,2027-01-08T19:30:00Z,Borussia Dortmund,1. FSV Mainz 05
 Bundesliga,2027-01-09T14:30:00Z,1. FC Köln,SC Freiburg
 Bundesliga,2027-01-09T14:30:00Z,Eintracht Frankfurt,FC Schalke 04
@@ -491,42 +465,42 @@ Bundesliga,2027-01-23T17:30:00Z,Hamburger SV,Borussia Dortmund
 Bundesliga,2027-01-24T14:30:00Z,Eintracht Frankfurt,1. FC Union Berlin
 Bundesliga,2027-01-24T16:30:00Z,Bayer 04 Leverkusen,SV 07 Elversberg
 Bundesliga,2027-01-24T18:30:00Z,TSG Hoffenheim,1. FC Köln
-Bundesliga,2027-01-30T14:30:00Z,1. FC Köln,VfB Stuttgart
-Bundesliga,2027-01-30T14:30:00Z,1. FC Union Berlin,Bayer 04 Leverkusen
+Bundesliga,2027-01-29T19:30:00Z,FC Augsburg,Eintracht Frankfurt
 Bundesliga,2027-01-30T14:30:00Z,1. FSV Mainz 05,Hamburger SV
-Bundesliga,2027-01-30T14:30:00Z,Borussia Dortmund,TSG Hoffenheim
-Bundesliga,2027-01-30T14:30:00Z,FC Augsburg,Eintracht Frankfurt
-Bundesliga,2027-01-30T14:30:00Z,FC Bayern München,FC Schalke 04
 Bundesliga,2027-01-30T14:30:00Z,RB Leipzig,SV Werder Bremen
 Bundesliga,2027-01-30T14:30:00Z,SC Freiburg,SC Paderborn 07
 Bundesliga,2027-01-30T14:30:00Z,SV 07 Elversberg,Borussia Mönchengladbach
+Bundesliga,2027-01-30T17:30:00Z,FC Bayern München,FC Schalke 04
+Bundesliga,2027-01-31T14:30:00Z,1. FC Union Berlin,Bayer 04 Leverkusen
+Bundesliga,2027-01-31T16:30:00Z,Borussia Dortmund,TSG Hoffenheim
+Bundesliga,2027-01-31T18:30:00Z,1. FC Köln,VfB Stuttgart
+Bundesliga,2027-02-05T19:30:00Z,SV Werder Bremen,1. FC Köln
 Bundesliga,2027-02-06T14:30:00Z,Bayer 04 Leverkusen,FC Augsburg
 Bundesliga,2027-02-06T14:30:00Z,Borussia Mönchengladbach,SC Freiburg
 Bundesliga,2027-02-06T14:30:00Z,Eintracht Frankfurt,1. FSV Mainz 05
-Bundesliga,2027-02-06T14:30:00Z,FC Bayern München,SV 07 Elversberg
 Bundesliga,2027-02-06T14:30:00Z,FC Schalke 04,1. FC Union Berlin
-Bundesliga,2027-02-06T14:30:00Z,Hamburger SV,RB Leipzig
-Bundesliga,2027-02-06T14:30:00Z,SC Paderborn 07,Borussia Dortmund
-Bundesliga,2027-02-06T14:30:00Z,SV Werder Bremen,1. FC Köln
 Bundesliga,2027-02-06T14:30:00Z,VfB Stuttgart,TSG Hoffenheim
-Bundesliga,2027-02-13T14:30:00Z,1. FC Köln,Hamburger SV
+Bundesliga,2027-02-06T17:30:00Z,Hamburger SV,RB Leipzig
+Bundesliga,2027-02-07T14:30:00Z,FC Bayern München,SV 07 Elversberg
+Bundesliga,2027-02-07T16:30:00Z,SC Paderborn 07,Borussia Dortmund
+Bundesliga,2027-02-12T19:30:00Z,SV 07 Elversberg,FC Schalke 04
 Bundesliga,2027-02-13T14:30:00Z,1. FC Union Berlin,FC Bayern München
 Bundesliga,2027-02-13T14:30:00Z,1. FSV Mainz 05,Borussia Mönchengladbach
 Bundesliga,2027-02-13T14:30:00Z,Borussia Dortmund,VfB Stuttgart
-Bundesliga,2027-02-13T14:30:00Z,FC Augsburg,SV Werder Bremen
 Bundesliga,2027-02-13T14:30:00Z,RB Leipzig,Bayer 04 Leverkusen
-Bundesliga,2027-02-13T14:30:00Z,SC Freiburg,Eintracht Frankfurt
-Bundesliga,2027-02-13T14:30:00Z,SV 07 Elversberg,FC Schalke 04
 Bundesliga,2027-02-13T14:30:00Z,TSG Hoffenheim,SC Paderborn 07
-Bundesliga,2027-02-20T14:30:00Z,Bayer 04 Leverkusen,1. FSV Mainz 05
-Bundesliga,2027-02-20T14:30:00Z,Borussia Mönchengladbach,1. FC Köln
-Bundesliga,2027-02-20T14:30:00Z,Eintracht Frankfurt,RB Leipzig
+Bundesliga,2027-02-13T17:30:00Z,1. FC Köln,Hamburger SV
+Bundesliga,2027-02-14T14:30:00Z,FC Augsburg,SV Werder Bremen
+Bundesliga,2027-02-14T16:30:00Z,SC Freiburg,Eintracht Frankfurt
+Bundesliga,2027-02-19T19:30:00Z,FC Schalke 04,SC Freiburg
 Bundesliga,2027-02-20T14:30:00Z,FC Bayern München,FC Augsburg
-Bundesliga,2027-02-20T14:30:00Z,FC Schalke 04,SC Freiburg
-Bundesliga,2027-02-20T14:30:00Z,Hamburger SV,TSG Hoffenheim
 Bundesliga,2027-02-20T14:30:00Z,SV 07 Elversberg,1. FC Union Berlin
 Bundesliga,2027-02-20T14:30:00Z,SV Werder Bremen,Borussia Dortmund
 Bundesliga,2027-02-20T14:30:00Z,VfB Stuttgart,SC Paderborn 07
+Bundesliga,2027-02-20T17:30:00Z,Eintracht Frankfurt,RB Leipzig
+Bundesliga,2027-02-21T14:30:00Z,Borussia Mönchengladbach,1. FC Köln
+Bundesliga,2027-02-21T16:30:00Z,Hamburger SV,TSG Hoffenheim
+Bundesliga,2027-02-21T18:30:00Z,Bayer 04 Leverkusen,1. FSV Mainz 05
 Bundesliga,2027-02-27T14:30:00Z,1. FC Köln,Eintracht Frankfurt
 Bundesliga,2027-02-27T14:30:00Z,1. FSV Mainz 05,FC Schalke 04
 Bundesliga,2027-02-27T14:30:00Z,Borussia Dortmund,1. FC Union Berlin
@@ -635,14 +609,6 @@ Bundesliga,2027-05-22T13:30:00Z,FC Schalke 04,Bayer 04 Leverkusen
 Bundesliga,2027-05-22T13:30:00Z,RB Leipzig,TSG Hoffenheim
 Bundesliga,2027-05-22T13:30:00Z,SC Freiburg,Borussia Dortmund
 Bundesliga,2027-05-22T13:30:00Z,SV 07 Elversberg,SV Werder Bremen
-Serie A,2026-12-19T14:00:00Z,Sassuolo,Parma
-Serie A,2026-12-19T17:00:00Z,Milan,Como
-Serie A,2026-12-19T19:45:00Z,Roma,Juventus
-Serie A,2026-12-20T11:30:00Z,Fiorentina,Bologna
-Serie A,2026-12-20T14:00:00Z,Torino,Cagliari
-Serie A,2026-12-20T14:00:00Z,Venezia,Monza
-Serie A,2026-12-20T17:00:00Z,Genoa,Udinese
-Serie A,2026-12-20T19:45:00Z,Atalanta,Napoli
 Serie A,2027-01-02T11:30:00Z,Cagliari,Genoa
 Serie A,2027-01-02T14:00:00Z,Fiorentina,Lazio
 Serie A,2027-01-02T14:00:00Z,Torino,Venezia
@@ -673,26 +639,26 @@ Serie A,2027-01-10T17:00:00Z,Torino,Atalanta
 Serie A,2027-01-10T19:45:00Z,Internazionale,Juventus
 Serie A,2027-01-11T17:30:00Z,Cagliari,Sassuolo
 Serie A,2027-01-11T19:45:00Z,Udinese,Napoli
-Serie A,2027-01-17T00:00:00Z,Atalanta,Roma
-Serie A,2027-01-17T00:00:00Z,Cagliari,Como
-Serie A,2027-01-17T00:00:00Z,Juventus,Genoa
-Serie A,2027-01-17T00:00:00Z,Lazio,Bologna
-Serie A,2027-01-17T00:00:00Z,Lecce,Udinese
-Serie A,2027-01-17T00:00:00Z,Milan,Torino
-Serie A,2027-01-17T00:00:00Z,Napoli,Fiorentina
-Serie A,2027-01-17T00:00:00Z,Parma,Internazionale
-Serie A,2027-01-17T00:00:00Z,Sassuolo,Monza
-Serie A,2027-01-17T00:00:00Z,Venezia,Frosinone
-Serie A,2027-01-24T00:00:00Z,Bologna,Atalanta
-Serie A,2027-01-24T00:00:00Z,Como,Napoli
-Serie A,2027-01-24T00:00:00Z,Fiorentina,Sassuolo
-Serie A,2027-01-24T00:00:00Z,Frosinone,Milan
-Serie A,2027-01-24T00:00:00Z,Genoa,Parma
-Serie A,2027-01-24T00:00:00Z,Internazionale,Venezia
-Serie A,2027-01-24T00:00:00Z,Juventus,Cagliari
-Serie A,2027-01-24T00:00:00Z,Lecce,Torino
-Serie A,2027-01-24T00:00:00Z,Monza,Lazio
-Serie A,2027-01-24T00:00:00Z,Roma,Udinese
+Serie A,2027-01-15T17:30:00Z,Parma,Internazionale
+Serie A,2027-01-15T19:45:00Z,Atalanta,Roma
+Serie A,2027-01-16T14:00:00Z,Cagliari,Como
+Serie A,2027-01-16T17:00:00Z,Lazio,Bologna
+Serie A,2027-01-16T19:45:00Z,Napoli,Fiorentina
+Serie A,2027-01-17T11:30:00Z,Lecce,Udinese
+Serie A,2027-01-17T14:00:00Z,Sassuolo,Monza
+Serie A,2027-01-17T17:00:00Z,Milan,Torino
+Serie A,2027-01-17T19:45:00Z,Juventus,Genoa
+Serie A,2027-01-18T19:45:00Z,Venezia,Frosinone
+Serie A,2027-01-22T19:45:00Z,Bologna,Atalanta
+Serie A,2027-01-23T14:00:00Z,Genoa,Parma
+Serie A,2027-01-23T14:00:00Z,Lecce,Torino
+Serie A,2027-01-23T17:00:00Z,Internazionale,Venezia
+Serie A,2027-01-23T19:45:00Z,Roma,Udinese
+Serie A,2027-01-24T11:30:00Z,Fiorentina,Sassuolo
+Serie A,2027-01-24T14:00:00Z,Como,Napoli
+Serie A,2027-01-24T17:00:00Z,Frosinone,Milan
+Serie A,2027-01-24T19:45:00Z,Juventus,Cagliari
+Serie A,2027-01-25T19:45:00Z,Monza,Lazio
 Serie A,2027-01-31T00:00:00Z,Atalanta,Fiorentina
 Serie A,2027-01-31T00:00:00Z,Cagliari,Parma
 Serie A,2027-01-31T00:00:00Z,Genoa,Lecce
@@ -1043,14 +1009,6 @@ Ligue 1,2027-05-28T22:00:00Z,Paris Saint-Germain,Toulouse FC
 Ligue 1,2027-05-28T22:00:00Z,RC Strasbourg Alsace,OGC Nice
 Ligue 1,2027-05-28T22:00:00Z,Stade Brestois 29,RC Lens
 Ligue 1,2027-05-28T22:00:00Z,Stade Rennais FC,Angers SCO
-Eredivisie,2026-12-19T15:30:00Z,Excelsior Rotterdam,AZ
-Eredivisie,2026-12-19T17:45:00Z,Fortuna Sittard,Sparta Rotterdam
-Eredivisie,2026-12-19T20:00:00Z,FC Utrecht,sc Heerenveen
-Eredivisie,2026-12-20T11:15:00Z,N.E.C. Nijmegen,ADO Den Haag
-Eredivisie,2026-12-20T13:30:00Z,Feyenoord,FC Twente
-Eredivisie,2026-12-20T13:30:00Z,SC Cambuur,FC Groningen
-Eredivisie,2026-12-20T15:45:00Z,Go Ahead Eagles,Ajax
-Eredivisie,2026-12-20T19:00:00Z,PSV,PEC Zwolle
 Eredivisie,2027-01-08T19:00:00Z,FC Twente,Fortuna Sittard
 Eredivisie,2027-01-09T15:30:00Z,Sparta Rotterdam,Excelsior Rotterdam
 Eredivisie,2027-01-09T17:45:00Z,PEC Zwolle,FC Utrecht
@@ -1060,10 +1018,10 @@ Eredivisie,2027-01-10T11:15:00Z,N.E.C. Nijmegen,SC Cambuur
 Eredivisie,2027-01-10T13:30:00Z,ADO Den Haag,Telstar
 Eredivisie,2027-01-10T13:30:00Z,Feyenoord,PSV
 Eredivisie,2027-01-10T15:45:00Z,FC Groningen,Go Ahead Eagles
-Eredivisie,2027-01-15T19:00:00Z,sc Heerenveen,Sparta Rotterdam
 Eredivisie,2027-01-16T15:30:00Z,Telstar,N.E.C. Nijmegen
 Eredivisie,2027-01-16T17:45:00Z,Excelsior Rotterdam,Feyenoord
 Eredivisie,2027-01-16T19:00:00Z,ADO Den Haag,PEC Zwolle
+Eredivisie,2027-01-16T19:00:00Z,sc Heerenveen,Sparta Rotterdam
 Eredivisie,2027-01-16T20:00:00Z,Fortuna Sittard,PSV
 Eredivisie,2027-01-17T11:15:00Z,FC Utrecht,FC Twente
 Eredivisie,2027-01-17T13:30:00Z,Ajax,FC Groningen
@@ -1087,7 +1045,7 @@ Eredivisie,2027-01-31T11:15:00Z,sc Heerenveen,Ajax
 Eredivisie,2027-01-31T13:30:00Z,AZ,Feyenoord
 Eredivisie,2027-01-31T13:30:00Z,FC Twente,SC Cambuur
 Eredivisie,2027-01-31T15:45:00Z,FC Groningen,N.E.C. Nijmegen
-Eredivisie,2027-02-05T20:00:00Z,ADO Den Haag,Excelsior
+Eredivisie,2027-02-05T20:00:00Z,ADO Den Haag,Excelsior Rotterdam
 Eredivisie,2027-02-06T00:00:00Z,FC Twente,Sparta Rotterdam
 Eredivisie,2027-02-13T00:00:00Z,Excelsior Rotterdam,Ajax
 Eredivisie,2027-02-13T00:00:00Z,FC Groningen,AZ
@@ -1206,11 +1164,6 @@ Eredivisie,2027-05-23T12:30:00Z,Sparta Rotterdam,Fortuna Sittard
 Eredivisie,2027-05-23T12:30:00Z,Telstar,Excelsior Rotterdam
 Eredivisie,2027-05-23T12:30:00Z,Willem II,Go Ahead Eagles
 Eredivisie,2027-05-23T12:30:00Z,sc Heerenveen,PSV
-Primeira Liga,2026-12-19T18:00:00Z,FC Alverca,Gil Vicente FC
-Primeira Liga,2026-12-19T20:30:00Z,FC Arouca,Casa Pia AC
-Primeira Liga,2026-12-20T15:30:00Z,CD Nacional,Moreirense FC
-Primeira Liga,2026-12-20T18:00:00Z,Estrela Amadora,Marítimo M.
-Primeira Liga,2026-12-20T20:30:00Z,Santa Clara,Vitória SC
 Primeira Liga,2026-12-21T18:45:00Z,Rio Ave FC,SL Benfica
 Primeira Liga,2026-12-21T20:45:00Z,FC Famalicão,FC Porto
 Primeira Liga,2026-12-22T18:45:00Z,SC Braga,Académico
@@ -1387,17 +1340,6 @@ Primeira Liga,2027-05-14T23:00:00Z,Moreirense FC,Rio Ave FC
 Primeira Liga,2027-05-14T23:00:00Z,SL Benfica,FC Arouca
 Primeira Liga,2027-05-14T23:00:00Z,Santa Clara,Sporting CP
 Primeira Liga,2027-05-14T23:00:00Z,Vitória SC,FC Famalicão
-English Championship,2026-12-19T12:30:00Z,Birmingham City,West Ham United
-English Championship,2026-12-19T12:30:00Z,Bristol City,Cardiff City
-English Championship,2026-12-19T12:30:00Z,Millwall,Charlton Athletic
-English Championship,2026-12-19T12:30:00Z,Swansea City,Preston North End
-English Championship,2026-12-19T12:30:00Z,Watford,Bolton Wanderers
-English Championship,2026-12-19T15:00:00Z,Burnley,Stoke City
-English Championship,2026-12-19T15:00:00Z,Derby County,Lincoln City
-English Championship,2026-12-19T15:00:00Z,Middlesbrough,Portsmouth
-English Championship,2026-12-19T15:00:00Z,Norwich City,Wolverhampton Wanderers
-English Championship,2026-12-19T15:00:00Z,Southampton,Blackburn Rovers
-English Championship,2026-12-19T15:00:00Z,Wrexham,Queens Park Rangers
 English Championship,2026-12-26T12:30:00Z,Bolton Wanderers,Burnley
 English Championship,2026-12-26T12:30:00Z,Sheffield United,Middlesbrough
 English Championship,2026-12-26T15:00:00Z,Blackburn Rovers,Birmingham City
@@ -1762,14 +1704,6 @@ UEFA Europa League,2027-01-28T20:00:00Z,Sunderland,Levski Sofia
 UEFA Europa League,2027-01-28T20:00:00Z,Torreense,Olympiacos
 UEFA Europa League,2027-01-28T20:00:00Z,Union SG,Celtic
 UEFA Europa League,2027-01-28T20:00:00Z,Viktoria Plzen,Jagiellonia
-Belgian Pro League,2026-12-19T15:00:00Z,Waasland-Beveren,KV Mechelen
-Belgian Pro League,2026-12-19T17:15:00Z,Cercle Brugge KSV,Zulte-Waregem
-Belgian Pro League,2026-12-19T19:45:00Z,Lommel SK,RAAL La Louvière
-Belgian Pro League,2026-12-19T19:45:00Z,Royal Charleroi SC,Racing Genk
-Belgian Pro League,2026-12-20T12:30:00Z,Standard Liege,Anderlecht
-Belgian Pro League,2026-12-20T15:00:00Z,Sint-Truidense,KV Kortrijk
-Belgian Pro League,2026-12-20T17:30:00Z,Union St.-Gilloise,Club Brugge
-Belgian Pro League,2026-12-20T18:15:00Z,KVC Westerlo,KAA Gent
 Belgian Pro League,2026-12-26T12:30:00Z,Club Brugge,Royal Charleroi SC
 Belgian Pro League,2026-12-26T15:00:00Z,KV Kortrijk,Cercle Brugge KSV
 Belgian Pro League,2026-12-26T17:15:00Z,OH Leuven,KVC Westerlo
@@ -1941,12 +1875,6 @@ Belgian Pro League,2027-05-22T18:00:00Z,RAAL La Louvière,Anderlecht
 Belgian Pro League,2027-05-22T18:00:00Z,Racing Genk,KV Mechelen
 Belgian Pro League,2027-05-22T18:00:00Z,Union St.-Gilloise,Royal Charleroi SC
 Belgian Pro League,2027-05-22T18:00:00Z,Waasland-Beveren,Standard Liege
-Süper Lig,2026-12-19T10:30:00Z,Konyaspor,Eyüpspor
-Süper Lig,2026-12-19T13:00:00Z,Istanbul Basaksehir,Erzurumspor
-Süper Lig,2026-12-19T16:00:00Z,Galatasaray,Alanyaspor
-Süper Lig,2026-12-20T10:30:00Z,Gençlerbirligi,Çorum
-Süper Lig,2026-12-20T13:00:00Z,Samsunspor,Gaziantep
-Süper Lig,2026-12-20T16:00:00Z,Besiktas,Çaykur Rizespor
 Süper Lig,2026-12-21T17:00:00Z,Trabzonspor,Kocaelispor
 Süper Lig,2027-01-15T17:00:00Z,Gaziantep,Galatasaray
 Süper Lig,2027-01-16T10:30:00Z,Çaykur Rizespor,Gençlerbirligi
@@ -2110,12 +2038,6 @@ Süper Lig,2027-05-22T21:00:00Z,Kasimpasa,Kocaelispor
 Süper Lig,2027-05-22T21:00:00Z,Konyaspor,Çorum
 Süper Lig,2027-05-22T21:00:00Z,Samsunspor,Eyüpspor
 Süper Lig,2027-05-22T21:00:00Z,Trabzonspor,Erzurumspor
-Scottish Premiership,2026-12-19T15:00:00Z,Dundee United,Kilmarnock
-Scottish Premiership,2026-12-19T15:00:00Z,Hibernian,St. Johnstone
-Scottish Premiership,2026-12-19T15:00:00Z,Motherwell,Dundee
-Scottish Premiership,2026-12-19T15:00:00Z,St. Mirren,Falkirk
-Scottish Premiership,2026-12-20T12:00:00Z,Aberdeen,Celtic
-Scottish Premiership,2026-12-20T14:30:00Z,Rangers,Heart of Midlothian
 Scottish Premiership,2026-12-26T15:00:00Z,Celtic,Motherwell
 Scottish Premiership,2026-12-26T15:00:00Z,Dundee,St. Mirren
 Scottish Premiership,2026-12-26T15:00:00Z,Falkirk,Dundee United
@@ -2203,13 +2125,6 @@ Scottish Premiership,2027-04-10T14:00:00Z,Dundee,Rangers
 Scottish Premiership,2027-04-10T14:00:00Z,Falkirk,St. Mirren
 Scottish Premiership,2027-04-10T14:00:00Z,Hibernian,Heart of Midlothian
 Scottish Premiership,2027-04-10T14:00:00Z,St. Johnstone,Motherwell
-2. Bundesliga,2026-12-19T12:00:00Z,FC St. Pauli,Hertha BSC
-2. Bundesliga,2026-12-19T12:00:00Z,Karlsruher SC,Dynamo Dresden
-2. Bundesliga,2026-12-19T12:00:00Z,VfL Wolfsburg,DSC Arminia Bielefeld
-2. Bundesliga,2026-12-19T19:30:00Z,VfL Bochum,1. FC Magdeburg
-2. Bundesliga,2026-12-20T12:30:00Z,1. FC Heidenheim 1846,Eintracht Braunschweig
-2. Bundesliga,2026-12-20T12:30:00Z,Hannover 96,1. FC Kaiserslautern
-2. Bundesliga,2026-12-20T12:30:00Z,SV Darmstadt 98,SpVgg Greuther Fürth
 2. Bundesliga,2027-01-15T17:30:00Z,DSC Arminia Bielefeld,Hannover 96
 2. Bundesliga,2027-01-15T17:30:00Z,SpVgg Greuther Fürth,Karlsruher SC
 2. Bundesliga,2027-01-16T12:00:00Z,1. FC Magdeburg,1. FC Heidenheim 1846
@@ -2228,42 +2143,42 @@ Scottish Premiership,2027-04-10T14:00:00Z,St. Johnstone,Motherwell
 2. Bundesliga,2027-01-24T12:30:00Z,DSC Arminia Bielefeld,Karlsruher SC
 2. Bundesliga,2027-01-24T12:30:00Z,Holstein Kiel,SV Darmstadt 98
 2. Bundesliga,2027-01-24T12:30:00Z,SpVgg Greuther Fürth,FC St. Pauli
+2. Bundesliga,2027-01-29T17:30:00Z,1. FC Magdeburg,VfL Osnabrück
+2. Bundesliga,2027-01-29T17:30:00Z,SV Darmstadt 98,Dynamo Dresden
+2. Bundesliga,2027-01-30T12:00:00Z,1. FC Nürnberg,SpVgg Greuther Fürth
+2. Bundesliga,2027-01-30T12:00:00Z,Energie Cottbus,DSC Arminia Bielefeld
+2. Bundesliga,2027-01-30T12:00:00Z,VfL Bochum,Eintracht Braunschweig
+2. Bundesliga,2027-01-30T19:30:00Z,FC St. Pauli,Holstein Kiel
 2. Bundesliga,2027-01-31T12:30:00Z,1. FC Heidenheim 1846,Hertha BSC
-2. Bundesliga,2027-01-31T12:30:00Z,1. FC Magdeburg,VfL Osnabrück
-2. Bundesliga,2027-01-31T12:30:00Z,1. FC Nürnberg,SpVgg Greuther Fürth
-2. Bundesliga,2027-01-31T12:30:00Z,Energie Cottbus,DSC Arminia Bielefeld
-2. Bundesliga,2027-01-31T12:30:00Z,FC St. Pauli,Holstein Kiel
 2. Bundesliga,2027-01-31T12:30:00Z,Karlsruher SC,1. FC Kaiserslautern
-2. Bundesliga,2027-01-31T12:30:00Z,SV Darmstadt 98,Dynamo Dresden
-2. Bundesliga,2027-01-31T12:30:00Z,VfL Bochum,Eintracht Braunschweig
 2. Bundesliga,2027-01-31T12:30:00Z,VfL Wolfsburg,Hannover 96
-2. Bundesliga,2027-02-07T12:30:00Z,1. FC Kaiserslautern,FC St. Pauli
-2. Bundesliga,2027-02-07T12:30:00Z,DSC Arminia Bielefeld,1. FC Nürnberg
+2. Bundesliga,2027-02-05T17:30:00Z,Hannover 96,SV Darmstadt 98
+2. Bundesliga,2027-02-05T17:30:00Z,Holstein Kiel,1. FC Magdeburg
+2. Bundesliga,2027-02-06T12:00:00Z,1. FC Kaiserslautern,FC St. Pauli
+2. Bundesliga,2027-02-06T12:00:00Z,Hertha BSC,Eintracht Braunschweig
+2. Bundesliga,2027-02-06T12:00:00Z,VfL Wolfsburg,Karlsruher SC
+2. Bundesliga,2027-02-06T19:30:00Z,DSC Arminia Bielefeld,1. FC Nürnberg
 2. Bundesliga,2027-02-07T12:30:00Z,Dynamo Dresden,1. FC Heidenheim 1846
-2. Bundesliga,2027-02-07T12:30:00Z,Hannover 96,SV Darmstadt 98
-2. Bundesliga,2027-02-07T12:30:00Z,Hertha BSC,Eintracht Braunschweig
-2. Bundesliga,2027-02-07T12:30:00Z,Holstein Kiel,1. FC Magdeburg
 2. Bundesliga,2027-02-07T12:30:00Z,SpVgg Greuther Fürth,Energie Cottbus
 2. Bundesliga,2027-02-07T12:30:00Z,VfL Osnabrück,VfL Bochum
-2. Bundesliga,2027-02-07T12:30:00Z,VfL Wolfsburg,Karlsruher SC
-2. Bundesliga,2027-02-14T12:30:00Z,1. FC Heidenheim 1846,SpVgg Greuther Fürth
-2. Bundesliga,2027-02-14T12:30:00Z,1. FC Magdeburg,Hertha BSC
-2. Bundesliga,2027-02-14T12:30:00Z,1. FC Nürnberg,Holstein Kiel
+2. Bundesliga,2027-02-12T17:30:00Z,1. FC Heidenheim 1846,SpVgg Greuther Fürth
+2. Bundesliga,2027-02-12T17:30:00Z,Karlsruher SC,Hannover 96
+2. Bundesliga,2027-02-13T12:00:00Z,1. FC Magdeburg,Hertha BSC
+2. Bundesliga,2027-02-13T12:00:00Z,1. FC Nürnberg,Holstein Kiel
+2. Bundesliga,2027-02-13T12:00:00Z,Energie Cottbus,VfL Wolfsburg
+2. Bundesliga,2027-02-13T19:30:00Z,FC St. Pauli,DSC Arminia Bielefeld
 2. Bundesliga,2027-02-14T12:30:00Z,Eintracht Braunschweig,VfL Osnabrück
-2. Bundesliga,2027-02-14T12:30:00Z,Energie Cottbus,VfL Wolfsburg
-2. Bundesliga,2027-02-14T12:30:00Z,FC St. Pauli,DSC Arminia Bielefeld
-2. Bundesliga,2027-02-14T12:30:00Z,Karlsruher SC,Hannover 96
 2. Bundesliga,2027-02-14T12:30:00Z,SV Darmstadt 98,1. FC Kaiserslautern
 2. Bundesliga,2027-02-14T12:30:00Z,VfL Bochum,Dynamo Dresden
+2. Bundesliga,2027-02-19T17:30:00Z,Hertha BSC,VfL Osnabrück
+2. Bundesliga,2027-02-19T17:30:00Z,VfL Wolfsburg,FC St. Pauli
+2. Bundesliga,2027-02-20T12:00:00Z,Dynamo Dresden,Eintracht Braunschweig
+2. Bundesliga,2027-02-20T12:00:00Z,Energie Cottbus,Karlsruher SC
+2. Bundesliga,2027-02-20T12:00:00Z,SpVgg Greuther Fürth,VfL Bochum
+2. Bundesliga,2027-02-20T19:30:00Z,Hannover 96,1. FC Nürnberg
 2. Bundesliga,2027-02-21T12:30:00Z,1. FC Kaiserslautern,1. FC Magdeburg
 2. Bundesliga,2027-02-21T12:30:00Z,DSC Arminia Bielefeld,SV Darmstadt 98
-2. Bundesliga,2027-02-21T12:30:00Z,Dynamo Dresden,Eintracht Braunschweig
-2. Bundesliga,2027-02-21T12:30:00Z,Energie Cottbus,Karlsruher SC
-2. Bundesliga,2027-02-21T12:30:00Z,Hannover 96,1. FC Nürnberg
-2. Bundesliga,2027-02-21T12:30:00Z,Hertha BSC,VfL Osnabrück
 2. Bundesliga,2027-02-21T12:30:00Z,Holstein Kiel,1. FC Heidenheim 1846
-2. Bundesliga,2027-02-21T12:30:00Z,SpVgg Greuther Fürth,VfL Bochum
-2. Bundesliga,2027-02-21T12:30:00Z,VfL Wolfsburg,FC St. Pauli
 2. Bundesliga,2027-02-28T12:30:00Z,1. FC Heidenheim 1846,DSC Arminia Bielefeld
 2. Bundesliga,2027-02-28T12:30:00Z,1. FC Magdeburg,SpVgg Greuther Fürth
 2. Bundesliga,2027-02-28T12:30:00Z,1. FC Nürnberg,Karlsruher SC
@@ -2372,15 +2287,15 @@ Scottish Premiership,2027-04-10T14:00:00Z,St. Johnstone,Motherwell
 2. Bundesliga,2027-05-23T13:30:00Z,SV Darmstadt 98,VfL Osnabrück
 2. Bundesliga,2027-05-23T13:30:00Z,VfL Bochum,Holstein Kiel
 2. Bundesliga,2027-05-23T13:30:00Z,VfL Wolfsburg,Dynamo Dresden
-Ligue 2,2027-01-02T13:00:00Z,FC Metz,AS Nancy Lorraine
 Ligue 2,2027-01-02T18:00:00Z,Clermont Foot 63,Pau FC
 Ligue 2,2027-01-02T18:00:00Z,Dijon FCO,FC Nantes
 Ligue 2,2027-01-02T18:00:00Z,Grenoble Foot 38,FC Sochaux-Montbéliard
 Ligue 2,2027-01-02T18:00:00Z,Montpellier Hérault SC,En Avant Guingamp
 Ligue 2,2027-01-02T18:00:00Z,Rodez Aveyron Football,Red Star FC
-Ligue 2,2027-01-02T18:00:00Z,Stade de Reims,Stade Lavallois MFC
 Ligue 2,2027-01-02T18:00:00Z,USL Dunkerque,US Boulogne CO
 Ligue 2,2027-01-04T19:45:00Z,FC Annecy,AS Saint-Étienne
+Ligue 2,2027-01-04T19:45:00Z,FC Metz,AS Nancy Lorraine
+Ligue 2,2027-01-04T19:45:00Z,Stade de Reims,Stade Lavallois MFC
 Ligue 2,2027-01-15T19:00:00Z,AS Nancy Lorraine,Grenoble Foot 38
 Ligue 2,2027-01-15T19:00:00Z,Dijon FCO,USL Dunkerque
 Ligue 2,2027-01-15T19:00:00Z,FC Sochaux-Montbéliard,Rodez Aveyron Football
@@ -2417,15 +2332,15 @@ Ligue 2,2027-02-03T23:00:00Z,Rodez Aveyron Football,FC Nantes
 Ligue 2,2027-02-03T23:00:00Z,Stade Lavallois MFC,Dijon FCO
 Ligue 2,2027-02-03T23:00:00Z,Stade de Reims,AS Nancy Lorraine
 Ligue 2,2027-02-03T23:00:00Z,US Boulogne CO,Clermont Foot 63
-Ligue 2,2027-02-10T23:00:00Z,AS Nancy Lorraine,Red Star FC
-Ligue 2,2027-02-10T23:00:00Z,AS Saint-Étienne,FC Metz
-Ligue 2,2027-02-10T23:00:00Z,Clermont Foot 63,Stade Lavallois MFC
-Ligue 2,2027-02-10T23:00:00Z,Dijon FCO,Grenoble Foot 38
-Ligue 2,2027-02-10T23:00:00Z,FC Annecy,FC Sochaux-Montbéliard
-Ligue 2,2027-02-10T23:00:00Z,FC Nantes,US Boulogne CO
-Ligue 2,2027-02-10T23:00:00Z,Montpellier Hérault SC,Stade de Reims
-Ligue 2,2027-02-10T23:00:00Z,Rodez Aveyron Football,En Avant Guingamp
-Ligue 2,2027-02-10T23:00:00Z,USL Dunkerque,Pau FC
+Ligue 2,2027-02-12T19:00:00Z,AS Nancy Lorraine,Red Star FC
+Ligue 2,2027-02-12T19:00:00Z,Clermont Foot 63,Stade Lavallois MFC
+Ligue 2,2027-02-12T19:00:00Z,Dijon FCO,Grenoble Foot 38
+Ligue 2,2027-02-12T19:00:00Z,FC Annecy,FC Sochaux-Montbéliard
+Ligue 2,2027-02-12T19:00:00Z,Rodez Aveyron Football,En Avant Guingamp
+Ligue 2,2027-02-13T13:00:00Z,FC Nantes,US Boulogne CO
+Ligue 2,2027-02-13T13:00:00Z,Montpellier Hérault SC,Stade de Reims
+Ligue 2,2027-02-13T19:00:00Z,AS Saint-Étienne,FC Metz
+Ligue 2,2027-02-15T19:45:00Z,USL Dunkerque,Pau FC
 Ligue 2,2027-02-17T23:00:00Z,En Avant Guingamp,Clermont Foot 63
 Ligue 2,2027-02-17T23:00:00Z,FC Metz,Montpellier Hérault SC
 Ligue 2,2027-02-17T23:00:00Z,FC Sochaux-Montbéliard,Dijon FCO
@@ -2758,11 +2673,6 @@ Chance Liga,2027-04-24T13:00:00Z,Slovacko,Slavia Prague
 Chance Liga,2027-04-24T13:00:00Z,Sparta Prague,Zbrojovka Brno
 Chance Liga,2027-04-30T13:00:00Z,Jablonec,Bohemians
 Chance Liga,2027-04-30T15:00:00Z,Zlin,Plzen
-Liga I,2026-12-19T11:30:00Z,Sepsi Sf. Gheorghe,Csikszereda M. Ciuc
-Liga I,2026-12-19T14:00:00Z,Petrolul,FC Voluntari
-Liga I,2026-12-19T17:00:00Z,FC Botosani,FCSB
-Liga I,2026-12-20T15:00:00Z,UTA Arad,U. Cluj
-Liga I,2026-12-20T18:00:00Z,Dinamo Bucuresti,FC Rapid Bucuresti
 Liga I,2026-12-21T18:00:00Z,Univ. Craiova,Otelul
 Liga I,2027-01-15T18:00:00Z,FC Arges,Otelul
 Liga I,2027-01-16T18:00:00Z,Csikszereda M. Ciuc,FC Botosani
