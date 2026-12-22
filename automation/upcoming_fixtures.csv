@@ -1,5 +1,4 @@
 league,date,home,away
-Premier League,2026-12-21T20:00:00Z,Chelsea,Aston Villa
 Premier League,2026-12-26T12:30:00Z,Aston Villa,Leeds
 Premier League,2026-12-26T15:00:00Z,Everton,Sunderland
 Premier League,2026-12-26T15:00:00Z,Fulham,Brighton
@@ -220,7 +219,6 @@ Premier League,2027-05-30T15:00:00Z,Ipswich,Everton
 Premier League,2027-05-30T15:00:00Z,Liverpool,Bournemouth
 Premier League,2027-05-30T15:00:00Z,Man Utd,Fulham
 Premier League,2027-05-30T15:00:00Z,Sunderland,Man City
-La Liga,2026-12-21T20:00:00Z,Athletic Club,Real Betis
 La Liga,2027-01-02T13:00:00Z,Rayo Vallecano,Atlético de Madrid
 La Liga,2027-01-02T15:15:00Z,Levante UD,Valencia CF
 La Liga,2027-01-02T17:30:00Z,Real Sociedad,CA Osasuna
@@ -1164,8 +1162,6 @@ Eredivisie,2027-05-23T12:30:00Z,Sparta Rotterdam,Fortuna Sittard
 Eredivisie,2027-05-23T12:30:00Z,Telstar,Excelsior Rotterdam
 Eredivisie,2027-05-23T12:30:00Z,Willem II,Go Ahead Eagles
 Eredivisie,2027-05-23T12:30:00Z,sc Heerenveen,PSV
-Primeira Liga,2026-12-21T18:45:00Z,Rio Ave FC,SL Benfica
-Primeira Liga,2026-12-21T20:45:00Z,FC Famalicão,FC Porto
 Primeira Liga,2026-12-22T18:45:00Z,SC Braga,Académico
 Primeira Liga,2026-12-22T20:45:00Z,Sporting CP,Estoril Praia
 Primeira Liga,2026-12-27T15:30:00Z,Santa Clara,Estrela Amadora
@@ -1875,7 +1871,6 @@ Belgian Pro League,2027-05-22T18:00:00Z,RAAL La Louvière,Anderlecht
 Belgian Pro League,2027-05-22T18:00:00Z,Racing Genk,KV Mechelen
 Belgian Pro League,2027-05-22T18:00:00Z,Union St.-Gilloise,Royal Charleroi SC
 Belgian Pro League,2027-05-22T18:00:00Z,Waasland-Beveren,Standard Liege
-Süper Lig,2026-12-21T17:00:00Z,Trabzonspor,Kocaelispor
 Süper Lig,2027-01-15T17:00:00Z,Gaziantep,Galatasaray
 Süper Lig,2027-01-16T10:30:00Z,Çaykur Rizespor,Gençlerbirligi
 Süper Lig,2027-01-16T13:00:00Z,Çorum,Konyaspor
@@ -2673,7 +2668,6 @@ Chance Liga,2027-04-24T13:00:00Z,Slovacko,Slavia Prague
 Chance Liga,2027-04-24T13:00:00Z,Sparta Prague,Zbrojovka Brno
 Chance Liga,2027-04-30T13:00:00Z,Jablonec,Bohemians
 Chance Liga,2027-04-30T15:00:00Z,Zlin,Plzen
-Liga I,2026-12-21T18:00:00Z,Univ. Craiova,Otelul
 Liga I,2027-01-15T18:00:00Z,FC Arges,Otelul
 Liga I,2027-01-16T18:00:00Z,Csikszereda M. Ciuc,FC Botosani
 Liga I,2027-01-16T18:00:00Z,Farul Constanta,Sepsi Sf. Gheorghe
