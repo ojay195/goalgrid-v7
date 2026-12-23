@@ -1162,8 +1162,6 @@ Eredivisie,2027-05-23T12:30:00Z,Sparta Rotterdam,Fortuna Sittard,Sparta Rotterda
 Eredivisie,2027-05-23T12:30:00Z,Telstar,Excelsior Rotterdam,Telstar 1963,SBV Excelsior,26,25,READY,YES
 Eredivisie,2027-05-23T12:30:00Z,Willem II,Go Ahead Eagles,Willem II,Go Ahead Eagles,8,26,READY,YES
 Eredivisie,2027-05-23T12:30:00Z,sc Heerenveen,PSV,SC Heerenveen,PSV,26,25,READY,YES
-Primeira Liga,2026-12-22T18:45:00Z,SC Braga,Académico,Sporting Clube de Braga,Académico,23,7,READY,YES
-Primeira Liga,2026-12-22T20:45:00Z,Sporting CP,Estoril Praia,Sporting Clube de Portugal,GD Estoril Praia,24,23,READY,YES
 Primeira Liga,2026-12-27T15:30:00Z,Santa Clara,Estrela Amadora,CD Santa Clara,CF Estrela da Amadora,25,24,READY,YES
 Primeira Liga,2026-12-28T18:00:00Z,Marítimo M.,SC Braga,Marítimo M.,Sporting Clube de Braga,7,25,READY,YES
 Primeira Liga,2026-12-28T18:45:00Z,Gil Vicente FC,FC Arouca,Gil Vicente FC,FC Arouca,25,25,READY,YES
@@ -1171,8 +1169,8 @@ Primeira Liga,2026-12-28T20:45:00Z,FC Porto,CD Nacional,FC Porto,CD Nacional,24,
 Primeira Liga,2026-12-29T18:45:00Z,Casa Pia AC,FC Famalicão,Casa Pia AC,FC Famalicão,24,25,READY,YES
 Primeira Liga,2026-12-29T20:45:00Z,SL Benfica,Sporting CP,Sport Lisboa e Benfica,Sporting Clube de Portugal,24,24,READY,YES
 Primeira Liga,2026-12-30T20:15:00Z,Estoril Praia,FC Alverca,GD Estoril Praia,FC Alverca,24,24,READY,YES
-Primeira Liga,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,Sporting Clube de Portugal,CD Santa Clara,24,24,READY,YES
-Primeira Liga,2027-01-03T15:30:00Z,Moreirense FC,Académico,Moreirense FC,Académico,24,7,READY,YES
+Primeira Liga,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,Sporting Clube de Portugal,CD Santa Clara,25,24,READY,YES
+Primeira Liga,2027-01-03T15:30:00Z,Moreirense FC,Académico,Moreirense FC,Académico,24,8,READY,YES
 Primeira Liga,2027-01-03T20:30:00Z,Vitória SC,Rio Ave FC,Vitória SC,Rio Ave FC,25,24,READY,YES
 Primeira Liga,2027-01-04T20:15:00Z,Estoril Praia,Marítimo M.,GD Estoril Praia,Marítimo M.,24,7,READY,YES
 Primeira Liga,2027-01-10T15:30:00Z,CD Nacional,Gil Vicente FC,CD Nacional,Gil Vicente FC,25,24,READY,YES
@@ -1180,17 +1178,17 @@ Primeira Liga,2027-01-10T15:30:00Z,FC Alverca,Marítimo M.,FC Alverca,Marítimo 
 Primeira Liga,2027-01-10T18:00:00Z,Académico,Casa Pia AC,Académico,Casa Pia AC,7,25,READY,YES
 Primeira Liga,2027-01-10T18:00:00Z,FC Arouca,SL Benfica,FC Arouca,Sport Lisboa e Benfica,24,25,READY,YES
 Primeira Liga,2027-01-10T18:00:00Z,Rio Ave FC,Moreirense FC,Rio Ave FC,Moreirense FC,25,25,READY,YES
-Primeira Liga,2027-01-10T20:30:00Z,SC Braga,FC Porto,Sporting Clube de Braga,FC Porto,23,25,READY,YES
+Primeira Liga,2027-01-10T20:30:00Z,SC Braga,FC Porto,Sporting Clube de Braga,FC Porto,24,25,READY,YES
 Primeira Liga,2027-01-11T18:45:00Z,FC Famalicão,Vitória SC,FC Famalicão,Vitória SC,24,24,READY,YES
-Primeira Liga,2027-01-11T20:15:00Z,Estrela Amadora,Estoril Praia,CF Estrela da Amadora,GD Estoril Praia,25,23,READY,YES
+Primeira Liga,2027-01-11T20:15:00Z,Estrela Amadora,Estoril Praia,CF Estrela da Amadora,GD Estoril Praia,25,24,READY,YES
 Primeira Liga,2027-01-15T20:15:00Z,FC Alverca,FC Porto,FC Alverca,FC Porto,25,25,READY,YES
 Primeira Liga,2027-01-16T15:30:00Z,CD Nacional,Santa Clara,CD Nacional,CD Santa Clara,25,24,READY,YES
-Primeira Liga,2027-01-16T18:00:00Z,SC Braga,Moreirense FC,Sporting Clube de Braga,Moreirense FC,23,25,READY,YES
-Primeira Liga,2027-01-16T20:30:00Z,Sporting CP,Estrela Amadora,Sporting Clube de Portugal,CF Estrela da Amadora,24,24,READY,YES
+Primeira Liga,2027-01-16T18:00:00Z,SC Braga,Moreirense FC,Sporting Clube de Braga,Moreirense FC,24,25,READY,YES
+Primeira Liga,2027-01-16T20:30:00Z,Sporting CP,Estrela Amadora,Sporting Clube de Portugal,CF Estrela da Amadora,25,24,READY,YES
 Primeira Liga,2027-01-17T15:30:00Z,Casa Pia AC,Marítimo M.,Casa Pia AC,Marítimo M.,24,7,READY,YES
 Primeira Liga,2027-01-17T18:00:00Z,Académico,SL Benfica,Académico,Sport Lisboa e Benfica,7,25,READY,YES
 Primeira Liga,2027-01-17T20:30:00Z,Rio Ave FC,Gil Vicente FC,Rio Ave FC,Gil Vicente FC,25,24,READY,YES
-Primeira Liga,2027-01-18T18:45:00Z,FC Famalicão,Estoril Praia,FC Famalicão,GD Estoril Praia,24,23,READY,YES
+Primeira Liga,2027-01-18T18:45:00Z,FC Famalicão,Estoril Praia,FC Famalicão,GD Estoril Praia,24,24,READY,YES
 Primeira Liga,2027-01-18T20:45:00Z,FC Arouca,Vitória SC,FC Arouca,Vitória SC,24,24,READY,YES
 Primeira Liga,2027-01-24T00:00:00Z,Estoril Praia,CD Nacional,GD Estoril Praia,CD Nacional,24,24,READY,YES
 Primeira Liga,2027-01-24T00:00:00Z,Estrela Amadora,FC Alverca,CF Estrela da Amadora,FC Alverca,25,24,READY,YES
@@ -1199,7 +1197,7 @@ Primeira Liga,2027-01-24T00:00:00Z,Gil Vicente FC,SC Braga,Gil Vicente FC,Sporti
 Primeira Liga,2027-01-24T00:00:00Z,Marítimo M.,FC Famalicão,Marítimo M.,FC Famalicão,7,25,READY,YES
 Primeira Liga,2027-01-24T00:00:00Z,Moreirense FC,FC Arouca,Moreirense FC,FC Arouca,24,25,READY,YES
 Primeira Liga,2027-01-24T00:00:00Z,SL Benfica,Casa Pia AC,Sport Lisboa e Benfica,Casa Pia AC,24,25,READY,YES
-Primeira Liga,2027-01-24T00:00:00Z,Santa Clara,Académico,CD Santa Clara,Académico,25,7,READY,YES
+Primeira Liga,2027-01-24T00:00:00Z,Santa Clara,Académico,CD Santa Clara,Académico,25,8,READY,YES
 Primeira Liga,2027-01-24T00:00:00Z,Vitória SC,Sporting CP,Vitória SC,Sporting Clube de Portugal,25,24,READY,YES
 Primeira Liga,2027-01-31T00:00:00Z,Académico,Marítimo M.,Académico,Marítimo M.,7,7,READY,YES
 Primeira Liga,2027-01-31T00:00:00Z,CD Nacional,Vitória SC,CD Nacional,Vitória SC,25,24,READY,YES
@@ -1207,26 +1205,26 @@ Primeira Liga,2027-01-31T00:00:00Z,Casa Pia AC,Gil Vicente FC,Casa Pia AC,Gil Vi
 Primeira Liga,2027-01-31T00:00:00Z,FC Alverca,Sporting CP,FC Alverca,Sporting Clube de Portugal,25,24,READY,YES
 Primeira Liga,2027-01-31T00:00:00Z,FC Arouca,FC Porto,FC Arouca,FC Porto,24,25,READY,YES
 Primeira Liga,2027-01-31T00:00:00Z,FC Famalicão,Santa Clara,FC Famalicão,CD Santa Clara,24,24,READY,YES
-Primeira Liga,2027-01-31T00:00:00Z,Rio Ave FC,Estoril Praia,Rio Ave FC,GD Estoril Praia,25,23,READY,YES
-Primeira Liga,2027-01-31T00:00:00Z,SC Braga,Estrela Amadora,Sporting Clube de Braga,CF Estrela da Amadora,23,24,READY,YES
+Primeira Liga,2027-01-31T00:00:00Z,Rio Ave FC,Estoril Praia,Rio Ave FC,GD Estoril Praia,25,24,READY,YES
+Primeira Liga,2027-01-31T00:00:00Z,SC Braga,Estrela Amadora,Sporting Clube de Braga,CF Estrela da Amadora,24,24,READY,YES
 Primeira Liga,2027-01-31T00:00:00Z,SL Benfica,Moreirense FC,Sport Lisboa e Benfica,Moreirense FC,24,25,READY,YES
 Primeira Liga,2027-02-07T00:00:00Z,Estoril Praia,SL Benfica,GD Estoril Praia,Sport Lisboa e Benfica,24,25,READY,YES
 Primeira Liga,2027-02-07T00:00:00Z,Estrela Amadora,CD Nacional,CF Estrela da Amadora,CD Nacional,25,24,READY,YES
-Primeira Liga,2027-02-07T00:00:00Z,FC Porto,Académico,FC Porto,Académico,24,7,READY,YES
+Primeira Liga,2027-02-07T00:00:00Z,FC Porto,Académico,FC Porto,Académico,24,8,READY,YES
 Primeira Liga,2027-02-07T00:00:00Z,Gil Vicente FC,FC Famalicão,Gil Vicente FC,FC Famalicão,25,25,READY,YES
 Primeira Liga,2027-02-07T00:00:00Z,Marítimo M.,FC Arouca,Marítimo M.,FC Arouca,7,25,READY,YES
 Primeira Liga,2027-02-07T00:00:00Z,Moreirense FC,Casa Pia AC,Moreirense FC,Casa Pia AC,24,25,READY,YES
 Primeira Liga,2027-02-07T00:00:00Z,Santa Clara,FC Alverca,CD Santa Clara,FC Alverca,25,24,READY,YES
-Primeira Liga,2027-02-07T00:00:00Z,Sporting CP,Rio Ave FC,Sporting Clube de Portugal,Rio Ave FC,24,24,READY,YES
+Primeira Liga,2027-02-07T00:00:00Z,Sporting CP,Rio Ave FC,Sporting Clube de Portugal,Rio Ave FC,25,24,READY,YES
 Primeira Liga,2027-02-07T00:00:00Z,Vitória SC,SC Braga,Vitória SC,Sporting Clube de Braga,25,25,READY,YES
 Primeira Liga,2027-02-14T00:00:00Z,Académico,Gil Vicente FC,Académico,Gil Vicente FC,7,24,READY,YES
 Primeira Liga,2027-02-14T00:00:00Z,CD Nacional,Sporting CP,CD Nacional,Sporting Clube de Portugal,25,24,READY,YES
 Primeira Liga,2027-02-14T00:00:00Z,Casa Pia AC,Vitória SC,Casa Pia AC,Vitória SC,24,24,READY,YES
-Primeira Liga,2027-02-14T00:00:00Z,FC Arouca,Estoril Praia,FC Arouca,GD Estoril Praia,24,23,READY,YES
+Primeira Liga,2027-02-14T00:00:00Z,FC Arouca,Estoril Praia,FC Arouca,GD Estoril Praia,24,24,READY,YES
 Primeira Liga,2027-02-14T00:00:00Z,FC Famalicão,Estrela Amadora,FC Famalicão,CF Estrela da Amadora,24,24,READY,YES
 Primeira Liga,2027-02-14T00:00:00Z,Moreirense FC,FC Porto,Moreirense FC,FC Porto,24,25,READY,YES
 Primeira Liga,2027-02-14T00:00:00Z,Rio Ave FC,Santa Clara,Rio Ave FC,CD Santa Clara,25,24,READY,YES
-Primeira Liga,2027-02-14T00:00:00Z,SC Braga,FC Alverca,Sporting Clube de Braga,FC Alverca,23,24,READY,YES
+Primeira Liga,2027-02-14T00:00:00Z,SC Braga,FC Alverca,Sporting Clube de Braga,FC Alverca,24,24,READY,YES
 Primeira Liga,2027-02-14T00:00:00Z,SL Benfica,Marítimo M.,Sport Lisboa e Benfica,Marítimo M.,24,7,READY,YES
 Primeira Liga,2027-02-21T00:00:00Z,Estoril Praia,SC Braga,GD Estoril Praia,Sporting Clube de Braga,24,25,READY,YES
 Primeira Liga,2027-02-21T00:00:00Z,Estrela Amadora,Rio Ave FC,CF Estrela da Amadora,Rio Ave FC,25,24,READY,YES
@@ -1235,25 +1233,25 @@ Primeira Liga,2027-02-21T00:00:00Z,FC Porto,Casa Pia AC,FC Porto,Casa Pia AC,24,
 Primeira Liga,2027-02-21T00:00:00Z,Gil Vicente FC,SL Benfica,Gil Vicente FC,Sport Lisboa e Benfica,25,25,READY,YES
 Primeira Liga,2027-02-21T00:00:00Z,Marítimo M.,Moreirense FC,Marítimo M.,Moreirense FC,7,25,READY,YES
 Primeira Liga,2027-02-21T00:00:00Z,Santa Clara,FC Arouca,CD Santa Clara,FC Arouca,25,25,READY,YES
-Primeira Liga,2027-02-21T00:00:00Z,Sporting CP,FC Famalicão,Sporting Clube de Portugal,FC Famalicão,24,25,READY,YES
-Primeira Liga,2027-02-21T00:00:00Z,Vitória SC,Académico,Vitória SC,Académico,25,7,READY,YES
+Primeira Liga,2027-02-21T00:00:00Z,Sporting CP,FC Famalicão,Sporting Clube de Portugal,FC Famalicão,25,25,READY,YES
+Primeira Liga,2027-02-21T00:00:00Z,Vitória SC,Académico,Vitória SC,Académico,25,8,READY,YES
 Primeira Liga,2027-02-28T00:00:00Z,Académico,Estrela Amadora,Académico,CF Estrela da Amadora,7,24,READY,YES
-Primeira Liga,2027-02-28T00:00:00Z,Casa Pia AC,Estoril Praia,Casa Pia AC,GD Estoril Praia,24,23,READY,YES
+Primeira Liga,2027-02-28T00:00:00Z,Casa Pia AC,Estoril Praia,Casa Pia AC,GD Estoril Praia,24,24,READY,YES
 Primeira Liga,2027-02-28T00:00:00Z,FC Arouca,Sporting CP,FC Arouca,Sporting Clube de Portugal,24,24,READY,YES
 Primeira Liga,2027-02-28T00:00:00Z,FC Famalicão,CD Nacional,FC Famalicão,CD Nacional,24,24,READY,YES
 Primeira Liga,2027-02-28T00:00:00Z,Marítimo M.,Gil Vicente FC,Marítimo M.,Gil Vicente FC,7,24,READY,YES
 Primeira Liga,2027-02-28T00:00:00Z,Moreirense FC,Vitória SC,Moreirense FC,Vitória SC,24,24,READY,YES
 Primeira Liga,2027-02-28T00:00:00Z,Rio Ave FC,FC Alverca,Rio Ave FC,FC Alverca,25,24,READY,YES
-Primeira Liga,2027-02-28T00:00:00Z,SC Braga,Santa Clara,Sporting Clube de Braga,CD Santa Clara,23,24,READY,YES
+Primeira Liga,2027-02-28T00:00:00Z,SC Braga,Santa Clara,Sporting Clube de Braga,CD Santa Clara,24,24,READY,YES
 Primeira Liga,2027-02-28T00:00:00Z,SL Benfica,FC Porto,Sport Lisboa e Benfica,FC Porto,24,25,READY,YES
 Primeira Liga,2027-03-07T00:00:00Z,CD Nacional,Rio Ave FC,CD Nacional,Rio Ave FC,25,24,READY,YES
-Primeira Liga,2027-03-07T00:00:00Z,Estoril Praia,Académico,GD Estoril Praia,Académico,24,7,READY,YES
+Primeira Liga,2027-03-07T00:00:00Z,Estoril Praia,Académico,GD Estoril Praia,Académico,24,8,READY,YES
 Primeira Liga,2027-03-07T00:00:00Z,Estrela Amadora,FC Arouca,CF Estrela da Amadora,FC Arouca,25,25,READY,YES
 Primeira Liga,2027-03-07T00:00:00Z,FC Alverca,FC Famalicão,FC Alverca,FC Famalicão,25,25,READY,YES
 Primeira Liga,2027-03-07T00:00:00Z,FC Porto,Marítimo M.,FC Porto,Marítimo M.,24,7,READY,YES
 Primeira Liga,2027-03-07T00:00:00Z,Gil Vicente FC,Moreirense FC,Gil Vicente FC,Moreirense FC,25,25,READY,YES
 Primeira Liga,2027-03-07T00:00:00Z,Santa Clara,Casa Pia AC,CD Santa Clara,Casa Pia AC,25,25,READY,YES
-Primeira Liga,2027-03-07T00:00:00Z,Sporting CP,SC Braga,Sporting Clube de Portugal,Sporting Clube de Braga,24,25,READY,YES
+Primeira Liga,2027-03-07T00:00:00Z,Sporting CP,SC Braga,Sporting Clube de Portugal,Sporting Clube de Braga,25,25,READY,YES
 Primeira Liga,2027-03-07T00:00:00Z,Vitória SC,SL Benfica,Vitória SC,Sport Lisboa e Benfica,25,25,READY,YES
 Primeira Liga,2027-03-14T00:00:00Z,Académico,Sporting CP,Académico,Sporting Clube de Portugal,7,24,READY,YES
 Primeira Liga,2027-03-14T00:00:00Z,Casa Pia AC,Estrela Amadora,Casa Pia AC,CF Estrela da Amadora,24,24,READY,YES
@@ -1261,36 +1259,36 @@ Primeira Liga,2027-03-14T00:00:00Z,FC Arouca,FC Alverca,FC Arouca,FC Alverca,24,
 Primeira Liga,2027-03-14T00:00:00Z,FC Famalicão,Rio Ave FC,FC Famalicão,Rio Ave FC,24,24,READY,YES
 Primeira Liga,2027-03-14T00:00:00Z,FC Porto,Gil Vicente FC,FC Porto,Gil Vicente FC,24,24,READY,YES
 Primeira Liga,2027-03-14T00:00:00Z,Marítimo M.,Vitória SC,Marítimo M.,Vitória SC,7,24,READY,YES
-Primeira Liga,2027-03-14T00:00:00Z,Moreirense FC,Estoril Praia,Moreirense FC,GD Estoril Praia,24,23,READY,YES
-Primeira Liga,2027-03-14T00:00:00Z,SC Braga,CD Nacional,Sporting Clube de Braga,CD Nacional,23,24,READY,YES
+Primeira Liga,2027-03-14T00:00:00Z,Moreirense FC,Estoril Praia,Moreirense FC,GD Estoril Praia,24,24,READY,YES
+Primeira Liga,2027-03-14T00:00:00Z,SC Braga,CD Nacional,Sporting Clube de Braga,CD Nacional,24,24,READY,YES
 Primeira Liga,2027-03-14T00:00:00Z,SL Benfica,Santa Clara,Sport Lisboa e Benfica,CD Santa Clara,24,24,READY,YES
 Primeira Liga,2027-03-21T00:00:00Z,CD Nacional,FC Arouca,CD Nacional,FC Arouca,25,25,READY,YES
 Primeira Liga,2027-03-21T00:00:00Z,Estoril Praia,FC Porto,GD Estoril Praia,FC Porto,24,25,READY,YES
 Primeira Liga,2027-03-21T00:00:00Z,Estrela Amadora,Moreirense FC,CF Estrela da Amadora,Moreirense FC,25,25,READY,YES
 Primeira Liga,2027-03-21T00:00:00Z,FC Alverca,SL Benfica,FC Alverca,Sport Lisboa e Benfica,25,25,READY,YES
 Primeira Liga,2027-03-21T00:00:00Z,FC Famalicão,SC Braga,FC Famalicão,Sporting Clube de Braga,24,25,READY,YES
-Primeira Liga,2027-03-21T00:00:00Z,Rio Ave FC,Académico,Rio Ave FC,Académico,25,7,READY,YES
+Primeira Liga,2027-03-21T00:00:00Z,Rio Ave FC,Académico,Rio Ave FC,Académico,25,8,READY,YES
 Primeira Liga,2027-03-21T00:00:00Z,Santa Clara,Marítimo M.,CD Santa Clara,Marítimo M.,25,7,READY,YES
-Primeira Liga,2027-03-21T00:00:00Z,Sporting CP,Casa Pia AC,Sporting Clube de Portugal,Casa Pia AC,24,25,READY,YES
+Primeira Liga,2027-03-21T00:00:00Z,Sporting CP,Casa Pia AC,Sporting Clube de Portugal,Casa Pia AC,25,25,READY,YES
 Primeira Liga,2027-03-21T00:00:00Z,Vitória SC,Gil Vicente FC,Vitória SC,Gil Vicente FC,25,24,READY,YES
 Primeira Liga,2027-04-02T23:00:00Z,Académico,CD Nacional,Académico,CD Nacional,7,24,READY,YES
 Primeira Liga,2027-04-02T23:00:00Z,Casa Pia AC,FC Alverca,Casa Pia AC,FC Alverca,24,24,READY,YES
 Primeira Liga,2027-04-02T23:00:00Z,FC Arouca,FC Famalicão,FC Arouca,FC Famalicão,24,25,READY,YES
 Primeira Liga,2027-04-02T23:00:00Z,FC Porto,Vitória SC,FC Porto,Vitória SC,24,24,READY,YES
 Primeira Liga,2027-04-02T23:00:00Z,Gil Vicente FC,Santa Clara,Gil Vicente FC,CD Santa Clara,25,24,READY,YES
-Primeira Liga,2027-04-02T23:00:00Z,Marítimo M.,Estoril Praia,Marítimo M.,GD Estoril Praia,7,23,READY,YES
+Primeira Liga,2027-04-02T23:00:00Z,Marítimo M.,Estoril Praia,Marítimo M.,GD Estoril Praia,7,24,READY,YES
 Primeira Liga,2027-04-02T23:00:00Z,Moreirense FC,Sporting CP,Moreirense FC,Sporting Clube de Portugal,24,24,READY,YES
-Primeira Liga,2027-04-02T23:00:00Z,SC Braga,Rio Ave FC,Sporting Clube de Braga,Rio Ave FC,23,24,READY,YES
+Primeira Liga,2027-04-02T23:00:00Z,SC Braga,Rio Ave FC,Sporting Clube de Braga,Rio Ave FC,24,24,READY,YES
 Primeira Liga,2027-04-02T23:00:00Z,SL Benfica,Estrela Amadora,Sport Lisboa e Benfica,CF Estrela da Amadora,24,24,READY,YES
 Primeira Liga,2027-04-09T23:00:00Z,CD Nacional,Marítimo M.,CD Nacional,Marítimo M.,25,7,READY,YES
 Primeira Liga,2027-04-09T23:00:00Z,Estoril Praia,Gil Vicente FC,GD Estoril Praia,Gil Vicente FC,24,24,READY,YES
 Primeira Liga,2027-04-09T23:00:00Z,Estrela Amadora,Vitória SC,CF Estrela da Amadora,Vitória SC,25,24,READY,YES
-Primeira Liga,2027-04-09T23:00:00Z,FC Alverca,Académico,FC Alverca,Académico,25,7,READY,YES
+Primeira Liga,2027-04-09T23:00:00Z,FC Alverca,Académico,FC Alverca,Académico,25,8,READY,YES
 Primeira Liga,2027-04-09T23:00:00Z,FC Famalicão,SL Benfica,FC Famalicão,Sport Lisboa e Benfica,24,25,READY,YES
 Primeira Liga,2027-04-09T23:00:00Z,Rio Ave FC,FC Arouca,Rio Ave FC,FC Arouca,25,25,READY,YES
-Primeira Liga,2027-04-09T23:00:00Z,SC Braga,Casa Pia AC,Sporting Clube de Braga,Casa Pia AC,23,25,READY,YES
+Primeira Liga,2027-04-09T23:00:00Z,SC Braga,Casa Pia AC,Sporting Clube de Braga,Casa Pia AC,24,25,READY,YES
 Primeira Liga,2027-04-09T23:00:00Z,Santa Clara,Moreirense FC,CD Santa Clara,Moreirense FC,25,25,READY,YES
-Primeira Liga,2027-04-09T23:00:00Z,Sporting CP,FC Porto,Sporting Clube de Portugal,FC Porto,24,25,READY,YES
+Primeira Liga,2027-04-09T23:00:00Z,Sporting CP,FC Porto,Sporting Clube de Portugal,FC Porto,25,25,READY,YES
 Primeira Liga,2027-04-16T23:00:00Z,Académico,FC Famalicão,Académico,FC Famalicão,7,25,READY,YES
 Primeira Liga,2027-04-16T23:00:00Z,Casa Pia AC,Rio Ave FC,Casa Pia AC,Rio Ave FC,24,24,READY,YES
 Primeira Liga,2027-04-16T23:00:00Z,FC Arouca,SC Braga,FC Arouca,Sporting Clube de Braga,24,25,READY,YES
@@ -1299,16 +1297,16 @@ Primeira Liga,2027-04-16T23:00:00Z,Gil Vicente FC,Estrela Amadora,Gil Vicente FC
 Primeira Liga,2027-04-16T23:00:00Z,Marítimo M.,Sporting CP,Marítimo M.,Sporting Clube de Portugal,7,24,READY,YES
 Primeira Liga,2027-04-16T23:00:00Z,Moreirense FC,FC Alverca,Moreirense FC,FC Alverca,24,24,READY,YES
 Primeira Liga,2027-04-16T23:00:00Z,SL Benfica,CD Nacional,Sport Lisboa e Benfica,CD Nacional,24,24,READY,YES
-Primeira Liga,2027-04-16T23:00:00Z,Vitória SC,Estoril Praia,Vitória SC,GD Estoril Praia,25,23,READY,YES
+Primeira Liga,2027-04-16T23:00:00Z,Vitória SC,Estoril Praia,Vitória SC,GD Estoril Praia,25,24,READY,YES
 Primeira Liga,2027-04-23T23:00:00Z,CD Nacional,Casa Pia AC,CD Nacional,Casa Pia AC,25,25,READY,YES
 Primeira Liga,2027-04-23T23:00:00Z,Estrela Amadora,FC Porto,CF Estrela da Amadora,FC Porto,25,25,READY,YES
 Primeira Liga,2027-04-23T23:00:00Z,FC Alverca,Vitória SC,FC Alverca,Vitória SC,25,24,READY,YES
-Primeira Liga,2027-04-23T23:00:00Z,FC Arouca,Académico,FC Arouca,Académico,24,7,READY,YES
+Primeira Liga,2027-04-23T23:00:00Z,FC Arouca,Académico,FC Arouca,Académico,24,8,READY,YES
 Primeira Liga,2027-04-23T23:00:00Z,FC Famalicão,Moreirense FC,FC Famalicão,Moreirense FC,24,25,READY,YES
 Primeira Liga,2027-04-23T23:00:00Z,Rio Ave FC,Marítimo M.,Rio Ave FC,Marítimo M.,25,7,READY,YES
-Primeira Liga,2027-04-23T23:00:00Z,SC Braga,SL Benfica,Sporting Clube de Braga,Sport Lisboa e Benfica,23,25,READY,YES
-Primeira Liga,2027-04-23T23:00:00Z,Santa Clara,Estoril Praia,CD Santa Clara,GD Estoril Praia,25,23,READY,YES
-Primeira Liga,2027-04-23T23:00:00Z,Sporting CP,Gil Vicente FC,Sporting Clube de Portugal,Gil Vicente FC,24,24,READY,YES
+Primeira Liga,2027-04-23T23:00:00Z,SC Braga,SL Benfica,Sporting Clube de Braga,Sport Lisboa e Benfica,24,25,READY,YES
+Primeira Liga,2027-04-23T23:00:00Z,Santa Clara,Estoril Praia,CD Santa Clara,GD Estoril Praia,25,24,READY,YES
+Primeira Liga,2027-04-23T23:00:00Z,Sporting CP,Gil Vicente FC,Sporting Clube de Portugal,Gil Vicente FC,25,24,READY,YES
 Primeira Liga,2027-04-30T23:00:00Z,Académico,SC Braga,Académico,Sporting Clube de Braga,7,25,READY,YES
 Primeira Liga,2027-04-30T23:00:00Z,Casa Pia AC,FC Arouca,Casa Pia AC,FC Arouca,24,25,READY,YES
 Primeira Liga,2027-04-30T23:00:00Z,Estoril Praia,Sporting CP,GD Estoril Praia,Sporting Clube de Portugal,24,24,READY,YES
@@ -1321,13 +1319,13 @@ Primeira Liga,2027-04-30T23:00:00Z,Vitória SC,Santa Clara,Vitória SC,CD Santa 
 Primeira Liga,2027-05-07T23:00:00Z,Académico,Moreirense FC,Académico,Moreirense FC,7,25,READY,YES
 Primeira Liga,2027-05-07T23:00:00Z,CD Nacional,FC Porto,CD Nacional,FC Porto,25,25,READY,YES
 Primeira Liga,2027-05-07T23:00:00Z,Estrela Amadora,Santa Clara,CF Estrela da Amadora,CD Santa Clara,25,24,READY,YES
-Primeira Liga,2027-05-07T23:00:00Z,FC Alverca,Estoril Praia,FC Alverca,GD Estoril Praia,25,23,READY,YES
+Primeira Liga,2027-05-07T23:00:00Z,FC Alverca,Estoril Praia,FC Alverca,GD Estoril Praia,25,24,READY,YES
 Primeira Liga,2027-05-07T23:00:00Z,FC Arouca,Gil Vicente FC,FC Arouca,Gil Vicente FC,24,24,READY,YES
 Primeira Liga,2027-05-07T23:00:00Z,FC Famalicão,Casa Pia AC,FC Famalicão,Casa Pia AC,24,25,READY,YES
 Primeira Liga,2027-05-07T23:00:00Z,Rio Ave FC,Vitória SC,Rio Ave FC,Vitória SC,25,24,READY,YES
-Primeira Liga,2027-05-07T23:00:00Z,SC Braga,Marítimo M.,Sporting Clube de Braga,Marítimo M.,23,7,READY,YES
-Primeira Liga,2027-05-07T23:00:00Z,Sporting CP,SL Benfica,Sporting Clube de Portugal,Sport Lisboa e Benfica,24,25,READY,YES
-Primeira Liga,2027-05-14T23:00:00Z,Casa Pia AC,Académico,Casa Pia AC,Académico,24,7,READY,YES
+Primeira Liga,2027-05-07T23:00:00Z,SC Braga,Marítimo M.,Sporting Clube de Braga,Marítimo M.,24,7,READY,YES
+Primeira Liga,2027-05-07T23:00:00Z,Sporting CP,SL Benfica,Sporting Clube de Portugal,Sport Lisboa e Benfica,25,25,READY,YES
+Primeira Liga,2027-05-14T23:00:00Z,Casa Pia AC,Académico,Casa Pia AC,Académico,24,8,READY,YES
 Primeira Liga,2027-05-14T23:00:00Z,Estoril Praia,Estrela Amadora,GD Estoril Praia,CF Estrela da Amadora,24,24,READY,YES
 Primeira Liga,2027-05-14T23:00:00Z,FC Porto,SC Braga,FC Porto,Sporting Clube de Braga,24,25,READY,YES
 Primeira Liga,2027-05-14T23:00:00Z,Gil Vicente FC,CD Nacional,Gil Vicente FC,CD Nacional,25,24,READY,YES
@@ -2570,46 +2568,46 @@ Ekstraklasa,2027-05-01T16:00:00Z,Rakow,Legia,,,0,0,UNMATCHED_TEAM_NAME,YES
 Ekstraklasa,2027-05-01T16:00:00Z,Wieczysta Krakow,Gornik Zabrze,,,0,0,UNMATCHED_TEAM_NAME,YES
 Ekstraklasa,2027-05-01T16:00:00Z,Wisla Plock,Motor Lublin,,,0,0,UNMATCHED_TEAM_NAME,YES
 Ekstraklasa,2027-05-01T16:00:00Z,Zaglebie,Lech Poznan,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-01-30T14:00:00Z,Bohemians,Slavia Prague,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-01-30T14:00:00Z,FK Pardubice,Sigma Olomouc,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-01-30T14:00:00Z,Liberec,Zlin,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-01-30T14:00:00Z,Ostrava,Jablonec,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-01-30T14:00:00Z,Plzen,Hradec Kralove,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-01-30T14:00:00Z,Slovacko,Mlada Boleslav,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-01-30T14:00:00Z,Sparta Prague,Artis Brno,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-01-30T14:00:00Z,Zbrojovka Brno,Teplice,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-06T14:00:00Z,Artis Brno,FK Pardubice,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-06T14:00:00Z,Hradec Kralove,Liberec,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-06T14:00:00Z,Jablonec,Teplice,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-06T14:00:00Z,Mlada Boleslav,Bohemians,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-06T14:00:00Z,Sigma Olomouc,Ostrava,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-06T14:00:00Z,Slavia Prague,Sparta Prague,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-06T14:00:00Z,Slovacko,Plzen,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-06T14:00:00Z,Zlin,Zbrojovka Brno,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-13T14:00:00Z,Bohemians,Sigma Olomouc,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-13T14:00:00Z,FK Pardubice,Slovacko,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-13T14:00:00Z,Liberec,Jablonec,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-13T14:00:00Z,Ostrava,Mlada Boleslav,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-13T14:00:00Z,Plzen,Artis Brno,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-13T14:00:00Z,Sparta Prague,Hradec Kralove,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-13T14:00:00Z,Teplice,Zlin,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-13T14:00:00Z,Zbrojovka Brno,Slavia Prague,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-20T14:00:00Z,Artis Brno,Zbrojovka Brno,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-20T14:00:00Z,FK Pardubice,Ostrava,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-20T14:00:00Z,Hradec Kralove,Zlin,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-20T14:00:00Z,Jablonec,Sparta Prague,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-20T14:00:00Z,Mlada Boleslav,Liberec,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-20T14:00:00Z,Sigma Olomouc,Plzen,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-20T14:00:00Z,Slavia Prague,Teplice,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-20T14:00:00Z,Slovacko,Bohemians,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-27T14:00:00Z,Bohemians,FK Pardubice,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-27T14:00:00Z,Liberec,Artis Brno,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-27T14:00:00Z,Ostrava,Slovacko,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-27T14:00:00Z,Plzen,Slavia Prague,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-27T14:00:00Z,Sparta Prague,Sigma Olomouc,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-27T14:00:00Z,Teplice,Hradec Kralove,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-27T14:00:00Z,Zbrojovka Brno,Mlada Boleslav,,,0,0,UNMATCHED_TEAM_NAME,YES
-Chance Liga,2027-02-27T14:00:00Z,Zlin,Jablonec,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-01-30T11:30:00Z,Liberec,Zlin,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-01-30T13:30:00Z,FK Pardubice,Sigma Olomouc,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-01-30T15:30:00Z,Ostrava,Jablonec,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-01-30T17:30:00Z,Zbrojovka Brno,Teplice,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-01-31T11:30:00Z,Slovacko,Mlada Boleslav,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-01-31T13:30:00Z,Bohemians,Slavia Prague,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-01-31T15:30:00Z,Plzen,Hradec Kralove,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-01-31T17:30:00Z,Sparta Prague,Artis Brno,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-06T11:30:00Z,Artis Brno,FK Pardubice,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-06T13:30:00Z,Slovacko,Plzen,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-06T15:30:00Z,Hradec Kralove,Liberec,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-06T17:30:00Z,Sigma Olomouc,Ostrava,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-07T11:30:00Z,Jablonec,Teplice,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-07T13:30:00Z,Mlada Boleslav,Bohemians,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-07T15:30:00Z,Zlin,Zbrojovka Brno,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-07T17:30:00Z,Slavia Prague,Sparta Prague,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-13T11:30:00Z,FK Pardubice,Slovacko,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-13T13:30:00Z,Zbrojovka Brno,Slavia Prague,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-13T15:30:00Z,Liberec,Jablonec,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-13T17:30:00Z,Sparta Prague,Hradec Kralove,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-14T11:30:00Z,Plzen,Artis Brno,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-14T13:30:00Z,Teplice,Zlin,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-14T15:30:00Z,Ostrava,Mlada Boleslav,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-14T17:30:00Z,Bohemians,Sigma Olomouc,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-20T11:30:00Z,Mlada Boleslav,Liberec,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-20T13:30:00Z,FK Pardubice,Ostrava,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-20T15:30:00Z,Slavia Prague,Teplice,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-20T17:30:00Z,Artis Brno,Zbrojovka Brno,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-21T11:30:00Z,Hradec Kralove,Zlin,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-21T13:30:00Z,Sigma Olomouc,Plzen,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-21T15:30:00Z,Slovacko,Bohemians,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-21T17:30:00Z,Jablonec,Sparta Prague,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-27T11:30:00Z,Ostrava,Slovacko,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-27T13:30:00Z,Liberec,Artis Brno,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-27T15:30:00Z,Bohemians,FK Pardubice,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-27T17:30:00Z,Zbrojovka Brno,Mlada Boleslav,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-28T11:30:00Z,Teplice,Hradec Kralove,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-28T13:30:00Z,Sparta Prague,Sigma Olomouc,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-28T15:30:00Z,Zlin,Jablonec,,,0,0,UNMATCHED_TEAM_NAME,YES
+Chance Liga,2027-02-28T17:30:00Z,Plzen,Slavia Prague,,,0,0,UNMATCHED_TEAM_NAME,YES
 Chance Liga,2027-03-06T14:00:00Z,Artis Brno,Hradec Kralove,,,0,0,UNMATCHED_TEAM_NAME,YES
 Chance Liga,2027-03-06T14:00:00Z,FK Pardubice,Sparta Prague,,,0,0,UNMATCHED_TEAM_NAME,YES
 Chance Liga,2027-03-06T14:00:00Z,Jablonec,Zbrojovka Brno,,,0,0,UNMATCHED_TEAM_NAME,YES

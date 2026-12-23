@@ -1162,8 +1162,6 @@ Eredivisie,2027-05-23T12:30:00Z,Sparta Rotterdam,Fortuna Sittard
 Eredivisie,2027-05-23T12:30:00Z,Telstar,Excelsior Rotterdam
 Eredivisie,2027-05-23T12:30:00Z,Willem II,Go Ahead Eagles
 Eredivisie,2027-05-23T12:30:00Z,sc Heerenveen,PSV
-Primeira Liga,2026-12-22T18:45:00Z,SC Braga,Académico
-Primeira Liga,2026-12-22T20:45:00Z,Sporting CP,Estoril Praia
 Primeira Liga,2026-12-27T15:30:00Z,Santa Clara,Estrela Amadora
 Primeira Liga,2026-12-28T18:00:00Z,Marítimo M.,SC Braga
 Primeira Liga,2026-12-28T18:45:00Z,Gil Vicente FC,FC Arouca
@@ -2570,46 +2568,46 @@ Ekstraklasa,2027-05-01T16:00:00Z,Rakow,Legia
 Ekstraklasa,2027-05-01T16:00:00Z,Wieczysta Krakow,Gornik Zabrze
 Ekstraklasa,2027-05-01T16:00:00Z,Wisla Plock,Motor Lublin
 Ekstraklasa,2027-05-01T16:00:00Z,Zaglebie,Lech Poznan
-Chance Liga,2027-01-30T14:00:00Z,Bohemians,Slavia Prague
-Chance Liga,2027-01-30T14:00:00Z,FK Pardubice,Sigma Olomouc
-Chance Liga,2027-01-30T14:00:00Z,Liberec,Zlin
-Chance Liga,2027-01-30T14:00:00Z,Ostrava,Jablonec
-Chance Liga,2027-01-30T14:00:00Z,Plzen,Hradec Kralove
-Chance Liga,2027-01-30T14:00:00Z,Slovacko,Mlada Boleslav
-Chance Liga,2027-01-30T14:00:00Z,Sparta Prague,Artis Brno
-Chance Liga,2027-01-30T14:00:00Z,Zbrojovka Brno,Teplice
-Chance Liga,2027-02-06T14:00:00Z,Artis Brno,FK Pardubice
-Chance Liga,2027-02-06T14:00:00Z,Hradec Kralove,Liberec
-Chance Liga,2027-02-06T14:00:00Z,Jablonec,Teplice
-Chance Liga,2027-02-06T14:00:00Z,Mlada Boleslav,Bohemians
-Chance Liga,2027-02-06T14:00:00Z,Sigma Olomouc,Ostrava
-Chance Liga,2027-02-06T14:00:00Z,Slavia Prague,Sparta Prague
-Chance Liga,2027-02-06T14:00:00Z,Slovacko,Plzen
-Chance Liga,2027-02-06T14:00:00Z,Zlin,Zbrojovka Brno
-Chance Liga,2027-02-13T14:00:00Z,Bohemians,Sigma Olomouc
-Chance Liga,2027-02-13T14:00:00Z,FK Pardubice,Slovacko
-Chance Liga,2027-02-13T14:00:00Z,Liberec,Jablonec
-Chance Liga,2027-02-13T14:00:00Z,Ostrava,Mlada Boleslav
-Chance Liga,2027-02-13T14:00:00Z,Plzen,Artis Brno
-Chance Liga,2027-02-13T14:00:00Z,Sparta Prague,Hradec Kralove
-Chance Liga,2027-02-13T14:00:00Z,Teplice,Zlin
-Chance Liga,2027-02-13T14:00:00Z,Zbrojovka Brno,Slavia Prague
-Chance Liga,2027-02-20T14:00:00Z,Artis Brno,Zbrojovka Brno
-Chance Liga,2027-02-20T14:00:00Z,FK Pardubice,Ostrava
-Chance Liga,2027-02-20T14:00:00Z,Hradec Kralove,Zlin
-Chance Liga,2027-02-20T14:00:00Z,Jablonec,Sparta Prague
-Chance Liga,2027-02-20T14:00:00Z,Mlada Boleslav,Liberec
-Chance Liga,2027-02-20T14:00:00Z,Sigma Olomouc,Plzen
-Chance Liga,2027-02-20T14:00:00Z,Slavia Prague,Teplice
-Chance Liga,2027-02-20T14:00:00Z,Slovacko,Bohemians
-Chance Liga,2027-02-27T14:00:00Z,Bohemians,FK Pardubice
-Chance Liga,2027-02-27T14:00:00Z,Liberec,Artis Brno
-Chance Liga,2027-02-27T14:00:00Z,Ostrava,Slovacko
-Chance Liga,2027-02-27T14:00:00Z,Plzen,Slavia Prague
-Chance Liga,2027-02-27T14:00:00Z,Sparta Prague,Sigma Olomouc
-Chance Liga,2027-02-27T14:00:00Z,Teplice,Hradec Kralove
-Chance Liga,2027-02-27T14:00:00Z,Zbrojovka Brno,Mlada Boleslav
-Chance Liga,2027-02-27T14:00:00Z,Zlin,Jablonec
+Chance Liga,2027-01-30T11:30:00Z,Liberec,Zlin
+Chance Liga,2027-01-30T13:30:00Z,FK Pardubice,Sigma Olomouc
+Chance Liga,2027-01-30T15:30:00Z,Ostrava,Jablonec
+Chance Liga,2027-01-30T17:30:00Z,Zbrojovka Brno,Teplice
+Chance Liga,2027-01-31T11:30:00Z,Slovacko,Mlada Boleslav
+Chance Liga,2027-01-31T13:30:00Z,Bohemians,Slavia Prague
+Chance Liga,2027-01-31T15:30:00Z,Plzen,Hradec Kralove
+Chance Liga,2027-01-31T17:30:00Z,Sparta Prague,Artis Brno
+Chance Liga,2027-02-06T11:30:00Z,Artis Brno,FK Pardubice
+Chance Liga,2027-02-06T13:30:00Z,Slovacko,Plzen
+Chance Liga,2027-02-06T15:30:00Z,Hradec Kralove,Liberec
+Chance Liga,2027-02-06T17:30:00Z,Sigma Olomouc,Ostrava
+Chance Liga,2027-02-07T11:30:00Z,Jablonec,Teplice
+Chance Liga,2027-02-07T13:30:00Z,Mlada Boleslav,Bohemians
+Chance Liga,2027-02-07T15:30:00Z,Zlin,Zbrojovka Brno
+Chance Liga,2027-02-07T17:30:00Z,Slavia Prague,Sparta Prague
+Chance Liga,2027-02-13T11:30:00Z,FK Pardubice,Slovacko
+Chance Liga,2027-02-13T13:30:00Z,Zbrojovka Brno,Slavia Prague
+Chance Liga,2027-02-13T15:30:00Z,Liberec,Jablonec
+Chance Liga,2027-02-13T17:30:00Z,Sparta Prague,Hradec Kralove
+Chance Liga,2027-02-14T11:30:00Z,Plzen,Artis Brno
+Chance Liga,2027-02-14T13:30:00Z,Teplice,Zlin
+Chance Liga,2027-02-14T15:30:00Z,Ostrava,Mlada Boleslav
+Chance Liga,2027-02-14T17:30:00Z,Bohemians,Sigma Olomouc
+Chance Liga,2027-02-20T11:30:00Z,Mlada Boleslav,Liberec
+Chance Liga,2027-02-20T13:30:00Z,FK Pardubice,Ostrava
+Chance Liga,2027-02-20T15:30:00Z,Slavia Prague,Teplice
+Chance Liga,2027-02-20T17:30:00Z,Artis Brno,Zbrojovka Brno
+Chance Liga,2027-02-21T11:30:00Z,Hradec Kralove,Zlin
+Chance Liga,2027-02-21T13:30:00Z,Sigma Olomouc,Plzen
+Chance Liga,2027-02-21T15:30:00Z,Slovacko,Bohemians
+Chance Liga,2027-02-21T17:30:00Z,Jablonec,Sparta Prague
+Chance Liga,2027-02-27T11:30:00Z,Ostrava,Slovacko
+Chance Liga,2027-02-27T13:30:00Z,Liberec,Artis Brno
+Chance Liga,2027-02-27T15:30:00Z,Bohemians,FK Pardubice
+Chance Liga,2027-02-27T17:30:00Z,Zbrojovka Brno,Mlada Boleslav
+Chance Liga,2027-02-28T11:30:00Z,Teplice,Hradec Kralove
+Chance Liga,2027-02-28T13:30:00Z,Sparta Prague,Sigma Olomouc
+Chance Liga,2027-02-28T15:30:00Z,Zlin,Jablonec
+Chance Liga,2027-02-28T17:30:00Z,Plzen,Slavia Prague
 Chance Liga,2027-03-06T14:00:00Z,Artis Brno,Hradec Kralove
 Chance Liga,2027-03-06T14:00:00Z,FK Pardubice,Sparta Prague
 Chance Liga,2027-03-06T14:00:00Z,Jablonec,Zbrojovka Brno
