@@ -1,11 +1,4 @@
 league,date,home,away
-Premier League,2026-12-26T12:30:00Z,Aston Villa,Leeds
-Premier League,2026-12-26T15:00:00Z,Everton,Sunderland
-Premier League,2026-12-26T15:00:00Z,Fulham,Brighton
-Premier League,2026-12-26T15:00:00Z,Ipswich,Brentford
-Premier League,2026-12-26T15:00:00Z,Spurs,Bournemouth
-Premier League,2026-12-26T17:30:00Z,Hull,Liverpool
-Premier League,2026-12-26T20:00:00Z,Newcastle,Man City
 Premier League,2026-12-27T14:00:00Z,Coventry,Chelsea
 Premier League,2026-12-27T16:30:00Z,Man Utd,Nott'm Forest
 Premier League,2026-12-27T19:00:00Z,Crystal Palace,Arsenal
@@ -1334,18 +1327,6 @@ Primeira Liga,2027-05-14T23:00:00Z,Moreirense FC,Rio Ave FC
 Primeira Liga,2027-05-14T23:00:00Z,SL Benfica,FC Arouca
 Primeira Liga,2027-05-14T23:00:00Z,Santa Clara,Sporting CP
 Primeira Liga,2027-05-14T23:00:00Z,Vitória SC,FC Famalicão
-English Championship,2026-12-26T12:30:00Z,Bolton Wanderers,Burnley
-English Championship,2026-12-26T12:30:00Z,Sheffield United,Middlesbrough
-English Championship,2026-12-26T15:00:00Z,Blackburn Rovers,Birmingham City
-English Championship,2026-12-26T15:00:00Z,Cardiff City,Millwall
-English Championship,2026-12-26T15:00:00Z,Charlton Athletic,Southampton
-English Championship,2026-12-26T15:00:00Z,Lincoln City,West Bromwich Albion
-English Championship,2026-12-26T15:00:00Z,Portsmouth,Watford
-English Championship,2026-12-26T15:00:00Z,Preston North End,Derby County
-English Championship,2026-12-26T15:00:00Z,Queens Park Rangers,Bristol City
-English Championship,2026-12-26T15:00:00Z,Stoke City,Wrexham
-English Championship,2026-12-26T15:00:00Z,West Ham United,Norwich City
-English Championship,2026-12-26T15:00:00Z,Wolverhampton Wanderers,Swansea City
 English Championship,2026-12-29T18:00:00Z,Wrexham,Blackburn Rovers
 English Championship,2026-12-29T19:45:00Z,Bristol City,Stoke City
 English Championship,2026-12-29T19:45:00Z,Burnley,Lincoln City
@@ -1698,11 +1679,6 @@ UEFA Europa League,2027-01-28T20:00:00Z,Sunderland,Levski Sofia
 UEFA Europa League,2027-01-28T20:00:00Z,Torreense,Olympiacos
 UEFA Europa League,2027-01-28T20:00:00Z,Union SG,Celtic
 UEFA Europa League,2027-01-28T20:00:00Z,Viktoria Plzen,Jagiellonia
-Belgian Pro League,2026-12-26T12:30:00Z,Club Brugge,Royal Charleroi SC
-Belgian Pro League,2026-12-26T15:00:00Z,KV Kortrijk,Cercle Brugge KSV
-Belgian Pro League,2026-12-26T17:15:00Z,OH Leuven,KVC Westerlo
-Belgian Pro League,2026-12-26T19:45:00Z,RAAL La Louvière,Waasland-Beveren
-Belgian Pro League,2026-12-26T19:45:00Z,Standard Liege,Union St.-Gilloise
 Belgian Pro League,2026-12-27T12:30:00Z,Anderlecht,Sint-Truidense
 Belgian Pro League,2026-12-27T15:00:00Z,Racing Genk,Lommel SK
 Belgian Pro League,2026-12-27T17:30:00Z,KAA Gent,Antwerp
@@ -2031,11 +2007,6 @@ Süper Lig,2027-05-22T21:00:00Z,Kasimpasa,Kocaelispor
 Süper Lig,2027-05-22T21:00:00Z,Konyaspor,Çorum
 Süper Lig,2027-05-22T21:00:00Z,Samsunspor,Eyüpspor
 Süper Lig,2027-05-22T21:00:00Z,Trabzonspor,Erzurumspor
-Scottish Premiership,2026-12-26T15:00:00Z,Celtic,Motherwell
-Scottish Premiership,2026-12-26T15:00:00Z,Dundee,St. Mirren
-Scottish Premiership,2026-12-26T15:00:00Z,Falkirk,Dundee United
-Scottish Premiership,2026-12-26T15:00:00Z,St. Johnstone,Aberdeen
-Scottish Premiership,2026-12-26T17:45:00Z,Kilmarnock,Rangers
 Scottish Premiership,2026-12-27T12:00:00Z,Heart of Midlothian,Hibernian
 Scottish Premiership,2026-12-30T19:45:00Z,Aberdeen,Motherwell
 Scottish Premiership,2026-12-30T19:45:00Z,Dundee United,Celtic
