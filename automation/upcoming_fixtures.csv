@@ -1,7 +1,4 @@
 league,date,home,away
-Premier League,2026-12-27T14:00:00Z,Coventry,Chelsea
-Premier League,2026-12-27T16:30:00Z,Man Utd,Nott'm Forest
-Premier League,2026-12-27T19:00:00Z,Crystal Palace,Arsenal
 Premier League,2026-12-29T19:30:00Z,Hull,Leeds
 Premier League,2026-12-29T19:30:00Z,Spurs,Brighton
 Premier League,2026-12-29T20:15:00Z,Everton,Man City
@@ -1155,8 +1152,7 @@ Eredivisie,2027-05-23T12:30:00Z,Sparta Rotterdam,Fortuna Sittard
 Eredivisie,2027-05-23T12:30:00Z,Telstar,Excelsior Rotterdam
 Eredivisie,2027-05-23T12:30:00Z,Willem II,Go Ahead Eagles
 Eredivisie,2027-05-23T12:30:00Z,sc Heerenveen,PSV
-Primeira Liga,2026-12-27T15:30:00Z,Santa Clara,Estrela Amadora
-Primeira Liga,2026-12-28T18:00:00Z,Marítimo M.,SC Braga
+Primeira Liga,2026-12-28T18:00:00Z,Marítimo,SC Braga
 Primeira Liga,2026-12-28T18:45:00Z,Gil Vicente FC,FC Arouca
 Primeira Liga,2026-12-28T20:45:00Z,FC Porto,CD Nacional
 Primeira Liga,2026-12-29T18:45:00Z,Casa Pia AC,FC Famalicão
@@ -1165,9 +1161,9 @@ Primeira Liga,2026-12-30T20:15:00Z,Estoril Praia,FC Alverca
 Primeira Liga,2027-01-02T20:30:00Z,Sporting CP,Santa Clara
 Primeira Liga,2027-01-03T15:30:00Z,Moreirense FC,Académico
 Primeira Liga,2027-01-03T20:30:00Z,Vitória SC,Rio Ave FC
-Primeira Liga,2027-01-04T20:15:00Z,Estoril Praia,Marítimo M.
+Primeira Liga,2027-01-04T20:15:00Z,Estoril Praia,Marítimo
 Primeira Liga,2027-01-10T15:30:00Z,CD Nacional,Gil Vicente FC
-Primeira Liga,2027-01-10T15:30:00Z,FC Alverca,Marítimo M.
+Primeira Liga,2027-01-10T15:30:00Z,FC Alverca,Marítimo
 Primeira Liga,2027-01-10T18:00:00Z,Académico,Casa Pia AC
 Primeira Liga,2027-01-10T18:00:00Z,FC Arouca,SL Benfica
 Primeira Liga,2027-01-10T18:00:00Z,Rio Ave FC,Moreirense FC
@@ -1178,7 +1174,7 @@ Primeira Liga,2027-01-15T20:15:00Z,FC Alverca,FC Porto
 Primeira Liga,2027-01-16T15:30:00Z,CD Nacional,Santa Clara
 Primeira Liga,2027-01-16T18:00:00Z,SC Braga,Moreirense FC
 Primeira Liga,2027-01-16T20:30:00Z,Sporting CP,Estrela Amadora
-Primeira Liga,2027-01-17T15:30:00Z,Casa Pia AC,Marítimo M.
+Primeira Liga,2027-01-17T15:30:00Z,Casa Pia AC,Marítimo
 Primeira Liga,2027-01-17T18:00:00Z,Académico,SL Benfica
 Primeira Liga,2027-01-17T20:30:00Z,Rio Ave FC,Gil Vicente FC
 Primeira Liga,2027-01-18T18:45:00Z,FC Famalicão,Estoril Praia
@@ -1187,12 +1183,12 @@ Primeira Liga,2027-01-24T00:00:00Z,Estoril Praia,CD Nacional
 Primeira Liga,2027-01-24T00:00:00Z,Estrela Amadora,FC Alverca
 Primeira Liga,2027-01-24T00:00:00Z,FC Porto,Rio Ave FC
 Primeira Liga,2027-01-24T00:00:00Z,Gil Vicente FC,SC Braga
-Primeira Liga,2027-01-24T00:00:00Z,Marítimo M.,FC Famalicão
+Primeira Liga,2027-01-24T00:00:00Z,Marítimo,FC Famalicão
 Primeira Liga,2027-01-24T00:00:00Z,Moreirense FC,FC Arouca
 Primeira Liga,2027-01-24T00:00:00Z,SL Benfica,Casa Pia AC
 Primeira Liga,2027-01-24T00:00:00Z,Santa Clara,Académico
 Primeira Liga,2027-01-24T00:00:00Z,Vitória SC,Sporting CP
-Primeira Liga,2027-01-31T00:00:00Z,Académico,Marítimo M.
+Primeira Liga,2027-01-31T00:00:00Z,Académico,Marítimo
 Primeira Liga,2027-01-31T00:00:00Z,CD Nacional,Vitória SC
 Primeira Liga,2027-01-31T00:00:00Z,Casa Pia AC,Gil Vicente FC
 Primeira Liga,2027-01-31T00:00:00Z,FC Alverca,Sporting CP
@@ -1205,7 +1201,7 @@ Primeira Liga,2027-02-07T00:00:00Z,Estoril Praia,SL Benfica
 Primeira Liga,2027-02-07T00:00:00Z,Estrela Amadora,CD Nacional
 Primeira Liga,2027-02-07T00:00:00Z,FC Porto,Académico
 Primeira Liga,2027-02-07T00:00:00Z,Gil Vicente FC,FC Famalicão
-Primeira Liga,2027-02-07T00:00:00Z,Marítimo M.,FC Arouca
+Primeira Liga,2027-02-07T00:00:00Z,Marítimo,FC Arouca
 Primeira Liga,2027-02-07T00:00:00Z,Moreirense FC,Casa Pia AC
 Primeira Liga,2027-02-07T00:00:00Z,Santa Clara,FC Alverca
 Primeira Liga,2027-02-07T00:00:00Z,Sporting CP,Rio Ave FC
@@ -1218,13 +1214,13 @@ Primeira Liga,2027-02-14T00:00:00Z,FC Famalicão,Estrela Amadora
 Primeira Liga,2027-02-14T00:00:00Z,Moreirense FC,FC Porto
 Primeira Liga,2027-02-14T00:00:00Z,Rio Ave FC,Santa Clara
 Primeira Liga,2027-02-14T00:00:00Z,SC Braga,FC Alverca
-Primeira Liga,2027-02-14T00:00:00Z,SL Benfica,Marítimo M.
+Primeira Liga,2027-02-14T00:00:00Z,SL Benfica,Marítimo
 Primeira Liga,2027-02-21T00:00:00Z,Estoril Praia,SC Braga
 Primeira Liga,2027-02-21T00:00:00Z,Estrela Amadora,Rio Ave FC
 Primeira Liga,2027-02-21T00:00:00Z,FC Alverca,CD Nacional
 Primeira Liga,2027-02-21T00:00:00Z,FC Porto,Casa Pia AC
 Primeira Liga,2027-02-21T00:00:00Z,Gil Vicente FC,SL Benfica
-Primeira Liga,2027-02-21T00:00:00Z,Marítimo M.,Moreirense FC
+Primeira Liga,2027-02-21T00:00:00Z,Marítimo,Moreirense FC
 Primeira Liga,2027-02-21T00:00:00Z,Santa Clara,FC Arouca
 Primeira Liga,2027-02-21T00:00:00Z,Sporting CP,FC Famalicão
 Primeira Liga,2027-02-21T00:00:00Z,Vitória SC,Académico
@@ -1232,7 +1228,7 @@ Primeira Liga,2027-02-28T00:00:00Z,Académico,Estrela Amadora
 Primeira Liga,2027-02-28T00:00:00Z,Casa Pia AC,Estoril Praia
 Primeira Liga,2027-02-28T00:00:00Z,FC Arouca,Sporting CP
 Primeira Liga,2027-02-28T00:00:00Z,FC Famalicão,CD Nacional
-Primeira Liga,2027-02-28T00:00:00Z,Marítimo M.,Gil Vicente FC
+Primeira Liga,2027-02-28T00:00:00Z,Marítimo,Gil Vicente FC
 Primeira Liga,2027-02-28T00:00:00Z,Moreirense FC,Vitória SC
 Primeira Liga,2027-02-28T00:00:00Z,Rio Ave FC,FC Alverca
 Primeira Liga,2027-02-28T00:00:00Z,SC Braga,Santa Clara
@@ -1241,7 +1237,7 @@ Primeira Liga,2027-03-07T00:00:00Z,CD Nacional,Rio Ave FC
 Primeira Liga,2027-03-07T00:00:00Z,Estoril Praia,Académico
 Primeira Liga,2027-03-07T00:00:00Z,Estrela Amadora,FC Arouca
 Primeira Liga,2027-03-07T00:00:00Z,FC Alverca,FC Famalicão
-Primeira Liga,2027-03-07T00:00:00Z,FC Porto,Marítimo M.
+Primeira Liga,2027-03-07T00:00:00Z,FC Porto,Marítimo
 Primeira Liga,2027-03-07T00:00:00Z,Gil Vicente FC,Moreirense FC
 Primeira Liga,2027-03-07T00:00:00Z,Santa Clara,Casa Pia AC
 Primeira Liga,2027-03-07T00:00:00Z,Sporting CP,SC Braga
@@ -1251,7 +1247,7 @@ Primeira Liga,2027-03-14T00:00:00Z,Casa Pia AC,Estrela Amadora
 Primeira Liga,2027-03-14T00:00:00Z,FC Arouca,FC Alverca
 Primeira Liga,2027-03-14T00:00:00Z,FC Famalicão,Rio Ave FC
 Primeira Liga,2027-03-14T00:00:00Z,FC Porto,Gil Vicente FC
-Primeira Liga,2027-03-14T00:00:00Z,Marítimo M.,Vitória SC
+Primeira Liga,2027-03-14T00:00:00Z,Marítimo,Vitória SC
 Primeira Liga,2027-03-14T00:00:00Z,Moreirense FC,Estoril Praia
 Primeira Liga,2027-03-14T00:00:00Z,SC Braga,CD Nacional
 Primeira Liga,2027-03-14T00:00:00Z,SL Benfica,Santa Clara
@@ -1261,7 +1257,7 @@ Primeira Liga,2027-03-21T00:00:00Z,Estrela Amadora,Moreirense FC
 Primeira Liga,2027-03-21T00:00:00Z,FC Alverca,SL Benfica
 Primeira Liga,2027-03-21T00:00:00Z,FC Famalicão,SC Braga
 Primeira Liga,2027-03-21T00:00:00Z,Rio Ave FC,Académico
-Primeira Liga,2027-03-21T00:00:00Z,Santa Clara,Marítimo M.
+Primeira Liga,2027-03-21T00:00:00Z,Santa Clara,Marítimo
 Primeira Liga,2027-03-21T00:00:00Z,Sporting CP,Casa Pia AC
 Primeira Liga,2027-03-21T00:00:00Z,Vitória SC,Gil Vicente FC
 Primeira Liga,2027-04-02T23:00:00Z,Académico,CD Nacional
@@ -1269,11 +1265,11 @@ Primeira Liga,2027-04-02T23:00:00Z,Casa Pia AC,FC Alverca
 Primeira Liga,2027-04-02T23:00:00Z,FC Arouca,FC Famalicão
 Primeira Liga,2027-04-02T23:00:00Z,FC Porto,Vitória SC
 Primeira Liga,2027-04-02T23:00:00Z,Gil Vicente FC,Santa Clara
-Primeira Liga,2027-04-02T23:00:00Z,Marítimo M.,Estoril Praia
+Primeira Liga,2027-04-02T23:00:00Z,Marítimo,Estoril Praia
 Primeira Liga,2027-04-02T23:00:00Z,Moreirense FC,Sporting CP
 Primeira Liga,2027-04-02T23:00:00Z,SC Braga,Rio Ave FC
 Primeira Liga,2027-04-02T23:00:00Z,SL Benfica,Estrela Amadora
-Primeira Liga,2027-04-09T23:00:00Z,CD Nacional,Marítimo M.
+Primeira Liga,2027-04-09T23:00:00Z,CD Nacional,Marítimo
 Primeira Liga,2027-04-09T23:00:00Z,Estoril Praia,Gil Vicente FC
 Primeira Liga,2027-04-09T23:00:00Z,Estrela Amadora,Vitória SC
 Primeira Liga,2027-04-09T23:00:00Z,FC Alverca,Académico
@@ -1287,7 +1283,7 @@ Primeira Liga,2027-04-16T23:00:00Z,Casa Pia AC,Rio Ave FC
 Primeira Liga,2027-04-16T23:00:00Z,FC Arouca,SC Braga
 Primeira Liga,2027-04-16T23:00:00Z,FC Porto,Santa Clara
 Primeira Liga,2027-04-16T23:00:00Z,Gil Vicente FC,Estrela Amadora
-Primeira Liga,2027-04-16T23:00:00Z,Marítimo M.,Sporting CP
+Primeira Liga,2027-04-16T23:00:00Z,Marítimo,Sporting CP
 Primeira Liga,2027-04-16T23:00:00Z,Moreirense FC,FC Alverca
 Primeira Liga,2027-04-16T23:00:00Z,SL Benfica,CD Nacional
 Primeira Liga,2027-04-16T23:00:00Z,Vitória SC,Estoril Praia
@@ -1296,7 +1292,7 @@ Primeira Liga,2027-04-23T23:00:00Z,Estrela Amadora,FC Porto
 Primeira Liga,2027-04-23T23:00:00Z,FC Alverca,Vitória SC
 Primeira Liga,2027-04-23T23:00:00Z,FC Arouca,Académico
 Primeira Liga,2027-04-23T23:00:00Z,FC Famalicão,Moreirense FC
-Primeira Liga,2027-04-23T23:00:00Z,Rio Ave FC,Marítimo M.
+Primeira Liga,2027-04-23T23:00:00Z,Rio Ave FC,Marítimo
 Primeira Liga,2027-04-23T23:00:00Z,SC Braga,SL Benfica
 Primeira Liga,2027-04-23T23:00:00Z,Santa Clara,Estoril Praia
 Primeira Liga,2027-04-23T23:00:00Z,Sporting CP,Gil Vicente FC
@@ -1305,7 +1301,7 @@ Primeira Liga,2027-04-30T23:00:00Z,Casa Pia AC,FC Arouca
 Primeira Liga,2027-04-30T23:00:00Z,Estoril Praia,Sporting CP
 Primeira Liga,2027-04-30T23:00:00Z,FC Porto,FC Famalicão
 Primeira Liga,2027-04-30T23:00:00Z,Gil Vicente FC,FC Alverca
-Primeira Liga,2027-04-30T23:00:00Z,Marítimo M.,Estrela Amadora
+Primeira Liga,2027-04-30T23:00:00Z,Marítimo,Estrela Amadora
 Primeira Liga,2027-04-30T23:00:00Z,Moreirense FC,CD Nacional
 Primeira Liga,2027-04-30T23:00:00Z,SL Benfica,Rio Ave FC
 Primeira Liga,2027-04-30T23:00:00Z,Vitória SC,Santa Clara
@@ -1316,13 +1312,13 @@ Primeira Liga,2027-05-07T23:00:00Z,FC Alverca,Estoril Praia
 Primeira Liga,2027-05-07T23:00:00Z,FC Arouca,Gil Vicente FC
 Primeira Liga,2027-05-07T23:00:00Z,FC Famalicão,Casa Pia AC
 Primeira Liga,2027-05-07T23:00:00Z,Rio Ave FC,Vitória SC
-Primeira Liga,2027-05-07T23:00:00Z,SC Braga,Marítimo M.
+Primeira Liga,2027-05-07T23:00:00Z,SC Braga,Marítimo
 Primeira Liga,2027-05-07T23:00:00Z,Sporting CP,SL Benfica
 Primeira Liga,2027-05-14T23:00:00Z,Casa Pia AC,Académico
 Primeira Liga,2027-05-14T23:00:00Z,Estoril Praia,Estrela Amadora
 Primeira Liga,2027-05-14T23:00:00Z,FC Porto,SC Braga
 Primeira Liga,2027-05-14T23:00:00Z,Gil Vicente FC,CD Nacional
-Primeira Liga,2027-05-14T23:00:00Z,Marítimo M.,FC Alverca
+Primeira Liga,2027-05-14T23:00:00Z,Marítimo,FC Alverca
 Primeira Liga,2027-05-14T23:00:00Z,Moreirense FC,Rio Ave FC
 Primeira Liga,2027-05-14T23:00:00Z,SL Benfica,FC Arouca
 Primeira Liga,2027-05-14T23:00:00Z,Santa Clara,Sporting CP
@@ -1679,10 +1675,6 @@ UEFA Europa League,2027-01-28T20:00:00Z,Sunderland,Levski Sofia
 UEFA Europa League,2027-01-28T20:00:00Z,Torreense,Olympiacos
 UEFA Europa League,2027-01-28T20:00:00Z,Union SG,Celtic
 UEFA Europa League,2027-01-28T20:00:00Z,Viktoria Plzen,Jagiellonia
-Belgian Pro League,2026-12-27T12:30:00Z,Anderlecht,Sint-Truidense
-Belgian Pro League,2026-12-27T15:00:00Z,Racing Genk,Lommel SK
-Belgian Pro League,2026-12-27T17:30:00Z,KAA Gent,Antwerp
-Belgian Pro League,2026-12-27T18:15:00Z,KV Mechelen,Zulte-Waregem
 Belgian Pro League,2027-01-15T19:45:00Z,Waasland-Beveren,Club Brugge
 Belgian Pro League,2027-01-16T15:00:00Z,Lommel SK,Anderlecht
 Belgian Pro League,2027-01-16T17:15:00Z,Union St.-Gilloise,RAAL La Louvière
@@ -2007,7 +1999,6 @@ Süper Lig,2027-05-22T21:00:00Z,Kasimpasa,Kocaelispor
 Süper Lig,2027-05-22T21:00:00Z,Konyaspor,Çorum
 Süper Lig,2027-05-22T21:00:00Z,Samsunspor,Eyüpspor
 Süper Lig,2027-05-22T21:00:00Z,Trabzonspor,Erzurumspor
-Scottish Premiership,2026-12-27T12:00:00Z,Heart of Midlothian,Hibernian
 Scottish Premiership,2026-12-30T19:45:00Z,Aberdeen,Motherwell
 Scottish Premiership,2026-12-30T19:45:00Z,Dundee United,Celtic
 Scottish Premiership,2026-12-30T19:45:00Z,Hibernian,St. Mirren
@@ -2645,14 +2636,14 @@ Liga I,2027-01-17T18:00:00Z,Corvinul,UTA Arad
 Liga I,2027-01-17T18:00:00Z,FC Voluntari,Univ. Craiova
 Liga I,2027-01-17T18:00:00Z,FCSB,CFR Cluj
 Liga I,2027-01-18T18:00:00Z,FC Rapid Bucuresti,Petrolul
-Liga I,2027-01-23T18:00:00Z,CFR Cluj,Csikszereda M. Ciuc
-Liga I,2027-01-23T18:00:00Z,Dinamo Bucuresti,Corvinul
-Liga I,2027-01-23T18:00:00Z,FC Botosani,Farul Constanta
+Liga I,2027-01-22T18:00:00Z,Dinamo Bucuresti,Corvinul
+Liga I,2027-01-22T18:00:00Z,Sepsi Sf. Gheorghe,FC Arges
 Liga I,2027-01-23T18:00:00Z,Otelul,FC Voluntari
 Liga I,2027-01-23T18:00:00Z,Petrolul,U. Cluj
-Liga I,2027-01-23T18:00:00Z,Sepsi Sf. Gheorghe,FC Arges
-Liga I,2027-01-23T18:00:00Z,UTA Arad,FCSB
-Liga I,2027-01-23T18:00:00Z,Univ. Craiova,FC Rapid Bucuresti
+Liga I,2027-01-24T18:00:00Z,CFR Cluj,Csikszereda M. Ciuc
+Liga I,2027-01-24T18:00:00Z,Univ. Craiova,FC Rapid Bucuresti
+Liga I,2027-01-25T18:00:00Z,FC Botosani,Farul Constanta
+Liga I,2027-01-25T18:00:00Z,UTA Arad,FCSB
 Liga I,2027-01-28T16:00:00Z,FC Arges,Univ. Craiova
 Liga I,2027-01-30T18:00:00Z,Corvinul,Petrolul
 Liga I,2027-01-30T18:00:00Z,Csikszereda M. Ciuc,UTA Arad
