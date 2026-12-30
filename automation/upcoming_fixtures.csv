@@ -1,7 +1,4 @@
 league,date,home,away
-Premier League,2026-12-29T19:30:00Z,Hull,Leeds
-Premier League,2026-12-29T19:30:00Z,Spurs,Brighton
-Premier League,2026-12-29T20:15:00Z,Everton,Man City
 Premier League,2026-12-30T19:30:00Z,Coventry,Brentford
 Premier League,2026-12-30T19:30:00Z,Crystal Palace,Bournemouth
 Premier League,2026-12-30T19:30:00Z,Fulham,Arsenal
@@ -1152,8 +1149,6 @@ Eredivisie,2027-05-23T12:30:00Z,Sparta Rotterdam,Fortuna Sittard
 Eredivisie,2027-05-23T12:30:00Z,Telstar,Excelsior Rotterdam
 Eredivisie,2027-05-23T12:30:00Z,Willem II,Go Ahead Eagles
 Eredivisie,2027-05-23T12:30:00Z,sc Heerenveen,PSV
-Primeira Liga,2026-12-29T18:45:00Z,Casa Pia AC,FC Famalicão
-Primeira Liga,2026-12-29T20:45:00Z,SL Benfica,Sporting CP
 Primeira Liga,2026-12-30T20:15:00Z,Estoril Praia,FC Alverca
 Primeira Liga,2027-01-02T20:30:00Z,Sporting CP,Santa Clara
 Primeira Liga,2027-01-03T15:30:00Z,Moreirense FC,Académico
@@ -1320,18 +1315,6 @@ Primeira Liga,2027-05-14T23:00:00Z,Moreirense FC,Rio Ave FC
 Primeira Liga,2027-05-14T23:00:00Z,SL Benfica,FC Arouca
 Primeira Liga,2027-05-14T23:00:00Z,Santa Clara,Sporting CP
 Primeira Liga,2027-05-14T23:00:00Z,Vitória SC,FC Famalicão
-English Championship,2026-12-29T18:00:00Z,Wrexham,Blackburn Rovers
-English Championship,2026-12-29T19:45:00Z,Bristol City,Stoke City
-English Championship,2026-12-29T19:45:00Z,Burnley,Lincoln City
-English Championship,2026-12-29T19:45:00Z,Derby County,Sheffield United
-English Championship,2026-12-29T19:45:00Z,Middlesbrough,Bolton Wanderers
-English Championship,2026-12-29T19:45:00Z,Millwall,Portsmouth
-English Championship,2026-12-29T19:45:00Z,Norwich City,Charlton Athletic
-English Championship,2026-12-29T19:45:00Z,Swansea City,Queens Park Rangers
-English Championship,2026-12-29T19:45:00Z,Watford,Wolverhampton Wanderers
-English Championship,2026-12-29T19:45:00Z,West Bromwich Albion,Preston North End
-English Championship,2026-12-29T20:00:00Z,Birmingham City,Cardiff City
-English Championship,2026-12-29T20:15:00Z,Southampton,West Ham United
 English Championship,2027-01-01T12:30:00Z,Millwall,Wolverhampton Wanderers
 English Championship,2027-01-01T15:00:00Z,Birmingham City,Portsmouth
 English Championship,2027-01-01T15:00:00Z,Bristol City,West Ham United

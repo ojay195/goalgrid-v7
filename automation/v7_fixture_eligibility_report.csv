@@ -1,7 +1,4 @@
 league,date,home,away,canonical_home_team,canonical_away_team,home_matches_before_fixture,away_matches_before_fixture,status,same_date_results_excluded
-Premier League,2026-12-29T19:30:00Z,Hull,Leeds,Hull,Leeds United FC,9,28,READY,YES
-Premier League,2026-12-29T19:30:00Z,Spurs,Brighton,Tottenham Hotspur FC,Brighton & Hove Albion FC,28,28,READY,YES
-Premier League,2026-12-29T20:15:00Z,Everton,Man City,Everton FC,Manchester City FC,27,27,READY,YES
 Premier League,2026-12-30T19:30:00Z,Coventry,Brentford,Coventry,Brentford FC,9,27,READY,YES
 Premier League,2026-12-30T19:30:00Z,Crystal Palace,Bournemouth,Crystal Palace FC,AFC Bournemouth,27,27,READY,YES
 Premier League,2026-12-30T19:30:00Z,Fulham,Arsenal,Fulham FC,Arsenal FC,27,28,READY,YES
@@ -1152,8 +1149,6 @@ Eredivisie,2027-05-23T12:30:00Z,Sparta Rotterdam,Fortuna Sittard,Sparta Rotterda
 Eredivisie,2027-05-23T12:30:00Z,Telstar,Excelsior Rotterdam,Telstar 1963,SBV Excelsior,26,25,READY,YES
 Eredivisie,2027-05-23T12:30:00Z,Willem II,Go Ahead Eagles,Willem II,Go Ahead Eagles,8,26,READY,YES
 Eredivisie,2027-05-23T12:30:00Z,sc Heerenveen,PSV,SC Heerenveen,PSV,26,25,READY,YES
-Primeira Liga,2026-12-29T18:45:00Z,Casa Pia AC,FC Famalicão,Casa Pia AC,FC Famalicão,24,25,READY,YES
-Primeira Liga,2026-12-29T20:45:00Z,SL Benfica,Sporting CP,Sport Lisboa e Benfica,Sporting Clube de Portugal,24,24,READY,YES
 Primeira Liga,2026-12-30T20:15:00Z,Estoril Praia,FC Alverca,GD Estoril Praia,FC Alverca,24,24,READY,YES
 Primeira Liga,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,Sporting Clube de Portugal,CD Santa Clara,24,23,READY,YES
 Primeira Liga,2027-01-03T15:30:00Z,Moreirense FC,Académico,Moreirense FC,Académico,23,7,READY,YES
@@ -1320,18 +1315,6 @@ Primeira Liga,2027-05-14T23:00:00Z,Moreirense FC,Rio Ave FC,Moreirense FC,Rio Av
 Primeira Liga,2027-05-14T23:00:00Z,SL Benfica,FC Arouca,Sport Lisboa e Benfica,FC Arouca,24,26,READY,YES
 Primeira Liga,2027-05-14T23:00:00Z,Santa Clara,Sporting CP,CD Santa Clara,Sporting Clube de Portugal,26,24,READY,YES
 Primeira Liga,2027-05-14T23:00:00Z,Vitória SC,FC Famalicão,Vitória SC,FC Famalicão,24,25,READY,YES
-English Championship,2026-12-29T18:00:00Z,Wrexham,Blackburn Rovers,Wrexham AFC,Blackburn Rovers FC,34,34,READY,YES
-English Championship,2026-12-29T19:45:00Z,Bristol City,Stoke City,Bristol City FC,Stoke City FC,34,34,READY,YES
-English Championship,2026-12-29T19:45:00Z,Burnley,Lincoln City,Burnley,Lincoln City,11,11,READY,YES
-English Championship,2026-12-29T19:45:00Z,Derby County,Sheffield United,Derby County FC,Sheffield United FC,34,34,READY,YES
-English Championship,2026-12-29T19:45:00Z,Middlesbrough,Bolton Wanderers,Middlesbrough FC,Bolton Wanderers,35,11,READY,YES
-English Championship,2026-12-29T19:45:00Z,Millwall,Portsmouth,Millwall FC,Portsmouth FC,35,34,READY,YES
-English Championship,2026-12-29T19:45:00Z,Norwich City,Charlton Athletic,Norwich City FC,Charlton Athletic FC,34,34,READY,YES
-English Championship,2026-12-29T19:45:00Z,Swansea City,Queens Park Rangers,Swansea City AFC,Queens Park Rangers FC,34,34,READY,YES
-English Championship,2026-12-29T19:45:00Z,Watford,Wolverhampton Wanderers,Watford FC,Wolverhampton Wanderers,34,11,READY,YES
-English Championship,2026-12-29T19:45:00Z,West Bromwich Albion,Preston North End,West Bromwich Albion FC,Preston North End FC,34,34,READY,YES
-English Championship,2026-12-29T20:00:00Z,Birmingham City,Cardiff City,Birmingham City FC,Cardiff City,34,11,READY,YES
-English Championship,2026-12-29T20:15:00Z,Southampton,West Ham United,Southampton FC,West Ham United,35,11,READY,YES
 English Championship,2027-01-01T12:30:00Z,Millwall,Wolverhampton Wanderers,Millwall FC,Wolverhampton Wanderers,35,11,READY,YES
 English Championship,2027-01-01T15:00:00Z,Birmingham City,Portsmouth,Birmingham City FC,Portsmouth FC,34,34,READY,YES
 English Championship,2027-01-01T15:00:00Z,Bristol City,West Ham United,Bristol City FC,West Ham United,34,11,READY,YES
