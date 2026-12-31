@@ -1,11 +1,4 @@
 league,date,home,away
-Premier League,2026-12-30T19:30:00Z,Coventry,Brentford
-Premier League,2026-12-30T19:30:00Z,Crystal Palace,Bournemouth
-Premier League,2026-12-30T19:30:00Z,Fulham,Arsenal
-Premier League,2026-12-30T19:30:00Z,Man Utd,Sunderland
-Premier League,2026-12-30T19:30:00Z,Newcastle,Nott'm Forest
-Premier League,2026-12-30T20:15:00Z,Aston Villa,Liverpool
-Premier League,2026-12-30T20:15:00Z,Ipswich,Chelsea
 Premier League,2027-01-01T20:00:00Z,Leeds,Everton
 Premier League,2027-01-02T12:30:00Z,Brighton,Man Utd
 Premier League,2027-01-02T15:00:00Z,Arsenal,Ipswich
@@ -1149,7 +1142,6 @@ Eredivisie,2027-05-23T12:30:00Z,Sparta Rotterdam,Fortuna Sittard
 Eredivisie,2027-05-23T12:30:00Z,Telstar,Excelsior Rotterdam
 Eredivisie,2027-05-23T12:30:00Z,Willem II,Go Ahead Eagles
 Eredivisie,2027-05-23T12:30:00Z,sc Heerenveen,PSV
-Primeira Liga,2026-12-30T20:15:00Z,Estoril Praia,FC Alverca
 Primeira Liga,2027-01-02T20:30:00Z,Sporting CP,Santa Clara
 Primeira Liga,2027-01-03T15:30:00Z,Moreirense FC,Académico
 Primeira Liga,2027-01-03T20:30:00Z,Vitória SC,Rio Ave FC
@@ -1979,12 +1971,6 @@ Süper Lig,2027-05-22T21:00:00Z,Kasimpasa,Kocaelispor
 Süper Lig,2027-05-22T21:00:00Z,Konyaspor,Çorum
 Süper Lig,2027-05-22T21:00:00Z,Samsunspor,Eyüpspor
 Süper Lig,2027-05-22T21:00:00Z,Trabzonspor,Erzurumspor
-Scottish Premiership,2026-12-30T19:45:00Z,Aberdeen,Motherwell
-Scottish Premiership,2026-12-30T19:45:00Z,Dundee United,Celtic
-Scottish Premiership,2026-12-30T19:45:00Z,Hibernian,St. Mirren
-Scottish Premiership,2026-12-30T19:45:00Z,Kilmarnock,Falkirk
-Scottish Premiership,2026-12-30T19:45:00Z,Rangers,Dundee
-Scottish Premiership,2026-12-30T19:45:00Z,St. Johnstone,Heart of Midlothian
 Scottish Premiership,2027-01-02T12:30:00Z,Dundee,Dundee United
 Scottish Premiership,2027-01-02T15:00:00Z,Falkirk,Hibernian
 Scottish Premiership,2027-01-02T15:00:00Z,Heart of Midlothian,Kilmarnock
@@ -2609,11 +2595,11 @@ Chance Liga,2027-04-24T13:00:00Z,Sparta Prague,Zbrojovka Brno
 Chance Liga,2027-04-30T13:00:00Z,Jablonec,Bohemians
 Chance Liga,2027-04-30T15:00:00Z,Zlin,Plzen
 Liga I,2027-01-15T18:00:00Z,FC Arges,Otelul
-Liga I,2027-01-16T18:00:00Z,Csikszereda M. Ciuc,FC Botosani
-Liga I,2027-01-16T18:00:00Z,Farul Constanta,Sepsi Sf. Gheorghe
+Liga I,2027-01-16T12:30:00Z,Csikszereda M. Ciuc,FC Botosani
+Liga I,2027-01-16T15:00:00Z,Farul Constanta,Sepsi Sf. Gheorghe
 Liga I,2027-01-16T18:00:00Z,U. Cluj,Dinamo Bucuresti
-Liga I,2027-01-17T18:00:00Z,Corvinul,UTA Arad
-Liga I,2027-01-17T18:00:00Z,FC Voluntari,Univ. Craiova
+Liga I,2027-01-17T12:30:00Z,Corvinul,UTA Arad
+Liga I,2027-01-17T15:00:00Z,FC Voluntari,Univ. Craiova
 Liga I,2027-01-17T18:00:00Z,FCSB,CFR Cluj
 Liga I,2027-01-18T18:00:00Z,FC Rapid Bucuresti,Petrolul
 Liga I,2027-01-22T18:00:00Z,Dinamo Bucuresti,Corvinul
