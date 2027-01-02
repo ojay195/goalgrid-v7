@@ -1,5 +1,4 @@
 league,date,home,away
-Premier League,2027-01-01T20:00:00Z,Leeds,Everton
 Premier League,2027-01-02T12:30:00Z,Brighton,Man Utd
 Premier League,2027-01-02T15:00:00Z,Arsenal,Ipswich
 Premier League,2027-01-02T15:00:00Z,Brentford,Crystal Palace
@@ -1307,18 +1306,6 @@ Primeira Liga,2027-05-14T23:00:00Z,Moreirense FC,Rio Ave FC
 Primeira Liga,2027-05-14T23:00:00Z,SL Benfica,FC Arouca
 Primeira Liga,2027-05-14T23:00:00Z,Santa Clara,Sporting CP
 Primeira Liga,2027-05-14T23:00:00Z,Vitória SC,FC Famalicão
-English Championship,2027-01-01T12:30:00Z,Millwall,Wolverhampton Wanderers
-English Championship,2027-01-01T15:00:00Z,Birmingham City,Portsmouth
-English Championship,2027-01-01T15:00:00Z,Bristol City,West Ham United
-English Championship,2027-01-01T15:00:00Z,Derby County,Blackburn Rovers
-English Championship,2027-01-01T15:00:00Z,Middlesbrough,Preston North End
-English Championship,2027-01-01T15:00:00Z,Norwich City,Lincoln City
-English Championship,2027-01-01T15:00:00Z,Southampton,Cardiff City
-English Championship,2027-01-01T15:00:00Z,Swansea City,Charlton Athletic
-English Championship,2027-01-01T15:00:00Z,Watford,Queens Park Rangers
-English Championship,2027-01-01T15:00:00Z,West Bromwich Albion,Stoke City
-English Championship,2027-01-01T15:00:00Z,Wrexham,Bolton Wanderers
-English Championship,2027-01-01T17:30:00Z,Burnley,Sheffield United
 English Championship,2027-01-15T20:00:00Z,West Ham United,Swansea City
 English Championship,2027-01-16T12:30:00Z,Queens Park Rangers,Birmingham City
 English Championship,2027-01-16T12:30:00Z,Stoke City,Derby County
